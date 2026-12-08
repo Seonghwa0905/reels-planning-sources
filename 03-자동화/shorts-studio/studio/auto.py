@@ -68,6 +68,14 @@ def main() -> int:
     thumb = produce.video_dir(vid) / "thumbnail.jpg"
     if thumb.exists():
         shutil.copy(thumb, OUT / "thumbnail.jpg")
+    # 장면 그림(소스)도 함께 보관 → 검토 사이트에서 확인
+    from PIL import Image
+    for i in range(len(script.get("scenes", []))):
+        src = produce.video_dir(vid) / f"scene{i+1}.png"
+        if src.exists():
+            im = Image.open(src).convert("RGB")
+            im.thumbnail((720, 720))
+            im.save(OUT / f"scene{i+1}.jpg", quality=82)
     up = produce.upload_text(vid)
     print("영상 완료:", v["progress"])
 
@@ -94,7 +102,16 @@ def main() -> int:
         "description": up["description"],
         "hashtags": script.get("hashtags", []),
         "duration": round(sum(json.loads((produce.video_dir(vid) / "voice.json").read_text())["durs"]) + 0.3 * len(script["scenes"]), 1),
-        "scenes": [sc["narration"] for sc in script.get("scenes", [])],
+        "scenes": [
+            {
+                "narration": sc.get("narration", ""),
+                "on_screen_text": sc.get("on_screen_text", ""),
+                "image_prompt": sc.get("image_prompt", ""),
+                "image": f"scene{i+1}.jpg" if (OUT / f"scene{i+1}.jpg").exists() else "",
+            }
+            for i, sc in enumerate(script.get("scenes", []))
+        ],
+        "hint": hint,
         "fact_check": script.get("fact_check", []),
         "status": "scheduled" if yt_id else "ready",
         "publish_at": publish_at.isoformat() if publish_at else "",

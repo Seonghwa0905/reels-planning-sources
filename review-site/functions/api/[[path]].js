@@ -7,6 +7,7 @@
 
 const CATALOG = "03-자동화/shorts-studio/auto/videos.json";
 const WORKFLOW = "upload.yml";
+const MAKE_WORKFLOW = "daily-short.yml";
 const SESSION_DAYS = 30;
 const TAG_RE = /^short-\d{8}-\d{4}$/;
 
@@ -177,8 +178,35 @@ export async function onRequest({ request, env, params }) {
       return json({ items, repo: repo(env) });
     }
 
-    let m = path.match(/^file\/(short-\d{8}-\d{4})\/(final\.mp4|thumbnail\.jpg)$/);
+    let m = path.match(/^file\/(short-\d{8}-\d{4})\/(final\.mp4|thumbnail\.jpg|scene\d{1,2}\.jpg)$/);
     if (m && method === "GET") return await fileRedirect(env, m[1], m[2]);
+
+    // 지금 제작 중인 영상이 있는지 (자동 제작 작업 상태)
+    if (path === "making" && method === "GET") {
+      const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${MAKE_WORKFLOW}/runs?per_page=5`);
+      if (!r.ok) return json({ running: [], error: `상태 확인 실패 (${r.status})` });
+      const runs = (await r.json()).workflow_runs || [];
+      return json({
+        running: runs
+          .filter((x) => x.status !== "completed")
+          .map((x) => ({ started: x.run_started_at || x.created_at, url: x.html_url })),
+        last: runs
+          .filter((x) => x.status === "completed")
+          .slice(0, 1)
+          .map((x) => ({ ok: x.conclusion === "success", at: x.updated_at, url: x.html_url }))[0] || null,
+      });
+    }
+
+    // 새 영상 지금 만들기 (방향 힌트 선택)
+    if (path === "make" && method === "POST") {
+      const { hint = "", series = "" } = await request.json().catch(() => ({}));
+      const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${MAKE_WORKFLOW}/dispatches`, {
+        method: "POST",
+        body: JSON.stringify({ ref: branch(env), inputs: { hint: String(hint).slice(0, 200), series: String(series).slice(0, 60) } }),
+      });
+      if (!r.ok) return json({ error: `제작을 시작하지 못했어요 (${r.status}). 토큰의 Actions 권한을 확인해 주세요.` }, 502);
+      return json({ ok: true });
+    }
 
     if (path === "schedule" && method === "POST") return await schedule(env, await request.json());
 

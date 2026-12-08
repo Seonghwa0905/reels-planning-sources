@@ -66,6 +66,7 @@ jobs:
           TITLE="$(cat auto_out/title.txt)"
           FILES="auto_out/final.mp4"
           [ -f auto_out/thumbnail.jpg ] && FILES="$FILES auto_out/thumbnail.jpg"
+          for f in auto_out/scene*.jpg; do [ -f "$f" ] && FILES="$FILES $f"; done
           gh release create "$TAG" $FILES --title "$TITLE" --notes "자동 제작 영상" --latest=false
           URL="https://github.com/${{ github.repository }}/releases/download/$TAG/final.mp4"
           { echo "🎬 **영상 파일:** $URL"; echo; cat auto_out/issue.md; } > auto_out/issue_full.md
