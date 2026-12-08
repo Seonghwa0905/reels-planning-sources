@@ -75,6 +75,8 @@ SCRIPT_SCHEMA = {
     "properties": {
         "title": {"type": "STRING"},
         "hook_text": {"type": "STRING"},
+        "title_line1": {"type": "STRING"},
+        "title_line2": {"type": "STRING"},
         "description": {"type": "STRING"},
         "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
         "scenes": {
@@ -85,14 +87,15 @@ SCRIPT_SCHEMA = {
                     "narration": {"type": "STRING"},
                     "on_screen_text": {"type": "STRING"},
                     "image_prompt": {"type": "STRING"},
+                    "keyword": {"type": "STRING"},
                 },
-                "required": ["narration", "on_screen_text", "image_prompt"],
+                "required": ["narration", "on_screen_text", "image_prompt", "keyword"],
             },
         },
         "next_teaser": {"type": "STRING"},
         "fact_check": {"type": "ARRAY", "items": {"type": "STRING"}},
     },
-    "required": ["title", "hook_text", "description", "hashtags", "scenes", "next_teaser", "fact_check"],
+    "required": ["title", "hook_text", "title_line1", "title_line2", "description", "hashtags", "scenes", "next_teaser", "fact_check"],
 }
 
 
@@ -166,7 +169,7 @@ def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = N
     (무료 등급은 음성 요청 횟수가 하루 몇 번으로 제한돼서, 장면마다 따로 요청하지 않습니다.)"""
     import subprocess
 
-    prompt = "차분하고 또렷한 한국어 과학 해설자 톤으로 읽어 주세요. 문단 사이에는 1초씩 쉬어 주세요.\n\n" + "\n\n".join(
+    prompt = "또렷하고 경쾌한 한국어 과학 해설자 톤으로, 조금 빠르게(초당 일곱 글자 정도) 읽어 주세요. 문단 사이에는 0.6초씩 쉬어 주세요.\n\n" + "\n\n".join(
         n.strip() for n in narrations
     )
     pcm, rate = _tts_pcm(prompt, voice)
