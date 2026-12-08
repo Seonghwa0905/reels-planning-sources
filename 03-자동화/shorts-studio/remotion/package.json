@@ -1,0 +1,14 @@
+{
+  "name": "shorts-motion",
+  "private": true,
+  "description": "과학 쇼츠 자동 모션 편집 (Remotion). studio/motion.py 가 job.json 을 만들어 렌더링합니다.",
+  "scripts": {
+    "render": "remotion render src/index.ts Short"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549"
+  }
+}
