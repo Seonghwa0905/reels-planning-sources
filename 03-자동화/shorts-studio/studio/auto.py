@@ -84,7 +84,7 @@ def main() -> int:
     if youtube.enabled() and os.getenv("AUTO_PUBLISH_WITHOUT_REVIEW", "").lower() in ("on", "true", "1"):
         try:
             publish_at = youtube.next_publish_time(publish_hour)
-            yt_id = youtube.upload(final, up["title"], up["description"], script.get("hashtags", []), publish_at)
+            yt_id = youtube.upload(final, up["title"], up["description"], yt_tags(script), publish_at)
             print("유튜브 업로드:", yt_id, "공개 예정", publish_at.isoformat())
         except Exception as e:
             yt_error = str(e)
@@ -101,6 +101,7 @@ def main() -> int:
         "title": up["title"],
         "description": up["description"],
         "hashtags": script.get("hashtags", []),
+        "tags": yt_tags(script),
         "duration": round(sum(json.loads((produce.video_dir(vid) / "voice.json").read_text())["durs"]) + 0.3 * len(script["scenes"]), 1),
         "scenes": [
             {
@@ -125,6 +126,21 @@ def main() -> int:
     (OUT / "title.txt").write_text(up["title"], encoding="utf-8")
     (OUT / "issue.md").write_text(issue_body(up, script, yt_id, publish_at, yt_error), encoding="utf-8")
     return 0
+
+
+def yt_tags(script: dict) -> list[str]:
+    """유튜브 태그: 대본의 tags + 해시태그, 중복 제거, 전체 480자 이내."""
+    out, seen, total = [], set(), 0
+    for t in list(script.get("tags", [])) + [h.lstrip("#") for h in script.get("hashtags", [])]:
+        t = t.strip().lstrip("#").replace(",", " ").strip()
+        if not t or t.lower() in seen:
+            continue
+        if total + len(t) + 2 > 480:
+            break
+        seen.add(t.lower())
+        out.append(t)
+        total += len(t) + 2
+    return out
 
 
 def issue_body(up: dict, script: dict, yt_id: str, publish_at, yt_error: str) -> str:

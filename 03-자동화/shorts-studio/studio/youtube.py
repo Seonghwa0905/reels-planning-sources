@@ -71,7 +71,7 @@ def upload(video: Path, title: str, description: str, tags: list[str], publish_a
         "snippet": {
             "title": title[:100],
             "description": description[:4900],
-            "tags": tags[:15],
+            "tags": tags[:30],  # 유튜브 태그 전체 500자 제한 (auto.yt_tags 가 480자로 자름)
             "categoryId": "28",  # 과학기술
             "defaultLanguage": "ko",
             "defaultAudioLanguage": "ko",
