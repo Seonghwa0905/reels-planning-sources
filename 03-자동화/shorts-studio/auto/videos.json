@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "id": "short-20261208-1422",
+  "date": "2026-12-08T14:22+09:00",
+  "topic": "겨울철 스마트폰이 갑자기 꺼지는 이유는 무엇일까?",
+  "series": "",
+  "title": "겨울철 스마트폰이 갑자기 꺼지는 이유",
+  "description": "추운 날씨에 스마트폰이 꺼지는 진짜 과학적 이유를 단면도를 통해 쉽게 알아봅니다. 배터리 속에서 일어나는 화학 반응의 비밀을 확인해 보세요. 스마트폰 배터리, 리튬 이온, 겨울철 스마트폰.\n\n다음 편: 다음에는 무선 이어폰 배터리가 빨리 닳는 이유를 알아볼게요.\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n\n#스마트폰 #과학 #배터리 #겨울",
+  "hashtags": [
+   "스마트폰",
+   "과학",
+   "배터리",
+   "겨울"
+  ],
+  "duration": 30.9,
+  "scenes": [
+   {
+    "narration": "추운 겨울날, 배터리가 충분한 스마트폰이 왜 순식간에 꺼질까요?",
+    "on_screen_text": "왜 꺼질까?",
+    "image_prompt": "A cross-section diagram of a modern smartphone showing the internal lithium-ion battery in cold frosty weather, clean vector style, educational illustration, no text, no people",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "배터리 안에서는 리튬 이온들이 움직이며 전기를 만들고 있거든요.",
+    "on_screen_text": "전기를 만드는 이온",
+    "image_prompt": "A close-up cutaway illustration of a lithium-ion battery showing microscopic ions moving between layers, bright educational graphic, no text, no numbers",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "하지만 날씨가 추워지면 이 이동 속도가 느려져요.",
+    "on_screen_text": "추위로 느려짐",
+    "image_prompt": "A split comparison diagram showing fast-moving ions in a warm environment versus slow-moving ions in a cold environment, clean infographic style, no text, no people",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "기기는 전기가 부족하다고 판단해 안전을 위해 전원을 꺼버리는 거랍니다.",
+    "on_screen_text": "안전을 위한 차단",
+    "image_prompt": "An internal circuit diagram of a smartphone showing a battery component, educational style, no text, no brand logos",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 겨울철에는 스마트폰을 따뜻하게 보호해 주는 게 좋답니다.",
+    "on_screen_text": "따뜻하게 보호하기",
+    "image_prompt": "A stylized cross-section view of a smartphone wrapped in a warm protective layer, clean minimalist design, no text, no faces",
+    "image": "scene5.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 리튬 이온 배터리는 저온에서 내부 저항이 증가하고 이온 이동이 느려져 전압이 강하됨.",
+   "확인: 이로 인해 기기가 배터리 부족으로 판단해 자체 보호 차원에서 전원을 차단하는 원리임."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ }
+]
