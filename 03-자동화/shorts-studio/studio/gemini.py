@@ -56,8 +56,8 @@ def _call_with_retry(models: list[str], body: dict, tries_per_model=3) -> tuple[
             except GeminiError as e:
                 last = e
                 status = getattr(e, "status", 0)
-                if status == 404:
-                    break  # 이 모델은 못 씀 → 다음 모델
+                if status in (400, 403, 404):
+                    break  # 이 모델은 못 씀(없음·무료 아님) → 다음 모델
                 if status in (429, 500, 503):
                     wait = getattr(e, "retry_after", 0) or (5 * (attempt + 1))
                     if status == 429 and wait > 90:
