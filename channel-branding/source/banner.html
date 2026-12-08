@@ -1,0 +1,35 @@
+<html><head><link rel=stylesheet href=common.css><style>
+body{width:2560px;height:1440px;position:relative;background:#000}
+.bg{position:absolute;inset:0;font-weight:800;color:#111;font-size:46px;line-height:1}
+.bg i{position:absolute;font-style:normal;white-space:nowrap}
+.safe{position:absolute;left:507px;top:508px;width:1546px;height:424px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.left .t{font-weight:900;font-size:168px;letter-spacing:-7px;line-height:1}
+.left .s{margin-top:26px;font-weight:700;font-size:46px;color:#cfcfcf;letter-spacing:-1px}
+.left .s b{color:#FD519D;font-weight:800}
+.right{display:flex;flex-direction:column;gap:22px;align-items:flex-end}
+.chip{background:#141414;border:3px solid #2a2a2a;border-radius:22px;padding:18px 30px;font-weight:700;font-size:40px;letter-spacing:-1px;white-space:nowrap}
+.chip b{color:#FD519D}
+.bar{position:absolute;left:547px;top:470px;width:120px;height:12px;background:#FD519D;border-radius:6px}
+</style></head><body>
+<div class=bg id=bg></div>
+<div class=safe>
+ <div class=left>
+  <div class=t>너무 <span class=pink>궁금해</span><span class=pink>?</span></div>
+  <div class=s>일상 속 물건 × <b>극한 상황</b> · 1분 과학 쇼츠</div>
+ </div>
+ <div class=right>
+  <div class=chip>영하 10도에선 스마트폰이 <b>왜 꺼질까?</b></div>
+  <div class=chip>블랙아이스는 <b>왜 안 보일까?</b></div>
+  <div class=chip>전자레인지에 포일 넣으면 <b>?</b></div>
+ </div>
+</div>
+<script>
+const w=["영하 40℃","왜?","1000℃","진공","?","수심 1만m","번개","?","시속 300km","왜?","-273℃","?","고압","무중력","?","왜?"];
+const bg=document.getElementById('bg');let k=0;
+for(let y=40;y<1440;y+=120){for(let x=(y/120%2)*130-60;x<2560;x+=300){
+ // keep the area around the safe zone clear
+ if(y>440&&y<990&&x>150&&x<2140) {k++;continue}
+ const e=document.createElement('i');e.textContent=w[k++%w.length];e.style.left=x+'px';e.style.top=y+'px';
+ if(k%7==0)e.style.color='#2a0f1c';bg.appendChild(e);}}
+</script>
+</body></html>
