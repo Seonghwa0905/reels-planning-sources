@@ -44,3 +44,4 @@ form.inline { display:inline; }
 .danger-zone { margin-top:10px; text-align:right; }
 code { background:#eef0f3; padding:1px 5px; border-radius:4px; }
 input[type=checkbox] { width:auto; }
+.flash { background:#e6f4ea; border-radius:8px; padding:10px 14px; font-weight:600; }

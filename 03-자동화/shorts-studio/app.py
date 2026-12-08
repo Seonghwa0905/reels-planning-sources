@@ -44,7 +44,9 @@ def home(request: Request):
     vids = db.all_videos()
     stock = sum(1 for v in vids if v["status"] == "done")
     scheduled = [v for v in vids if v["status"] == "scheduled"]
-    return tpl.TemplateResponse(request, "index.html", {"vids": vids, "stock": stock, "scheduled": scheduled})
+    flash = getattr(app.state, "flash", "")
+    app.state.flash = ""
+    return tpl.TemplateResponse(request, "index.html", {"vids": vids, "stock": stock, "scheduled": scheduled, "flash": flash})
 
 
 @app.post("/topics")
@@ -56,6 +58,22 @@ def add_topics(topics: str = Form(...), series: str = Form(""), auto_script: str
     if auto_script:
         for vid in ids:
             produce.make_script_async(vid)
+    return back("/")
+
+
+@app.post("/topics/suggest")
+def suggest(count: int = Form(5), series: str = Form(""), hint: str = Form(""), auto_script: str = Form("")):
+    existing = [v["topic"] for v in db.all_videos()]
+    try:
+        topics = gemini.suggest_topics(max(1, min(count, 20)), series, hint, existing)
+    except Exception as e:
+        app.state.flash = f"주제 추천 실패: {e}"
+        return back("/")
+    ids = [db.add(t, series) for t in topics]
+    if auto_script:
+        for vid in ids:
+            produce.make_script_async(vid)
+    app.state.flash = f"AI가 주제 {len(ids)}개를 추가했습니다." + (" 대본을 쓰는 중이에요." if auto_script else "")
     return back("/")
 
 

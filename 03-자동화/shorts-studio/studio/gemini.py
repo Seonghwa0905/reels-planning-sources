@@ -151,3 +151,38 @@ def speak(text: str, out_wav: Path, voice: str | None = None) -> float:
         w.setframerate(rate)
         w.writeframes(pcm)
     return len(pcm) / 2 / rate
+
+
+# ---------------------------------------------------------------- 주제 추천
+
+def suggest_topics(count: int, series: str, hint: str, existing: list[str]) -> list[str]:
+    rules = config.SCRIPT_RULES_PATH.read_text(encoding="utf-8") if config.SCRIPT_RULES_PATH.exists() else ""
+    from datetime import date
+
+    prompt = (
+        f"{rules}\n\n## 할 일\n"
+        f"위 채널에 올릴 새 쇼츠 주제 {count}개를 추천하세요. 오늘 날짜는 {date.today().isoformat()} 입니다.\n"
+        f"- 시리즈: {series or '(자유)'}\n"
+        f"- 추가 요청: {hint or '(없음) 지금 계절과 시기에 사람들이 궁금해할 만한 것'}\n"
+        "- 각 주제는 사람들이 실제로 궁금해할 질문형 한 문장 (예: 핫팩은 왜 흔들기만 해도 뜨거워질까?)\n"
+        "- 한국 시청자에게 친숙한 물건·장소·현상 위주, 그림(단면도·확대도)으로 보여주기 좋은 것\n"
+        "- 의학·투자·법률 조언, 실존 인물, 특정 브랜드·회사 이름이 들어간 주제 금지\n"
+        "- 아래 이미 만든 주제와 겹치지 않게:\n" + "\n".join(f"  - {t}" for t in existing[-80:])
+    )
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseSchema": {"type": "ARRAY", "items": {"type": "STRING"}},
+            "temperature": 1.0,
+        },
+    }
+    _, data = _call_with_retry(config.text_models(), body)
+    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+    seen = {t.strip() for t in existing}
+    out = []
+    for t in json.loads(text):
+        t = str(t).strip()
+        if t and t not in seen and t not in out:
+            out.append(t)
+    return out[:count]
