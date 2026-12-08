@@ -106,9 +106,25 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
             # 3) 장면 영상
             from .fonts import ensure_fonts
             ensure_fonts()
-            files, clip_durs = [], []
             l1, l2 = band_lines(script)
             band = render.band_overlay(l1, l2, work / "band.png")
+            render.compose_base(d / "scene1.png", work / "base1.png")
+
+            # 3-a) 모션 편집 (Remotion). 안 되면 아래 기본 편집으로.
+            from . import motion
+            if motion.available():
+                try:
+                    db.update(vid, progress="모션 편집 렌더링 중 (몇 분 걸려요)")
+                    motion.render_video(scenes, [d / f"scene{i+1}.png" for i in range(n)], wavs, durs,
+                                        (l1, l2), final_path(vid))
+                    render.thumbnail(work / "base1.png", band, d / "thumbnail.jpg")
+                    write_upload_text(vid)
+                    db.update(vid, status="done", progress=f"완성 ({sum(durs) + 0.3 * n:.0f}초, 모션 편집)")
+                    return
+                except Exception as e:
+                    print(f"[모션 편집 실패 → 기본 편집으로] {e}")
+
+            files, clip_durs = [], []
             for i, sc in enumerate(scenes):
                 db.update(vid, progress=f"영상 조립 중 ({i+1}/{n})")
                 base = render.compose_base(d / f"scene{i+1}.png", work / f"base{i+1}.png")
