@@ -77,5 +77,111 @@
   "publish_at": "",
   "youtube_id": "",
   "error": ""
+ },
+ {
+  "id": "short-20261208-1600",
+  "date": "2026-12-08T16:00+09:00",
+  "topic": "크리스마스 양말은 왜 머리가 아니라 발에 걸어둘까?",
+  "series": "",
+  "title": "크리스마스 양말은 왜 머리가 아니라 발에 걸어둘까?",
+  "description": "크리스마스 양말은 왜 머리가 아니라 발에 걸어둘까? 매년 크리스마스마다 벽난로에 양말을 걸어두는 이유와 유래를 쉽고 재밌게 알아봅니다. 성 니콜라스의 전설적인 선행 이야기와 함께 크리스마스 전통의 숨겨진 비밀을 확인해 보세요. 이번 크리스마스에는 양말 속에 어떤 선물이 담길지 기대해 보세요.\n\n다음 편: 루돌프의 코는 왜 빨개졌을까요?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n\n#크리스마스양말 #상식 #쇼츠",
+  "hashtags": [
+   "크리스마스양말",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "크리스마스 양말 유래",
+   "크리스마스 양말 왜",
+   "성니콜라스 이야기",
+   "산타클로스 선물",
+   "크리스마스 전통",
+   "벽난로 양말",
+   "크리스마스",
+   "생활상식",
+   "잡학",
+   "신기한 사실",
+   "크리스마스양말",
+   "상식",
+   "쇼츠"
+  ],
+  "duration": 51.2,
+  "scenes": [
+   {
+    "narration": "크리스마스 양말은 왜 머리가 아니라 발에 걸어둘까?",
+    "on_screen_text": "",
+    "image_prompt": "A cozy fireplace with a colorful Christmas sock hanging from the mantelpiece, soft warm lighting, digital illustration style",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "근데 이거 진짜 왜 그런지 아세요?",
+    "on_screen_text": "궁금증",
+    "image_prompt": "A close-up of a festive red Christmas sock hanging by the brick fireplace, digital illustration style",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "이 전통은 아주 오랜 옛날 전설 속 이야기에서 시작됐어요.",
+    "on_screen_text": "오랜 옛날",
+    "image_prompt": "An old medieval European house exterior covered in soft snow at night, digital illustration style",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "너무 가난해서 결혼할 돈이 없는 세 자매가 있었죠.",
+    "on_screen_text": "가난한 세 자매",
+    "image_prompt": "Inside a dimly lit, poor wooden room with three sisters sitting together, digital illustration style",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "이 사연을 들은 성 니콜라스는 몰래 도움을 주기로 했어요.",
+    "on_screen_text": "성 니콜라스",
+    "image_prompt": "A mysterious figure dropping a pouch of gold coins through a small window at night, digital illustration style",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "창문으로 금화가 든 주머니를 휙 던졌답니다.",
+    "on_screen_text": "금화 주머니",
+    "image_prompt": "A small leather pouch flying through a dark window into a cozy room, digital illustration style",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "하필 그 금화가 어디로 쏙 들어갔을까요?",
+    "on_screen_text": "어디로?",
+    "image_prompt": "A glowing pouch falling down towards the floor near a fireplace, digital illustration style",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "마침 벽난로가에 말리려고 걸어둔 양말 속이었던 거예요.",
+    "on_screen_text": "벽난로 양말",
+    "image_prompt": "A close-up of shiny gold coins landing neatly inside a knitted sock hanging by the fireplace, digital illustration style",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "잠, 잠깐! 그럼 머리에 썼으면 머리에 걸었을까요?",
+    "on_screen_text": "잠깐만요",
+    "image_prompt": "A humorous illustration of a winter hat hanging on a fireplace instead of a sock, digital illustration style",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "다행히 그날 양말을 말리고 있어서 대박 선물이 된 거죠.",
+    "on_screen_text": "대박 선물",
+    "image_prompt": "A bright and warm Christmas sock overflowing with wrapped gift boxes and glowing lights, digital illustration style",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "올해도 양말을 잘 말려두면 산타가 찾아올지도 몰라요.",
+    "on_screen_text": "산타의 선물",
+    "image_prompt": "A beautiful Christmas tree next to a fireplace with a filled sock hanging on it, digital illustration style",
+    "image": "scene11.jpg"
+   }
+  ],
+  "hint": "크리스마스",
+  "fact_check": [
+   "확인: 크리스마스 양말의 유래는 성 니콜라스가 가난한 자매에게 금화를 던져준 전설에서 유래함.",
+   "확인: 금화가 벽난로가에 말리던 양말이나 신발에 들어갔다는 이야기가 전해 내려옴."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
