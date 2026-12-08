@@ -45,6 +45,25 @@ def make_script_async(vid: int) -> None:
 
 # ------------------------------------------------------------ 제작
 
+def band_lines(script: dict) -> tuple[str, str]:
+    """상단 제목 띠 2줄. 대본에 없으면 제목을 둘로 나눔."""
+    l1, l2 = script.get("title_line1", "").strip(), script.get("title_line2", "").strip()
+    if l1 or l2:
+        return l1, l2
+    t = (script.get("hook_text") or script.get("title") or "").strip()
+    words = t.split()
+    if len(words) < 2:
+        return "", t
+    half = len(t) / 2
+    acc, cut = 0, 1
+    for i, w in enumerate(words[:-1], start=1):
+        acc += len(w) + 1
+        if acc >= half:
+            cut = i
+            break
+    return " ".join(words[:cut]), " ".join(words[cut:])
+
+
 def produce(vid: int, redo_images: set[int] | None = None) -> None:
     redo_images = redo_images or set()
     with _lock:
@@ -88,17 +107,20 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
             from .fonts import ensure_fonts
             ensure_fonts()
             files, clip_durs = [], []
+            l1, l2 = band_lines(script)
+            band = render.band_overlay(l1, l2, work / "band.png")
             for i, sc in enumerate(scenes):
                 db.update(vid, progress=f"영상 조립 중 ({i+1}/{n})")
                 base = render.compose_base(d / f"scene{i+1}.png", work / f"base{i+1}.png")
-                top = script.get("hook_text") if i == 0 else sc.get("on_screen_text", "")
-                files.append(render.render_scene(base, top, sc["narration"], d / f"scene{i+1}.wav", durs[i], work, i + 1))
+                label = "" if i == 0 else sc.get("on_screen_text", "")
+                files.append(render.render_scene(base, band, label, sc["narration"], d / f"scene{i+1}.wav", durs[i],
+                                                 work, i + 1, keyword=sc.get("keyword", "")))
                 clip_durs.append(durs[i] + 0.3)
 
             # 4) 합치기 + 배경음
             db.update(vid, progress="배경음 넣고 마무리 중")
             render.concat_and_mix(files, clip_durs, final_path(vid), work)
-            render.thumbnail(work / "base1.png", script.get("hook_text", ""), d / "thumbnail.jpg")
+            render.thumbnail(work / "base1.png", band, d / "thumbnail.jpg")
             write_upload_text(vid)
             db.update(vid, status="done", progress=f"완성 ({sum(clip_durs):.0f}초)")
         except Exception as e:
