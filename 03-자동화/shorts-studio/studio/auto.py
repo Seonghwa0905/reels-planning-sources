@@ -39,11 +39,15 @@ def main() -> int:
     done_topics = [h["topic"] for h in history]
 
     # 1) 주제
-    topics = gemini.suggest_topics(3, series, hint, done_topics)
-    if not topics:
+    topic = ""
+    for _ in range(2):  # 후보 6개 → 편집장 검사 → 통과한 것 중 1위. 다 탈락하면 한 번 더
+        topics = gemini.suggest_topics(6, series, hint, done_topics)
+        topic = gemini.pick_topic(topics)
+        if topic:
+            break
+    if not topic:
         print("주제를 뽑지 못했습니다.")
         return 1
-    topic = topics[0]
     print("주제:", topic)
     vid = db.add(topic, series)
 
