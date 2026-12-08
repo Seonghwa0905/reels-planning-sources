@@ -30,7 +30,7 @@ def gemini_key() -> str:
 
 
 def text_models() -> list[str]:
-    raw = env("GEMINI_TEXT_MODELS", "gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite")
+    raw = env("GEMINI_TEXT_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite")
     return [m.strip() for m in raw.split(",") if m.strip()]
 
 
