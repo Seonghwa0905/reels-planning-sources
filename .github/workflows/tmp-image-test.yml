@@ -2,6 +2,9 @@ name: 임시 그림 대체 테스트
 on:
   push:
     branches: ["claude/image-fallback-*"]
+    paths: [".github/workflows/tmp-image-test.yml"]
+permissions:
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
@@ -20,6 +23,12 @@ jobs:
           from studio import images
           for i,p in enumerate(["a frosted winter window with bubble wrap insulation, warm room light","a winter parka hood with fur trim, snowy street"]):
               t=time.time(); images.generate(p, Path(f"/tmp/o/t{i}.png")); print(i, round(time.time()-t,1),"s")
+          import requests
+          time.sleep(47)
+          r=requests.get("https://image.pollinations.ai/prompt/a%20frosted%20winter%20window?width=768&height=768&seed=5",timeout=180)
+          open("/tmp/o/raw.jpg","wb").write(r.content); print("raw",r.status_code)
           PY
-      - uses: actions/upload-artifact@v4
-        with: { name: imgs, path: /tmp/o }
+      - run: |
+          mkdir -p tmp-test && cp /tmp/o/* tmp-test/
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add tmp-test && git commit -m "임시 테스트 그림" && git push
