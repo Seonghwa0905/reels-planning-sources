@@ -128,7 +128,7 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
             for i, sc in enumerate(scenes):
                 db.update(vid, progress=f"영상 조립 중 ({i+1}/{n})")
                 base = render.compose_base(d / f"scene{i+1}.png", work / f"base{i+1}.png")
-                label = "" if i == 0 else sc.get("on_screen_text", "")
+                label = ""  # 라벨 끔 (2026-12-08 피드백)
                 files.append(render.render_scene(base, band, label, sc["narration"], d / f"scene{i+1}.wav", durs[i],
                                                  work, i + 1, keyword=sc.get("keyword", "")))
                 clip_durs.append(durs[i] + 0.3)

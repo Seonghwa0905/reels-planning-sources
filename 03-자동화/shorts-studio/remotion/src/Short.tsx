@@ -61,8 +61,6 @@ const Band: React.FC<{l1: string; l2: string; total: number}> = ({l1, l2, total}
         fontSize: size,
         fontWeight: 800,
         lineHeight: 1.18,
-        transform: `scale(${0.6 + 0.4 * pop(delay)})`,
-        opacity: Math.min(1, pop(delay) * 1.5),
         whiteSpace: 'nowrap',
       }}
     >
@@ -82,38 +80,14 @@ const Band: React.FC<{l1: string; l2: string; total: number}> = ({l1, l2, total}
 };
 
 // ------------------------------------------------------------ 그림: 줌 펀치 등장 + 켄번스 + 핵심어 순간 흔들림
-const Picture: React.FC<{src: string; idx: number; frames: number; kwStart: number}> = ({src, idx, frames, kwStart}) => {
+const Picture: React.FC<{src: string; idx: number; frames: number}> = ({src, frames}) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const enter = interpolate(frame, [0, 8], [1.28, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-  const drift = interpolate(frame, [0, frames], [1, 1.12], {extrapolateRight: 'clamp'});
-  const dir = idx % 2 === 0 ? 1 : -1;
-  const panX = interpolate(frame, [0, frames], [-25 * dir, 25 * dir], {extrapolateRight: 'clamp'});
-  const panY = interpolate(frame, [0, frames], [10, -10], {extrapolateRight: 'clamp'});
-  let bump = 0;
-  let shake = 0;
-  if (kwStart >= 0) {
-    const k = frame - kwStart;
-    bump = 0.05 * spring({frame: k, fps, config: {damping: 9}}) * interpolate(k, [0, 18], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-    shake = k >= 0 && k < 6 ? Math.sin(k * 2.4) * 10 * (1 - k / 6) : 0;
-  }
-  const flash = interpolate(frame, [0, 5], [0.55, 0], {extrapolateRight: 'clamp'});
-  const blur = interpolate(frame, [0, 6], [8, 0], {extrapolateRight: 'clamp'});
+  // 차분하게: 등장 효과 없이 장면 내내 아주 천천히 확대만 (100%→105%)
+  const drift = interpolate(frame, [0, frames], [1, 1.05], {extrapolateRight: 'clamp'});
   return (
     <div style={{position: 'absolute', top: BAND_H, left: 0, width: IMG, height: IMG, overflow: 'hidden', background: '#000'}}>
-      <Img
-        src={staticFile(src)}
-        style={{
-          width: IMG,
-          height: IMG,
-          objectFit: 'cover',
-          transform: `translate(${panX + shake}px, ${panY}px) scale(${enter * drift + bump})`,
-          filter: blur > 0.2 ? `blur(${blur}px)` : undefined,
-        }}
-      />
-      {/* 자막 가독성: 아래쪽만 살짝 어둡게 */}
-      <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)'}} />
-      <div style={{position: 'absolute', inset: 0, background: '#fff', opacity: flash}} />
+      <Img src={staticFile(src)} style={{width: IMG, height: IMG, objectFit: 'cover', transform: `scale(${drift})`}} />
+      <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
     </div>
   );
 };
@@ -167,10 +141,8 @@ const Subtitle: React.FC<{chunks: Chunk[]}> = ({chunks}) => {
   });
   if (cur < 0) return null;
   const c = chunks[cur];
-  const local = frame - Math.round(c.start * fps);
-  const s = spring({frame: local, fps, config: {damping: 10, mass: 0.5, stiffness: 180}});
   const isKw = !!c.kw && c.text.includes(c.kw);
-  const size = isKw ? 96 : 88;
+  const size = 88;
   return (
     <div style={{position: 'absolute', top: SUB_Y - 70, width: '100%', display: 'flex', justifyContent: 'center', padding: '0 50px'}}>
       <div
@@ -183,7 +155,6 @@ const Subtitle: React.FC<{chunks: Chunk[]}> = ({chunks}) => {
           WebkitTextStroke: '14px #000',
           paintOrder: 'stroke fill',
           textShadow: '0 6px 18px rgba(0,0,0,0.6)',
-          transform: `translateY(${(1 - s) * 30}px) scale(${0.7 + 0.3 * s})`,
         }}
       >
         {renderRich(c.text, c.kw)}
@@ -244,16 +215,13 @@ const Counter: React.FC<{raw: string}> = ({raw}) => {
 // ------------------------------------------------------------ 한 장면
 const SceneView: React.FC<{s: Scene; idx: number; frames: number; sfx: ShortProps['sfx']}> = ({s, idx, frames, sfx}) => {
   const {fps} = useVideoConfig();
-  const kwChunk = s.chunks.find((c) => c.kw && c.text.includes(c.kw));
-  const kwStart = kwChunk && !s.number ? Math.round(kwChunk.start * fps) : -1;
   return (
     <AbsoluteFill>
-      <Picture src={s.img} idx={idx} frames={frames} kwStart={kwStart} />
+      <Picture src={s.img} idx={idx} frames={frames} />
       {s.number ? <Counter raw={s.number} /> : null}
       <Label text={s.label} />
       <Subtitle chunks={s.chunks} />
       {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
-      {idx > 0 && sfx.whoosh ? <Audio src={staticFile(sfx.whoosh)} volume={0.35} /> : null}
       {s.number && sfx.pop ? (
         <Sequence from={3 + Math.round(0.9 * fps)} durationInFrames={Math.round(0.5 * fps)} layout="none">
           <Audio src={staticFile(sfx.pop)} volume={0.6} />

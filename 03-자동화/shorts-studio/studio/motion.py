@@ -80,7 +80,7 @@ def render_video(scenes: list[dict], images: list[Path], wavs: list[Path], durs:
             "img": f"job/scene{i}{img.suffix}",
             "audio": f"job/scene{i}.wav",
             "dur": round(d + pad, 3),
-            "label": "" if i == 1 else sc.get("on_screen_text", ""),
+            "label": "",  # 라벨은 정신없어서 끔 (2026-12-08 피드백)
             "chunks": _chunks(sc.get("narration", ""), d, sc.get("keyword", "")),
             "number": (sc.get("big_number") or "").strip(),
         })
