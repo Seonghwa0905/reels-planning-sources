@@ -54,54 +54,5 @@
   "publish_at": "",
   "youtube_id": "",
   "error": ""
- },
- {
-  "id": "short-20261208-1428",
-  "date": "2026-12-08T14:28+09:00",
-  "topic": "가습기 물은 왜 꼭 수돗물이 아니라 정수기물을 쓰면 안 될까?",
-  "series": "",
-  "title": "가습기에 정수기 물을 넣으면 안 되는 이유",
-  "description": "가습기에 정수기 물을 쓰면 왜 주의해야 하는지 과학적으로 쉽게 풀어보았습니다. 염소 성분 제거와 세균 번식의 비밀을 단면도로 확인해보세요. 생활 속 과학 상식을 만나보세요.\n\n다음 편: 다음에는 겨울철 정전기가 왜 생기는지 알아볼게요.\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n\n#과학 #가습기 #생활과학 #상식",
-  "hashtags": [
-   "과학",
-   "가습기",
-   "생활과학",
-   "상식"
-  ],
-  "duration": 28.4,
-  "scenes": [
-   {
-    "narration": "가습기에 정수기 물을 넣으면 왜 위험할 수 있는지 아시나요?",
-    "on_screen_text": "정수기 물 주의",
-    "image_prompt": "A cross-section diagram of a water humidifier showing a water tank inside, clean scientific style, flat design, no text, no people.",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "정수기는 물속의 세균 번식을 막아주는 소독 성분까지 걸러내거든요.",
-    "on_screen_text": "소독 성분 제거",
-    "image_prompt": "A close-up diagram of a water filter blocking chlorine molecules, simple vector art, educational illustration, no text.",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "그래서 정수기 물을 탱크에 오래 두면 세균이 빠르게 번식할 수 있어요.",
-    "on_screen_text": "세균 번식 주의",
-    "image_prompt": "A macro view diagram of bacteria multiplying inside a water tank, bright colors, scientific vector, no text.",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "소독 성분이 없는 정수기 물보다 끓였다 식힌 물이나 수돗물이 더 안전하답니다.",
-    "on_screen_text": "수돗물이 안전한 이유",
-    "image_prompt": "A comparison diagram showing a humidifier emitting clean vapor, minimalist infographic style, no text.",
-    "image": "scene4.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "확인: 정수된 물은 잔류 염소가 제거되어 수돗물에 비해 미생물 번식에 취약할 수 있음"
-  ],
-  "status": "rejected",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
  }
 ]
