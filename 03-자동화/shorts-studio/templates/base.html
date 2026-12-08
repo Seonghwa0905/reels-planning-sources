@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}쇼츠 스튜디오{% endblock %}</title>
+<link rel="stylesheet" href="/static/style.css">
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top">
+  <a href="/" class="brand">쇼츠 스튜디오</a>
+  <nav>
+    <a href="/">주제 큐</a>
+    <a href="/calendar">캘린더</a>
+    <a href="/settings">설정</a>
+  </nav>
+</header>
+<main>
+{% block body %}{% endblock %}
+</main>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+  const el = document.getElementById(b.dataset.copy);
+  await navigator.clipboard.writeText(el.value ?? el.textContent);
+  const t = b.textContent; b.textContent = '복사됨 ✓'; setTimeout(() => b.textContent = t, 1500);
+}));
+</script>
+</body>
+</html>
