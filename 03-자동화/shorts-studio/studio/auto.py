@@ -13,7 +13,7 @@ from pathlib import Path
 from . import config, db, gemini, produce, youtube
 
 KST = timezone(timedelta(hours=9))
-HISTORY = config.ROOT / "auto" / "videos.json"  # 영상 목록 (검토 사이트가 읽음)
+HISTORY = config.ROOT / "auto" / "videos.json"  # 만든 영상 기록 (같은 주제 반복 방지)
 OUT = config.ROOT / "auto_out"
 
 
@@ -71,7 +71,7 @@ def main() -> int:
     up = produce.upload_text(vid)
     print("영상 완료:", v["progress"])
 
-    # 4) 유튜브 (검토 없이 바로 올리는 설정일 때만. 기본은 검토 사이트에서 예약)
+    # 4) 유튜브 (검토 없이 바로 올리는 설정일 때만. 기본은 텔레그램으로 받아 직접 올리기)
     yt_id, publish_at, yt_error = "", None, ""
     if youtube.enabled() and os.getenv("AUTO_PUBLISH_WITHOUT_REVIEW", "").lower() in ("on", "true", "1"):
         try:
@@ -122,9 +122,6 @@ def issue_body(up: dict, script: dict, yt_id: str, publish_at, yt_error: str) ->
     else:
         if yt_error:
             lines += [f"⚠️ 유튜브 자동 업로드 실패: `{yt_error[:300]}`", ""]
-        site = os.getenv("REVIEW_SITE_URL", "").strip()
-        if site:
-            lines += [f"👀 **검토 사이트에서 보고 예약하기:** {site}", ""]
         lines += [
             "또는 직접 올리기: 아래 영상 파일 저장 → 유튜브 앱 + → 동영상 업로드 → 제목·설명 붙여넣기",
             "",
