@@ -241,3 +241,32 @@ def suggest_topics(count: int, series: str, hint: str, existing: list[str]) -> l
         if t and t not in seen and t not in out:
             out.append(t)
     return out[:count]
+
+
+# ---------------------------------------------------------------- 자동 사실 검토 (사람 대신)
+
+def review_script(script: dict) -> dict:
+    """대본을 한 번 더 검토해 틀린 사실·과장·규칙 위반을 고친 대본을 돌려줍니다."""
+    rules = config.SCRIPT_RULES_PATH.read_text(encoding="utf-8") if config.SCRIPT_RULES_PATH.exists() else ""
+    prompt = (
+        "당신은 과학 채널의 깐깐한 감수자입니다. 아래 쇼츠 대본을 검토하세요.\n"
+        "- 과학적으로 틀렸거나 과장된 문장, 확실하지 않은 숫자는 정확하고 안전한 표현으로 고칩니다.\n"
+        "- 의학·투자·법률 조언, 브랜드·실존 인물 언급은 지웁니다.\n"
+        "- 채널 규칙(아래)을 어긴 부분을 고칩니다. 문제가 없으면 그대로 둡니다.\n"
+        "- fact_check 에는 확인한 핵심 사실을 '확인: ...' 형식으로 적습니다.\n"
+        "같은 JSON 형식으로 고친 대본 전체를 돌려주세요.\n\n"
+        f"## 채널 규칙\n{rules}\n\n## 대본\n{json.dumps(script, ensure_ascii=False)}"
+    )
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCRIPT_SCHEMA, "temperature": 0.3},
+    }
+    try:
+        _, data = _call_with_retry(config.text_models(), body)
+        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+        fixed = json.loads(text)
+        if fixed.get("scenes"):
+            return fixed
+    except Exception as e:
+        print(f"[검토] 실패, 원래 대본 사용: {e}")
+    return script

@@ -1,0 +1,79 @@
+name: 매일 쇼츠 자동 제작
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 매일 오전 9시 (한국 시간)
+  workflow_dispatch:
+    inputs:
+      hint:
+        description: "원하는 방향 (선택, 예: 크리스마스 관련)"
+        required: false
+      series:
+        description: "시리즈 이름 (선택)"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: 03-자동화/shorts-studio
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 프로그램 설치 (FFmpeg, 폰트, 패키지)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-nanum > /dev/null
+          pip install -q -r requirements.txt
+
+      - name: 영상 만들기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'cloudflare' }}
+          TTS_VOICE: ${{ vars.TTS_VOICE || 'Kore' }}
+          AUTO_SERIES: ${{ github.event.inputs.series || vars.AUTO_SERIES }}
+          AUTO_HINT: ${{ github.event.inputs.hint || vars.AUTO_HINT }}
+          YT_AUTO_UPLOAD: ${{ vars.YT_AUTO_UPLOAD }}
+          YT_PUBLISH_HOUR: ${{ vars.YT_PUBLISH_HOUR || '18' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m studio.auto
+
+      - name: 영상 보관 (Releases) + 폰 알림 (Issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="short-$(TZ=Asia/Seoul date +%Y%m%d-%H%M)"
+          TITLE="$(cat auto_out/title.txt)"
+          FILES="auto_out/final.mp4"
+          [ -f auto_out/thumbnail.jpg ] && FILES="$FILES auto_out/thumbnail.jpg"
+          gh release create "$TAG" $FILES --title "$TITLE" --notes "자동 제작 영상" --latest=false
+          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/final.mp4"
+          { echo "🎬 **영상 파일:** $URL"; echo; cat auto_out/issue.md; } > auto_out/issue_full.md
+          gh issue create --title "🎬 오늘의 쇼츠: $TITLE" --body-file auto_out/issue_full.md --assignee "${{ github.repository_owner }}"
+
+      - name: 만든 주제 기록 저장
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add auto/history.json
+          git commit -m "자동 제작 기록: $(cat auto_out/title.txt)" || exit 0
+          git pull --rebase -q || true
+          git push
