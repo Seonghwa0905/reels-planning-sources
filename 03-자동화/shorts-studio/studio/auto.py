@@ -1,0 +1,133 @@
+"""사람 없이 한 편 만들기: 주제 선정 → 대본 → 자동 검토 → 그림 → 음성 → 영상 → (유튜브 업로드).
+
+GitHub Actions 가 매일 실행합니다:  python -m studio.auto
+결과는 auto_out/ 폴더에 (final.mp4, result.json, issue.md) 저장됩니다.
+"""
+import json
+import os
+import shutil
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from . import config, db, gemini, produce, youtube
+
+KST = timezone(timedelta(hours=9))
+HISTORY = config.ROOT / "auto" / "history.json"
+OUT = config.ROOT / "auto_out"
+
+
+def load_history() -> list[dict]:
+    if HISTORY.exists():
+        return json.loads(HISTORY.read_text(encoding="utf-8"))
+    return []
+
+
+def save_history(items: list[dict]) -> None:
+    HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def main() -> int:
+    series = os.getenv("AUTO_SERIES", "").strip()
+    hint = os.getenv("AUTO_HINT", "").strip()
+    publish_hour = int(os.getenv("YT_PUBLISH_HOUR", "18") or 18)
+
+    OUT.mkdir(exist_ok=True)
+    db.init()
+    history = load_history()
+    done_topics = [h["topic"] for h in history]
+
+    # 1) 주제
+    topics = gemini.suggest_topics(3, series, hint, done_topics)
+    if not topics:
+        print("주제를 뽑지 못했습니다.")
+        return 1
+    topic = topics[0]
+    print("주제:", topic)
+    vid = db.add(topic, series)
+
+    # 2) 대본 + 자동 사실 검토
+    produce.make_script(vid)
+    v = db.get(vid)
+    if v["status"] != "review":
+        print("대본 실패:", v["error"])
+        return 1
+    script = gemini.review_script(v["script_obj"])
+    db.update(vid, script=script)
+    print("대본 완료:", script.get("title"))
+
+    # 3) 영상
+    produce.produce(vid)
+    v = db.get(vid)
+    if v["status"] != "done":
+        print("제작 실패:", v["error"])
+        return 1
+    final = produce.final_path(vid)
+    shutil.copy(final, OUT / "final.mp4")
+    thumb = produce.video_dir(vid) / "thumbnail.jpg"
+    if thumb.exists():
+        shutil.copy(thumb, OUT / "thumbnail.jpg")
+    up = produce.upload_text(vid)
+    print("영상 완료:", v["progress"])
+
+    # 4) 유튜브
+    yt_id, publish_at, yt_error = "", None, ""
+    if youtube.enabled():
+        try:
+            publish_at = youtube.next_publish_time(publish_hour)
+            yt_id = youtube.upload(final, up["title"], up["description"], script.get("hashtags", []), publish_at)
+            print("유튜브 업로드:", yt_id, "공개 예정", publish_at.isoformat())
+        except Exception as e:
+            yt_error = str(e)
+            print("유튜브 업로드 실패:", yt_error)
+
+    # 5) 기록 + 알림 글
+    result = {
+        "date": datetime.now(KST).isoformat(timespec="minutes"),
+        "topic": topic,
+        "series": series,
+        "title": up["title"],
+        "youtube_id": yt_id,
+        "publish_at": publish_at.isoformat() if publish_at else "",
+    }
+    history.append(result)
+    save_history(history)
+    (OUT / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "title.txt").write_text(up["title"], encoding="utf-8")
+    (OUT / "issue.md").write_text(issue_body(up, script, yt_id, publish_at, yt_error), encoding="utf-8")
+    return 0
+
+
+def issue_body(up: dict, script: dict, yt_id: str, publish_at, yt_error: str) -> str:
+    lines = []
+    if yt_id:
+        lines += [
+            f"✅ **유튜브에 예약 업로드했습니다.** 공개 예정: **{publish_at.strftime('%m월 %d일 %H:%M')}** (한국 시간)",
+            f"- 미리 보기: https://studio.youtube.com/video/{yt_id}/edit",
+            "- 마음에 안 들면 공개 전에 유튜브 스튜디오에서 삭제하거나 비공개로 바꾸세요. 아무것도 안 하면 그대로 공개됩니다.",
+            "",
+        ]
+    else:
+        if yt_error:
+            lines += [f"⚠️ 유튜브 자동 업로드 실패: `{yt_error[:300]}`", ""]
+        lines += [
+            "📱 **업로드 방법 (1분)**",
+            "1. 아래 **영상 파일** 링크를 눌러 폰에 저장",
+            "2. 유튜브 앱 **+ → 동영상 업로드** → 저장한 영상 선택",
+            "3. 아래 제목·설명을 복사해 붙여넣기 → 공개 시간 예약",
+            "",
+        ]
+    lines += ["### 제목", "```", up["title"], "```", "### 설명", "```", up["description"], "```"]
+    if script.get("fact_check"):
+        lines += ["", "<details><summary>자동 검토한 사실 목록</summary>", ""]
+        lines += [f"- {f}" for f in script["fact_check"]]
+        lines += ["", "</details>"]
+    lines += ["", "<details><summary>대본</summary>", ""]
+    lines += [f"{i+1}. {sc['narration']}" for i, sc in enumerate(script.get("scenes", []))]
+    lines += ["", "</details>"]
+    return "\n".join(lines) + "\n"
+
+
+if __name__ == "__main__":
+    sys.exit(main())

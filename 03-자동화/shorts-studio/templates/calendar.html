@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="card">
+  <h2>업로드 일정</h2>
+  {% if not vids %}<p class="muted">아직 예약하거나 게시한 영상이 없습니다.</p>{% endif %}
+  <table class="list">
+  {% for v in vids %}
+    <tr>
+      <td>{{ v.scheduled_at.replace("T"," ") }}</td>
+      <td><a href="/videos/{{ v.id }}">{{ v.topic }}</a></td>
+      <td><span class="badge s-{{ v.status }}">{{ v.status_label }}</span></td>
+      <td>{% if v.youtube_url %}<a href="{{ v.youtube_url }}" target="_blank">유튜브</a>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </table>
+</section>
+{% endblock %}

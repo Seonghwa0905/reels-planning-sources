@@ -1,0 +1,8 @@
+.env
+data/
+__pycache__/
+*.pyc
+assets/fonts/*.otf
+assets/fonts/*.ttf
+.venv/
+auto_out/

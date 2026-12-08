@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block head %}{% if vids|selectattr("status","in",["scripting","producing"])|list %}<meta http-equiv="refresh" content="5">{% endif %}{% endblock %}
+{% block body %}
+<section class="stats">
+  <div class="stat"><b>{{ stock }}</b><span>완성 영상 재고</span><small>목표 7편 이상</small></div>
+  <div class="stat"><b>{{ scheduled|length }}</b><span>예약됨</span></div>
+  <div class="stat"><b>{{ vids|selectattr("status","equalto","review")|list|length }}</b><span>검수 대기</span></div>
+</section>
+
+{% if flash %}<p class="flash">{{ flash }}</p>{% endif %}
+<section class="card">
+  <h2>AI에게 주제 맡기기</h2>
+  <form method="post" action="/topics/suggest" class="stack">
+    <div class="row">
+      <select name="count">{% for n in [3,5,7,10] %}<option value="{{ n }}" {% if n==5 %}selected{% endif %}>{{ n }}개</option>{% endfor %}</select>
+      <input name="series" placeholder="시리즈 이름 (예: 겨울 과학)">
+      <input name="hint" placeholder="원하는 방향 (선택, 예: 크리스마스 관련)">
+    </div>
+    <div class="row">
+      <label class="check"><input type="checkbox" name="auto_script" value="1" checked> 대본까지 자동으로</label>
+      <button class="primary">AI 주제 추천받기</button>
+    </div>
+    <p class="muted small">채널 규칙과 지금 계절에 맞춰 주제를 뽑고, 이미 만든 주제와는 겹치지 않게 합니다. 사람은 대본 검수만 하면 돼요.</p>
+  </form>
+</section>
+
+<section class="card">
+  <h2>주제 직접 추가</h2>
+  <form method="post" action="/topics" class="stack">
+    <textarea name="topics" rows="4" placeholder="한 줄에 주제 하나씩&#10;핫팩은 왜 흔들기만 해도 뜨거워질까?&#10;블랙아이스는 왜 눈에 안 보일까?" required></textarea>
+    <div class="row">
+      <input name="series" placeholder="시리즈 이름 (예: 겨울 과학)">
+      <label class="check"><input type="checkbox" name="auto_script" value="1" checked> 바로 대본 만들기</label>
+      <button class="primary">추가</button>
+    </div>
+  </form>
+</section>
+
+<section class="card">
+  <h2>영상 목록</h2>
+  {% if not vids %}<p class="muted">아직 주제가 없습니다. 위에서 주제를 추가하세요.</p>{% endif %}
+  <table class="list">
+    {% for v in vids %}
+    <tr>
+      <td class="id">#{{ v.id }}</td>
+      <td><a href="/videos/{{ v.id }}">{{ v.topic }}</a>{% if v.series %}<small class="muted"> · {{ v.series }}</small>{% endif %}
+        {% if v.progress and v.status in ["scripting","producing"] %}<div class="muted small">{{ v.progress }}</div>{% endif %}
+        {% if v.status == "failed" %}<div class="err small">{{ v.error[:120] }}</div>{% endif %}</td>
+      <td><span class="badge s-{{ v.status }}">{{ v.status_label }}</span></td>
+      <td class="muted small">{{ v.scheduled_at.replace("T"," ") if v.scheduled_at else "" }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</section>
+{% endblock %}
