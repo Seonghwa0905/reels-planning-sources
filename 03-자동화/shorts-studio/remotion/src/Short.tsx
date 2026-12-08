@@ -22,12 +22,13 @@ export type Scene = {
   label: string;
   chunks: Chunk[];
   number: string; // 예: "100℃", "1,000배", "" (없음)
+  twist?: boolean; // 반전 장면: 시작할 때 '쿵' 효과음
 };
 export type ShortProps = {
   fps: number;
   band: {l1: string; l2: string};
   scenes: Scene[];
-  sfx: {whoosh: string; pop: string};
+  sfx: {whoosh: string; pop: string; impact?: string};
   music: string;
 };
 
@@ -80,13 +81,16 @@ const Band: React.FC<{l1: string; l2: string; total: number}> = ({l1, l2, total}
 };
 
 // ------------------------------------------------------------ 그림: 줌 펀치 등장 + 켄번스 + 핵심어 순간 흔들림
-const Picture: React.FC<{src: string; idx: number; frames: number}> = ({src, frames}) => {
+const Picture: React.FC<{src: string; idx: number; frames: number}> = ({src, idx, frames}) => {
   const frame = useCurrentFrame();
-  // 차분하게: 등장 효과 없이 장면 내내 아주 천천히 확대만 (100%→105%)
-  const drift = interpolate(frame, [0, frames], [1, 1.05], {extrapolateRight: 'clamp'});
+  // 잘 되는 쇼츠처럼 장면마다 은은하게 줌인/줌아웃을 번갈아 + 살짝 이동 (튀는 효과는 없음)
+  const zoomIn = idx % 2 === 0;
+  const scale = interpolate(frame, [0, frames], zoomIn ? [1.0, 1.07] : [1.07, 1.0], {extrapolateRight: 'clamp'});
+  const dir = idx % 4 < 2 ? 1 : -1;
+  const panX = interpolate(frame, [0, frames], [-12 * dir, 12 * dir], {extrapolateRight: 'clamp'});
   return (
     <div style={{position: 'absolute', top: BAND_H, left: 0, width: IMG, height: IMG, overflow: 'hidden', background: '#000'}}>
-      <Img src={staticFile(src)} style={{width: IMG, height: IMG, objectFit: 'cover', transform: `scale(${drift})`}} />
+      <Img src={staticFile(src)} style={{width: IMG, height: IMG, objectFit: 'cover', transform: `translateX(${panX}px) scale(${scale})`}} />
       <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
     </div>
   );
@@ -222,6 +226,7 @@ const SceneView: React.FC<{s: Scene; idx: number; frames: number; sfx: ShortProp
       <Label text={s.label} />
       <Subtitle chunks={s.chunks} />
       {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
+      {s.twist && sfx.impact ? <Audio src={staticFile(sfx.impact)} volume={0.5} /> : null}
       {s.number && sfx.pop ? (
         <Sequence from={3 + Math.round(0.9 * fps)} durationInFrames={Math.round(0.5 * fps)} layout="none">
           <Audio src={staticFile(sfx.pop)} volume={0.6} />
