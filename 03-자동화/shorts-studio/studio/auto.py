@@ -28,6 +28,26 @@ def save_history(items: list[dict]) -> None:
     HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def friendly(err: str) -> str:
+    """실패 이유를 검토 사이트에 보여줄 쉬운 말로."""
+    e = err.lower()
+    if "cloudflare" in e and ("429" in e or "neurons" in e):
+        return "오늘 그림 만들기 무료 한도를 다 썼어요. 오전 9시(한국 시간) 이후에 다시 눌러 주세요."
+    if "gemini" in e or "resource_exhausted" in e or "quota" in e:
+        return "대본 AI(Gemini) 무료 한도나 서버 문제로 멈췄어요. 잠시 뒤에 다시 눌러 주세요."
+    if "주제" in err:
+        return "괜찮은 주제를 못 골랐어요. 다시 눌러 주세요."
+    return "제작 중 오류가 났어요: " + err[:200]
+
+
+def fail(err: str) -> int:
+    print(err)
+    # GitHub 작업 요약에 남김 → 검토 사이트가 읽어서 보여줌
+    msg = friendly(err).replace("%", "%25").replace("\r", "").replace("\n", " ")
+    print(f"::error title=제작 실패::{msg}")
+    return 1
+
+
 def main() -> int:
     series = os.getenv("AUTO_SERIES", "").strip()
     hint = os.getenv("AUTO_HINT", "").strip()
@@ -46,8 +66,7 @@ def main() -> int:
         if topic:
             break
     if not topic:
-        print("주제를 뽑지 못했습니다.")
-        return 1
+        return fail("주제를 뽑지 못했습니다.")
     print("주제:", topic)
     vid = db.add(topic, series)
 
@@ -55,8 +74,7 @@ def main() -> int:
     produce.make_script(vid)
     v = db.get(vid)
     if v["status"] != "review":
-        print("대본 실패:", v["error"])
-        return 1
+        return fail("대본 실패: " + str(v["error"]))
     script = gemini.review_script(v["script_obj"])
     db.update(vid, script=script)
     print("대본 완료:", script.get("title"))
@@ -65,8 +83,7 @@ def main() -> int:
     produce.produce(vid)
     v = db.get(vid)
     if v["status"] != "done":
-        print("제작 실패:", v["error"])
-        return 1
+        return fail("제작 실패: " + str(v["error"]))
     final = produce.final_path(vid)
     shutil.copy(final, OUT / "final.mp4")
     thumb = produce.video_dir(vid) / "thumbnail.jpg"
@@ -178,4 +195,10 @@ def issue_body(up: dict, script: dict, yt_id: str, publish_at, yt_error: str) ->
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        code = main()
+    except Exception as e:  # 예상 못 한 오류도 이유를 남김
+        import traceback
+        traceback.print_exc()
+        code = fail(f"{type(e).__name__}: {e}")
+    sys.exit(code)

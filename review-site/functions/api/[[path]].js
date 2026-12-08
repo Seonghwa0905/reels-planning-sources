@@ -11,6 +11,19 @@ const MAKE_WORKFLOW = "daily-short.yml";
 const SESSION_DAYS = 30;
 const TAG_RE = /^short-\d{8}-\d{4}$/;
 
+// 실패한 제작 작업이 남긴 이유 (::error title=제작 실패::…) 읽기
+async function failReason(env, runId) {
+  const j = await gh(env, `/repos/${repo(env)}/actions/runs/${runId}/jobs`);
+  if (!j.ok) return "";
+  for (const job of (await j.json()).jobs || []) {
+    const a = await gh(env, `/repos/${repo(env)}/check-runs/${job.id}/annotations`);
+    if (!a.ok) continue;
+    const hit = (await a.json()).find((x) => x.title === "제작 실패");
+    if (hit) return hit.message || "";
+  }
+  return "";
+}
+
 const json = (data, status = 200, headers = {}) =>
   new Response(JSON.stringify(data), {
     status,
@@ -219,14 +232,16 @@ export async function onRequest({ request, env, params }) {
       const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${MAKE_WORKFLOW}/runs?per_page=5`);
       if (!r.ok) return json({ running: [], error: `상태 확인 실패 (${r.status})` });
       const runs = (await r.json()).workflow_runs || [];
+      const last = runs
+        .filter((x) => x.status === "completed")
+        .slice(0, 1)
+        .map((x) => ({ ok: x.conclusion === "success", at: x.updated_at, url: x.html_url, id: x.id }))[0] || null;
+      if (last && !last.ok) last.reason = await failReason(env, last.id).catch(() => "");
       return json({
         running: runs
           .filter((x) => x.status !== "completed")
           .map((x) => ({ started: x.run_started_at || x.created_at, url: x.html_url })),
-        last: runs
-          .filter((x) => x.status === "completed")
-          .slice(0, 1)
-          .map((x) => ({ ok: x.conclusion === "success", at: x.updated_at, url: x.html_url }))[0] || null,
+        last,
       });
     }
 

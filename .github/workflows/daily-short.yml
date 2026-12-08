@@ -28,9 +28,9 @@ jobs:
       run:
         working-directory: 03-자동화/shorts-studio
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -40,7 +40,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-nanum > /dev/null
           pip install -q -r requirements.txt
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm

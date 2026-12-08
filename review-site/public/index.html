@@ -304,7 +304,7 @@ async function renderTopics() {
     try {
       const d = await api("making");
       if (d.running && d.running.length) { mh.textContent = "⏳ 지금 만드는 중이에요. 다 되면 '검토 대기'에 나타나요."; mh.className = "hint"; }
-      else if (d.last && !d.last.ok) { mh.innerHTML = `⚠️ 마지막 제작이 실패했어요. <a href="${esc(d.last.url)}" target="_blank" rel="noopener">이유 보기</a>`; mh.className = "hint err"; }
+      else if (d.last && !d.last.ok) { mh.innerHTML = `⚠️ 마지막 제작이 실패했어요.${d.last.reason ? " " + esc(d.last.reason) : ""} <a href="${esc(d.last.url)}" target="_blank" rel="noopener">이유 보기</a>`; mh.className = "hint err"; }
       else mh.textContent = "";
     } catch (e) {}
   };
