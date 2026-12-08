@@ -61,6 +61,7 @@
   .primary { width: 100%; margin-top: 12px; background: var(--accent); color: #111; font-weight: 800; border: 0; border-radius: 12px; padding: 14px; min-height: 52px; font-size: 17px; }
   .primary:disabled { opacity: .5; }
   .ghost { width: 100%; margin-top: 8px; background: none; color: var(--sub); border: 1px solid var(--line); border-radius: 12px; padding: 12px; min-height: 48px; }
+  .ghost.danger { color: var(--bad); border-color: #5a2a2a; }
   .notice { border-left: 3px solid var(--warn); padding: 8px 12px; background: #2a2116; border-radius: 8px; font-size: 14px; margin-top: 12px; }
   .notice.bad { border-color: var(--bad); background: #2a1616; }
   .notice.ok { border-color: var(--ok); background: #14261a; }
@@ -235,6 +236,7 @@ function renderDetail(id) {
       <p class="hint" id="whenHint" aria-live="polite"></p>
       <button class="primary" id="go">${it.status === "failed" || it.status === "uploading" ? "다시 예약하기" : "이 시간에 예약하기"}</button>
       ${it.status === "rejected" ? `<button class="ghost" id="restore">검토 대기로 되살리기</button>` : `<button class="ghost" id="reject">올리지 않기 (보류)</button>`}
+      ${it.status === "rejected" || it.status === "failed" ? `<button class="ghost danger" id="del">🗑 완전히 삭제</button>` : ""}
     </section>` : ""}
 
     <section class="box"><h3>설명</h3><div class="pre">${esc(it.description)}</div><div class="tags">${esc(tags)}</div></section>
@@ -271,6 +273,12 @@ function renderDetail(id) {
   };
   if ($("#reject")) $("#reject").onclick = () => flip("reject", "보류했어요. '보류' 탭에서 다시 볼 수 있어요.");
   if ($("#restore")) $("#restore").onclick = () => flip("restore", "검토 대기로 되돌렸어요.");
+  if ($("#del")) $("#del").onclick = async () => {
+    if (!confirm("이 영상을 완전히 지울까요? 영상 파일도 함께 지워지고 되돌릴 수 없어요.")) return;
+    const b = $("#del"); b.disabled = true; b.textContent = "지우는 중…";
+    try { await api("delete", { id: it.id }); items = items.filter((x) => x.id !== it.id); toast("삭제했어요."); location.hash = ""; renderList(); }
+    catch (e) { toast(e.message); b.disabled = false; b.textContent = "🗑 완전히 삭제"; }
+  };
 }
 
 async function renderTopics() {

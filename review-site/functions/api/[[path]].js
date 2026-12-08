@@ -112,6 +112,39 @@ async function updateEntry(env, id, fields, message) {
   throw new Error("저장이 겹쳤어요. 잠시 뒤 다시 눌러 주세요.");
 }
 
+// 목록에서 한 영상을 빼고 저장 (동시 저장 시 최대 3번 다시 시도)
+async function removeEntry(env, id) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { items, sha } = await readCatalog(env);
+    const rest = items.filter((x) => x.id !== id);
+    if (rest.length === items.length) return;
+    const r = await gh(env, catalogUrl(env), {
+      method: "PUT",
+      body: JSON.stringify({
+        message: `삭제: ${id}`,
+        branch: branch(env),
+        sha,
+        content: b64encode(JSON.stringify(rest, null, 1)),
+        committer: { name: "shorts-review-site", email: "41898282+github-actions[bot]@users.noreply.github.com" },
+      }),
+    });
+    if (r.ok) return;
+    if (r.status !== 409 && r.status !== 422) throw new Error(`GitHub 저장 실패 ${r.status}`);
+  }
+  throw new Error("저장이 겹쳤어요. 잠시 뒤 다시 눌러 주세요.");
+}
+
+// 영상 파일(Release)과 태그까지 지우기
+async function deleteRelease(env, tag) {
+  const r = await gh(env, `/repos/${repo(env)}/releases/tags/${encodeURIComponent(tag)}`);
+  if (r.ok) {
+    const rel = await r.json();
+    const d = await gh(env, `/repos/${repo(env)}/releases/${rel.id}`, { method: "DELETE" });
+    if (!d.ok && d.status !== 404) throw new Error(`영상 파일 삭제 실패 (${d.status})`);
+  }
+  await gh(env, `/repos/${repo(env)}/git/refs/tags/${encodeURIComponent(tag)}`, { method: "DELETE" });
+}
+
 // ---------------------------------------------------------------- 영상 파일 (Releases)
 
 async function fileRedirect(env, tag, name) {
@@ -209,6 +242,19 @@ export async function onRequest({ request, env, params }) {
     }
 
     if (path === "schedule" && method === "POST") return await schedule(env, await request.json());
+
+    if (path === "delete" && method === "POST") {
+      const { id } = await request.json();
+      if (!TAG_RE.test(id || "")) return json({ error: "영상 ID가 이상해요." }, 400);
+      const { items } = await readCatalog(env);
+      const it = items.find((x) => x.id === id);
+      if (it && (it.status === "scheduled" || it.status === "uploading")) {
+        return json({ error: "예약됐거나 올리는 중인 영상은 지울 수 없어요. 유튜브 스튜디오에서 먼저 지워 주세요." }, 400);
+      }
+      await deleteRelease(env, id);
+      await removeEntry(env, id);
+      return json({ ok: true });
+    }
 
     if ((path === "reject" || path === "restore") && method === "POST") {
       const { id } = await request.json();
