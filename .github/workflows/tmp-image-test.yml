@@ -1,0 +1,25 @@
+name: 임시 그림 대체 테스트
+on:
+  push:
+    branches: ["claude/image-fallback-*"]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow python-dotenv
+      - working-directory: 03-자동화/shorts-studio
+        env:
+          IMAGE_PROVIDER: pollinations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import time
+          from studio import images
+          for i,p in enumerate(["a frosted winter window with bubble wrap insulation, warm room light","a winter parka hood with fur trim, snowy street"]):
+              t=time.time(); images.generate(p, Path(f"/tmp/o/t{i}.png")); print(i, round(time.time()-t,1),"s")
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: imgs, path: /tmp/o }
