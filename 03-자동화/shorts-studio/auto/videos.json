@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "id": "short-20261208-1524",
+  "date": "2026-12-08T15:24+09:00",
+  "topic": "영하 십 도에서 스마트폰이 갑자기 꺼지는 이유는?",
+  "series": "",
+  "title": "영하 10도에서 스마트폰이 꺼지는 이유는?",
+  "description": "영하 십 도 겨울철 야외에서 스마트폰이 일시적으로 방전되는 과학적 원리를 단면도로 쉽게 알아봅니다. 리튬이온 배터리의 움직임과 이온 이동 속도의 비밀을 확인해 보세요. 스마트폰겨울방전 리튬이온배터리원리 과학단면도\n\n다음 편: 영하 칠십 도 극지방에서 비행기 연료는 왜 얼지 않을까요?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n\n#스마트폰방전 #리튬이온 #겨울철스마트폰 #과학원리",
+  "hashtags": [
+   "스마트폰방전",
+   "리튬이온",
+   "겨울철스마트폰",
+   "과학원리"
+  ],
+  "duration": 49.2,
+  "scenes": [
+   {
+    "narration": "영하 십 도 날씨에 스마트폰이 갑자기 꺼진 적 있으신가요?",
+    "on_screen_text": "",
+    "image_prompt": "A minimalist flat vector illustration of a smartphone screen showing a low battery warning icon in a cold winter snow setting, single object, solid background, clean style",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "배터리가 오십 퍼센트였는데 순식간에 영퍼센트가 되죠.",
+    "on_screen_text": "50%에서 0%로",
+    "image_prompt": "A minimalist flat vector illustration of a smartphone battery gauge dropping rapidly from half to empty, clean scientific style",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "대체 왜 추우면 배터리가 버티지 못하는 걸까요?",
+    "on_screen_text": "이유는?",
+    "image_prompt": "A minimalist flat vector illustration of a question mark floating above a smartphone chilling in ice crystals, science channel style",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "스마트폰 속에는 리튬이온 배터리가 들어 있습니다.",
+    "on_screen_text": "리튬이온 배터리",
+    "image_prompt": "A cross-section diagram of a smartphone interior showing a rectangular lithium-ion battery cell, clean vector style, no text",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "평소에는 이온들이 액체 전해질 속을 자유롭게 헤엄쳐 다닙니다.",
+    "on_screen_text": "자유로운 이동",
+    "image_prompt": "A magnified inset cross-section diagram showing tiny glowing ions flowing smoothly through liquid electrolyte channels, vector diagram",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "하지만 온도가 영하로 떨어지면 이 액체가 끈적하게 변합니다.",
+    "on_screen_text": "액체의 냉각",
+    "image_prompt": "A magnified inset cross-section diagram showing liquid electrolyte turning thick and sluggish with frozen crystal patterns, vector art",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이온들의 이동 속도가 평소보다 삼분의 일 이하로 느려지는 거죠.",
+    "on_screen_text": "속도 급감",
+    "image_prompt": "An arrow flow diagram showing ion particles moving very slowly and getting stuck in a narrowed path, clean scientific illustration",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "전기를 빠르게 공급하지 못하니 기기는 전원이 꺼진 것으로 착각합니다.",
+    "on_screen_text": "착각하는 기기",
+    "image_prompt": "A minimalist flat vector illustration of a smartphone with internal circuits showing a sudden electrical blockage and power cut, clean style",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "헐, 그럼 고장 난 건가요?",
+    "on_screen_text": "고장일까?",
+    "image_prompt": "A minimalist flat vector illustration of a smartphone with a worried expression rendered as abstract silhouette, clean style",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "아닙니다, 스마트폰을 따뜻하게 녹이면 전력이 다시 살아납니다.",
+    "on_screen_text": "따뜻하게 녹이면",
+    "image_prompt": "A minimalist flat vector illustration of a cold smartphone being warmed by gentle heat waves, recovery concept, clean vector art",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "겨울철 야외에서는 주머니 속에 넣어 체온을 유지해 주세요.",
+    "on_screen_text": "주머니에 쏙",
+    "image_prompt": "A minimalist flat vector illustration of a winter coat pocket safely holding a smartphone, warmth protection concept",
+    "image": "scene11.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 리튬이온 배터리는 저온에서 전해액의 점도가 높아져 이온 전도도가 감소하고 내부 저항이 증가함",
+   "확인: 배터리 자체의 영구적인 화학적 손상이 아니라 일시적인 성능 저하로, 온도가 오르면 원래 성능으로 돌아옴"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ }
+]
