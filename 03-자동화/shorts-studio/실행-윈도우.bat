@@ -11,7 +11,7 @@ if not exist .venv (
 )
 if not exist .env (
   copy .env.example .env > nul
-  notepad .env
+  echo 키는 대시보드의 설정 화면에서 넣으면 됩니다.
 )
 .venv\Scripts\python app.py
 pause
