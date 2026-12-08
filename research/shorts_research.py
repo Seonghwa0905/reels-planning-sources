@@ -1,75 +1,96 @@
-"""잘 되는 한국 이야기형/잡학 쇼츠를 모아 대본(자막)과 컷 속도를 분석. GitHub Actions 에서 실행."""
-import json, re, subprocess, sys, glob, os
+"""잘 되는 한국 이야기형/잡학 쇼츠를 YouTube Data API 로 찾고, Gemini 가 영상을 직접 보고 분석.
+GitHub Actions 에서 실행 (YT_* , GEMINI_API_KEY 비밀값 사용)."""
+import json, re, sys, time
 from pathlib import Path
+import requests
 
-OUT = Path("research/out")
-OUT.mkdir(parents=True, exist_ok=True)
-QUERIES = ["왜 그럴까 쇼츠", "몰랐던 사실 shorts", "숨겨진 이유 쇼츠", "알고 나면 소름 shorts",
-           "잡학 쇼츠", "이거 왜 이렇게 생겼을까 shorts", "아무도 모르는 이유 쇼츠", "반전 사실 쇼츠"]
+sys.path.insert(0, "03-자동화/shorts-studio")
+from studio import youtube, gemini, config  # noqa: E402
 
-def yt(args, timeout=300):
-    return subprocess.run(["yt-dlp", "--no-warnings", *args], capture_output=True, text=True, timeout=timeout)
+OUT = Path("research/out"); OUT.mkdir(parents=True, exist_ok=True)
+API = "https://www.googleapis.com/youtube/v3"
+tok = youtube.access_token()
+H = {"Authorization": f"Bearer {tok}"}
+QUERIES = ["왜 이렇게 생겼을까", "숨은 이유", "몰랐던 사실", "알고 보면", "의외의 이유", "잡학 상식",
+           "이거 왜 그런지 아세요", "진짜 이유", "소름 돋는 사실", "아무도 모르는"]
 
-cands = {}
+ids = set()
 for q in QUERIES:
-    p = yt(["-J", "--flat-playlist", f"ytsearch40:{q}"])
-    if p.returncode != 0:
-        print("search fail", q, p.stderr[-300:]); continue
-    for e in json.loads(p.stdout).get("entries", []):
-        if not e or not e.get("id"): continue
-        d = e.get("duration") or 0
-        if d and d > 75: continue
-        cands[e["id"]] = {"id": e["id"], "title": e.get("title"), "channel": e.get("channel") or e.get("uploader"),
-                          "views": e.get("view_count") or 0, "duration": d}
-print("candidates", len(cands))
-ranked = sorted(cands.values(), key=lambda x: -(x["views"] or 0))
-picked, per_ch = [], {}
-for c in ranked:
-    if per_ch.get(c["channel"], 0) >= 2: continue
-    picked.append(c); per_ch[c["channel"]] = per_ch.get(c["channel"], 0) + 1
-    if len(picked) >= 15: break
+    r = requests.get(f"{API}/search", headers=H, params={
+        "part": "id", "q": q + " #shorts", "type": "video", "videoDuration": "short", "order": "viewCount",
+        "regionCode": "KR", "relevanceLanguage": "ko", "publishedAfter": "2025-06-01T00:00:00Z", "maxResults": 25})
+    if r.status_code != 200:
+        print("search fail", q, r.status_code, r.text[:200]); continue
+    ids |= {it["id"]["videoId"] for it in r.json().get("items", [])}
+print("found", len(ids))
 
-def vtt_text(path):
-    lines, out, last = Path(path).read_text(encoding="utf-8", errors="ignore").splitlines(), [], ""
-    t = ""
-    for ln in lines:
-        m = re.match(r"(\d\d:\d\d:\d\d\.\d+) -->", ln)
-        if m: t = m.group(1)[3:8]; continue
-        ln = re.sub(r"<[^>]+>", "", ln).strip()
-        if not ln or ln.startswith(("WEBVTT", "Kind:", "Language:")) or ln == last: continue
-        out.append(f"[{t}] {ln}"); last = ln
-    return "\n".join(out)
+def iso_secs(d):
+    m = re.match(r"PT(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    return int(m.group(1) or 0) * 60 + int(m.group(2) or 0) if m else 999
 
+vids, idl = [], list(ids)
+for i in range(0, len(idl), 50):
+    r = requests.get(f"{API}/videos", headers=H, params={"part": "snippet,statistics,contentDetails", "id": ",".join(idl[i:i+50])})
+    for it in r.json().get("items", []):
+        sec = iso_secs(it["contentDetails"]["duration"])
+        lang = (it["snippet"].get("defaultAudioLanguage") or it["snippet"].get("defaultLanguage") or "")
+        if sec > 70 or (lang and not lang.startswith("ko")):
+            continue
+        if not re.search(r"[가-힣]", it["snippet"]["title"]):
+            continue
+        vids.append({"id": it["id"], "title": it["snippet"]["title"], "channel": it["snippet"]["channelTitle"],
+                     "views": int(it["statistics"].get("viewCount", 0)), "likes": int(it["statistics"].get("likeCount", 0) or 0),
+                     "duration": sec, "published": it["snippet"]["publishedAt"][:10],
+                     "tags": it["snippet"].get("tags", [])[:12]})
+vids.sort(key=lambda v: -v["views"])
+picked, per = [], {}
+for v in vids:
+    if per.get(v["channel"], 0) >= 2: continue
+    per[v["channel"]] = per.get(v["channel"], 0) + 1
+    picked.append(v)
+    if len(picked) >= 14: break
+(OUT / "candidates.json").write_text(json.dumps(vids[:60], ensure_ascii=False, indent=1), encoding="utf-8")
+print("picked", [(v["views"], v["title"]) for v in picked])
+
+PROMPT = """이 한국어 유튜브 쇼츠를 직접 보고 듣고 분석해 JSON 으로만 답하세요.
+- transcript: 내레이션/대사 전체를 시간과 함께 ("[0:00] 문장" 줄바꿈)
+- hook: {first_line: 첫 말 그대로, first_3s_visual: 0~3초 화면에 보이는 것, first_3s_text: 화면 글자, hook_type: 질문/반전 제시/결론 먼저/충격 숫자/공감/금지·경고 등}
+- title_on_screen: 영상 내내 고정된 제목 글자가 있으면 그대로
+- structure: [{t: "0~3초", role: "훅" 등, what: 무엇을 하는지}] 
+- twist_time: 반전·핵심 답이 나오는 시각(초)
+- ending: 끝나는 방식 (루프, 펀치라인, 질문 던지기, 구독 유도 등)
+- speech_style: 말투 특징과 예시 2개, 문장 평균 길이(글자), 말 속도(빠름/보통)
+- visuals: {source: 실사 영상/AI 그림/일러스트/짤/스톡, cuts: 장면 전환 횟수, avg_shot_sec: 평균 장면 길이, motion: 줌·패닝·흔들림 등 움직임, captions: 자막 위치·크기·색·강조 방식, layout: 화면 구성}
+- audio: 배경음악·효과음 사용
+- why_it_works: 조회수가 높은 이유 3가지"""
+
+SCHEMA = None
 results = []
-for c in picked:
-    url = f"https://www.youtube.com/shorts/{c['id']}"
-    d = OUT / c["id"]; d.mkdir(exist_ok=True)
-    info = yt(["-J", "--skip-download", url])
-    if info.returncode == 0:
-        j = json.loads(info.stdout)
-        c.update(views=j.get("view_count") or c["views"], duration=j.get("duration") or c["duration"],
-                 upload_date=j.get("upload_date"), description=(j.get("description") or "")[:300],
-                 tags=(j.get("tags") or [])[:15])
-    yt(["--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs", "ko.*,ko", "--sub-format", "vtt",
-        "-o", str(d / "sub"), url])
-    subs = glob.glob(str(d / "sub*.vtt"))
-    c["script"] = vtt_text(subs[0]) if subs else ""
-    v = yt(["-f", "worst[ext=mp4]/worst", "-o", str(d / "v.%(ext)s"), url], timeout=600)
-    vids = glob.glob(str(d / "v.*"))
-    if vids:
-        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", vids[0], "-vf", "select='gt(scene,0.3)',showinfo", "-f", "null", "-"],
-                           capture_output=True, text=True)
-        cuts = [float(x) for x in re.findall(r"pts_time:([\d.]+)", p.stderr)]
-        dur = c.get("duration") or 1
-        c["cuts"] = len(cuts); c["cut_times"] = [round(x, 1) for x in cuts[:40]]
-        c["avg_shot"] = round(dur / (len(cuts) + 1), 2)
-        for t in (0.2, 1.0, 3.0):
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", vids[0], "-frames:v", "1",
-                            "-vf", "scale=240:-1", str(d / f"f{t}.jpg")])
-        os.remove(vids[0])
-    else:
-        c["video_error"] = (v.stderr or "")[-200:]
-    results.append(c)
-    print(c["views"], c["channel"], c["title"], c.get("cuts"), bool(c["script"]))
+for v in picked:
+    body = {"contents": [{"role": "user", "parts": [
+        {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={v['id']}"}},
+        {"text": PROMPT}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+    try:
+        model, data = gemini._call_with_retry(["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"], body)
+        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+        v["analysis"] = json.loads(text); v["model"] = model
+    except Exception as e:
+        v["error"] = str(e)[:300]
+    results.append(v)
+    print(v["views"], v["title"], "ok" if "analysis" in v else v.get("error"))
+    (OUT / "results.json").write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+    time.sleep(4)
 
-(OUT / "results.json").write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+ok = [r for r in results if "analysis" in r]
+summary_prompt = ("아래는 조회수 높은 한국 잡학/이야기형 쇼츠들의 분석입니다. 공통 패턴을 뽑아 우리 채널 '너무 궁금해'"
+    "(일상 속 숨은 이유·반전을 AI 그림+AI 목소리로 50초 안에 설명)용 레시피를 한국어 마크다운으로 쓰세요.\n"
+    "1) 후킹 공식 8개 (빈칸 템플릿 + 실제 예시), 2) 초 단위 대본 골격, 3) 말투 규칙과 좋은/나쁜 문장 예, "
+    "4) 편집 규칙 (평균 장면 길이 초, 화면 움직임, 자막, 효과음), 5) 끝맺음 방식, 6) 하지 말 것.\n"
+    "각 규칙 옆에 근거가 된 영상 제목을 괄호로.\n\n" + json.dumps(ok, ensure_ascii=False)[:150000])
+try:
+    _, data = gemini._call_with_retry(["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+        {"contents": [{"role": "user", "parts": [{"text": summary_prompt}]}], "generationConfig": {"temperature": 0.3}})
+    (OUT / "recipe.md").write_text("".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]), encoding="utf-8")
+except Exception as e:
+    (OUT / "recipe.md").write_text(f"요약 실패: {e}", encoding="utf-8")
