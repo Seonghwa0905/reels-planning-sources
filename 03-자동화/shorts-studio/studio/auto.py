@@ -13,7 +13,7 @@ from pathlib import Path
 from . import config, db, gemini, produce, youtube
 
 KST = timezone(timedelta(hours=9))
-HISTORY = config.ROOT / "auto" / "history.json"
+HISTORY = config.ROOT / "auto" / "videos.json"  # 영상 목록 (검토 사이트가 읽음)
 OUT = config.ROOT / "auto_out"
 
 
@@ -68,12 +68,20 @@ def main() -> int:
     thumb = produce.video_dir(vid) / "thumbnail.jpg"
     if thumb.exists():
         shutil.copy(thumb, OUT / "thumbnail.jpg")
+    # 장면 그림(소스)도 함께 보관 → 검토 사이트에서 확인
+    from PIL import Image
+    for i in range(len(script.get("scenes", []))):
+        src = produce.video_dir(vid) / f"scene{i+1}.png"
+        if src.exists():
+            im = Image.open(src).convert("RGB")
+            im.thumbnail((720, 720))
+            im.save(OUT / f"scene{i+1}.jpg", quality=82)
     up = produce.upload_text(vid)
     print("영상 완료:", v["progress"])
 
-    # 4) 유튜브
+    # 4) 유튜브 (검토 없이 바로 올리는 설정일 때만. 기본은 검토 사이트에서 예약)
     yt_id, publish_at, yt_error = "", None, ""
-    if youtube.enabled():
+    if youtube.enabled() and os.getenv("AUTO_PUBLISH_WITHOUT_REVIEW", "").lower() in ("on", "true", "1"):
         try:
             publish_at = youtube.next_publish_time(publish_hour)
             yt_id = youtube.upload(final, up["title"], up["description"], script.get("hashtags", []), publish_at)
@@ -82,18 +90,38 @@ def main() -> int:
             yt_error = str(e)
             print("유튜브 업로드 실패:", yt_error)
 
-    # 5) 기록 + 알림 글
-    result = {
-        "date": datetime.now(KST).isoformat(timespec="minutes"),
+    # 5) 영상 목록에 기록 + 알림 글
+    now = datetime.now(KST)
+    tag = "short-" + now.strftime("%Y%m%d-%H%M")
+    entry = {
+        "id": tag,
+        "date": now.isoformat(timespec="minutes"),
         "topic": topic,
         "series": series,
         "title": up["title"],
-        "youtube_id": yt_id,
+        "description": up["description"],
+        "hashtags": script.get("hashtags", []),
+        "duration": round(sum(json.loads((produce.video_dir(vid) / "voice.json").read_text())["durs"]) + 0.3 * len(script["scenes"]), 1),
+        "scenes": [
+            {
+                "narration": sc.get("narration", ""),
+                "on_screen_text": sc.get("on_screen_text", ""),
+                "image_prompt": sc.get("image_prompt", ""),
+                "image": f"scene{i+1}.jpg" if (OUT / f"scene{i+1}.jpg").exists() else "",
+            }
+            for i, sc in enumerate(script.get("scenes", []))
+        ],
+        "hint": hint,
+        "fact_check": script.get("fact_check", []),
+        "status": "scheduled" if yt_id else "ready",
         "publish_at": publish_at.isoformat() if publish_at else "",
+        "youtube_id": yt_id,
+        "error": yt_error,
     }
-    history.append(result)
+    history.append(entry)
     save_history(history)
-    (OUT / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "tag.txt").write_text(tag, encoding="utf-8")
+    (OUT / "result.json").write_text(json.dumps(entry, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "title.txt").write_text(up["title"], encoding="utf-8")
     (OUT / "issue.md").write_text(issue_body(up, script, yt_id, publish_at, yt_error), encoding="utf-8")
     return 0
@@ -111,11 +139,11 @@ def issue_body(up: dict, script: dict, yt_id: str, publish_at, yt_error: str) ->
     else:
         if yt_error:
             lines += [f"⚠️ 유튜브 자동 업로드 실패: `{yt_error[:300]}`", ""]
+        site = os.getenv("REVIEW_SITE_URL", "").strip()
+        if site:
+            lines += [f"👀 **검토 사이트에서 보고 예약하기:** {site}", ""]
         lines += [
-            "📱 **업로드 방법 (1분)**",
-            "1. 아래 **영상 파일** 링크를 눌러 폰에 저장",
-            "2. 유튜브 앱 **+ → 동영상 업로드** → 저장한 영상 선택",
-            "3. 아래 제목·설명을 복사해 붙여넣기 → 공개 시간 예약",
+            "또는 직접 올리기: 아래 영상 파일 저장 → 유튜브 앱 + → 동영상 업로드 → 제목·설명 붙여넣기",
             "",
         ]
     lines += ["### 제목", "```", up["title"], "```", "### 설명", "```", up["description"], "```"]

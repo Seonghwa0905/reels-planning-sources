@@ -1,0 +1,48 @@
+"""검토 사이트의 [예약] 버튼이 실행하는 작업: 영상 하나를 유튜브에 예약 업로드하고 목록을 갱신.
+
+python -m studio.upload_job <영상ID> <공개시각 ISO, 예: 2026-12-10T18:00+09:00> <영상파일>
+"""
+import json
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from . import youtube
+from .auto import HISTORY
+
+
+def set_entry(vid: str, **fields) -> dict:
+    items = json.loads(HISTORY.read_text(encoding="utf-8"))
+    for it in items:
+        if it["id"] == vid:
+            it.update(fields)
+            HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+            return it
+    raise SystemExit(f"목록에 없는 영상: {vid}")
+
+
+def main() -> int:
+    vid, when, path = sys.argv[1], sys.argv[2], Path(sys.argv[3])
+    items = json.loads(HISTORY.read_text(encoding="utf-8"))
+    it = next((x for x in items if x["id"] == vid), None)
+    if not it:
+        print("목록에 없는 영상:", vid)
+        return 1
+    if not youtube.enabled():
+        set_entry(vid, status="failed", error="유튜브 연결 전입니다. 설정 안내서의 '유튜브 연결' 단계를 마쳐 주세요.")
+        return 0
+    try:
+        publish_at = datetime.fromisoformat(when) if when else None
+        if publish_at and publish_at <= datetime.now(timezone.utc) + timedelta(minutes=10):
+            raise ValueError("공개 시각이 너무 가깝거나 지났어요. 최소 15분 뒤로 다시 정해 주세요.")
+        yt_id = youtube.upload(path, it["title"], it["description"], [h.lstrip("#") for h in it.get("hashtags", [])], publish_at)
+        set_entry(vid, status="scheduled", youtube_id=yt_id, publish_at=publish_at.isoformat() if publish_at else "", error="")
+        print("예약 완료:", yt_id)
+    except Exception as e:
+        set_entry(vid, status="failed", error=str(e)[:500])
+        print("실패:", e)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
