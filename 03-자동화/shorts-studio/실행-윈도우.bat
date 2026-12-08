@@ -11,7 +11,6 @@ if not exist .venv (
 )
 if not exist .env (
   copy .env.example .env > nul
-  echo .env 파일을 만들었습니다. 메모장이 열리면 키를 붙여넣고 저장한 뒤 창을 닫으세요.
   notepad .env
 )
 .venv\Scripts\python app.py

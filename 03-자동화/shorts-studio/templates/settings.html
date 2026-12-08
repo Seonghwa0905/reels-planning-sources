@@ -1,6 +1,17 @@
 {% extends "base.html" %}
 {% block body %}
 <section class="card">
+  <h2>키 넣기</h2>
+  <form method="post" action="/settings/keys" class="stack">
+    <label>Gemini API 키 (대본·목소리) {{ "· 지금 저장됨: " ~ gemini_mask if gemini_mask }}<input name="gemini_key" placeholder="AIza… 로 시작" autocomplete="off"></label>
+    <label>Cloudflare 계정 ID {{ "· 지금 저장됨: " ~ cf_acc_mask if cf_acc_mask }}<input name="cf_account" placeholder="32자리 영문·숫자" autocomplete="off"></label>
+    <label>Cloudflare API 토큰 {{ "· 지금 저장됨: " ~ cf_tok_mask if cf_tok_mask }}<input name="cf_token" placeholder="cfut_… 로 시작" autocomplete="off"></label>
+    <label>이미지 방식<select name="provider"><option value="cloudflare" {% if provider=="cloudflare" %}selected{% endif %}>Cloudflare FLUX (진짜 그림)</option><option value="placeholder" {% if provider=="placeholder" %}selected{% endif %}>테스트용 무늬 (키 없이)</option></select></label>
+    <div class="row"><button class="primary">저장</button><span class="muted small">비워 둔 칸은 기존 값을 그대로 둡니다. 저장 즉시 적용돼요.</span></div>
+  </form>
+</section>
+
+<section class="card">
   <h2>연결 상태</h2>
   <table class="list">
     <tr><td>Gemini 키 (대본·음성)</td><td>{{ "✓ 있음" if has_gemini else "✗ .env 에 GEMINI_API_KEY 필요" }}</td></tr>

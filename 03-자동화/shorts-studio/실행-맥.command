@@ -10,8 +10,6 @@ if [ ! -d .venv ]; then
 fi
 if [ ! -f .env ]; then
   cp .env.example .env
-  echo ".env 파일을 만들었습니다. 텍스트 편집기에서 키를 붙여넣고 저장하세요."
-  open -e .env
-  read -p "저장했으면 Enter 를 누르세요"
+  echo "키는 대시보드의 설정 화면에서 넣으면 됩니다."
 fi
 .venv/bin/python app.py

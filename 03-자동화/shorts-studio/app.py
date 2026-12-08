@@ -215,8 +215,15 @@ def settings(request: Request, tested: str = ""):
         "style": config.STYLE_PATH.read_text(encoding="utf-8") if config.STYLE_PATH.exists() else "",
         "results": getattr(request.app.state, "test_results", None) if tested else None,
         "root": str(config.ROOT),
+        "gemini_mask": _mask(config.gemini_key()),
+        "cf_acc_mask": _mask(config.env("CF_ACCOUNT_ID")),
+        "cf_tok_mask": _mask(config.env("CF_API_TOKEN")),
     }
     return tpl.TemplateResponse(request, "settings.html", ctx)
+
+
+def _mask(v: str) -> str:
+    return f"{v[:6]}…{v[-4:]}" if len(v) > 12 else ("있음" if v else "")
 
 
 @app.post("/settings/test")
@@ -243,6 +250,36 @@ def _ping_tts():
     with tempfile.TemporaryDirectory() as t:
         dur = gemini.speak("연결 테스트입니다.", Path(t) / "t.wav")
     return f"{config.tts_voice()} 목소리, {dur:.1f}초 음성 생성 성공"
+
+
+@app.post("/settings/keys")
+def save_keys(gemini_key: str = Form(""), cf_account: str = Form(""), cf_token: str = Form(""), provider: str = Form("cloudflare")):
+    import re
+
+    def clean(v: str) -> str:
+        return re.sub(r"[\s'\"<>]", "", v)
+
+    updates = {"IMAGE_PROVIDER": provider if provider in ("cloudflare", "placeholder") else "cloudflare"}
+    if clean(gemini_key):
+        updates["GEMINI_API_KEY"] = clean(gemini_key)
+    if clean(cf_account):
+        updates["CF_ACCOUNT_ID"] = clean(cf_account)
+    if clean(cf_token):
+        updates["CF_API_TOKEN"] = clean(cf_token)
+    env_path = config.ROOT / ".env"
+    lines = env_path.read_text(encoding="utf-8-sig").splitlines() if env_path.exists() else []
+    done = set()
+    for i, ln in enumerate(lines):
+        k = ln.split("=", 1)[0].strip()
+        if k in updates:
+            lines[i] = f"{k}={updates[k]}"
+            done.add(k)
+    lines += [f"{k}={v}" for k, v in updates.items() if k not in done]
+    env_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for k, v in updates.items():
+        os.environ[k] = v
+    app.state.test_results = [("키 저장", True, "저장했습니다. 아래 [연결 테스트]로 확인하세요.")]
+    return back("/settings?tested=1")
 
 
 @app.post("/settings/files")
