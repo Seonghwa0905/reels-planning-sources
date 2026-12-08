@@ -34,8 +34,13 @@ def text_models() -> list[str]:
     return [m.strip() for m in raw.split(",") if m.strip()]
 
 
+def tts_models() -> list[str]:
+    raw = env("GEMINI_TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts")
+    return [m.strip() for m in raw.split(",") if m.strip()]
+
+
 def tts_model() -> str:
-    return env("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
+    return tts_models()[0]
 
 
 def tts_voice() -> str:

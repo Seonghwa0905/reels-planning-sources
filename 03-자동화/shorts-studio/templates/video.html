@@ -86,10 +86,16 @@
       <div class="platform">
         <h3>유튜브 쇼츠 <span class="badge">반자동</span></h3>
         <ol class="steps">
+          {% if in_cloud %}
+          <li><a class="button" href="{{ video_url }}" download="{{ v.topic }}.mp4">영상 내려받기</a>
+              <span class="muted small">폰이면 갤러리/파일에 저장됩니다</span></li>
+          {% else %}
           <li><form method="post" action="/videos/{{ v.id }}/open-folder" class="inline"><button>영상 폴더 열기</button></form>
               <a href="{{ video_url }}" download="{{ v.topic }}.mp4" class="small">또는 내려받기</a></li>
+          {% endif %}
           <li><button type="button" data-copy="yt-title">제목 복사</button> <button type="button" data-copy="yt-desc">설명 복사</button></li>
-          <li><a class="button primary" href="https://www.youtube.com/upload" target="_blank">유튜브 업로드 페이지 열기</a></li>
+          <li><a class="button primary" href="https://www.youtube.com/upload" target="_blank">유튜브 업로드 페이지 열기</a>
+              <span class="muted small">폰에서는 유튜브 앱의 + 버튼 → 동영상 업로드</span></li>
           <li class="muted small">final.mp4 를 끌어다 놓고 제목·설명 붙여넣기 → 사실적인 AI 장면이 있으면 "변경되거나 합성된 콘텐츠: 예" → 공개 시간 예약</li>
         </ol>
         <input id="yt-title" value="{{ up.title }}" readonly>

@@ -17,7 +17,8 @@ from fastapi.templating import Jinja2Templates
 
 from studio import config, db, gemini, images, produce, render
 
-HOST, PORT = "127.0.0.1", 8765
+HOST, PORT = os.getenv("STUDIO_HOST", "127.0.0.1"), int(os.getenv("STUDIO_PORT", "8765"))
+IN_CLOUD = bool(os.getenv("CODESPACES"))
 
 app = FastAPI(title="쇼츠 스튜디오")
 app.mount("/static", StaticFiles(directory=config.ROOT / "static"), name="static")
@@ -108,6 +109,7 @@ def video_page(request: Request, vid: int):
         "thumb_url": file_url(vid, "thumbnail.jpg"),
         "up": produce.upload_text(vid) if s else None,
         "busy": v["status"] in ("scripting", "producing"),
+        "in_cloud": IN_CLOUD,
     }
     return tpl.TemplateResponse(request, "video.html", ctx)
 

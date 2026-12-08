@@ -128,8 +128,7 @@ def ping_text() -> str:
 
 # ---------------------------------------------------------------- 음성
 
-def speak(text: str, out_wav: Path, voice: str | None = None) -> float:
-    """문장을 읽은 WAV 파일을 만들고 길이(초)를 돌려줍니다."""
+def _tts_pcm(text: str, voice: str | None = None) -> tuple[bytes, int]:
     body = {
         "contents": [{"parts": [{"text": text}]}],
         "generationConfig": {
@@ -137,20 +136,76 @@ def speak(text: str, out_wav: Path, voice: str | None = None) -> float:
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice or config.tts_voice()}}},
         },
     }
-    _, data = _call_with_retry([config.tts_model()], body, tries_per_model=5)
+    _, data = _call_with_retry(config.tts_models(), body, tries_per_model=3)
     part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
-    pcm = base64.b64decode(part["data"])
     rate = 24000
     m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
     if m:
         rate = int(m.group(1))
-    out_wav.parent.mkdir(parents=True, exist_ok=True)
-    with wave.open(str(out_wav), "wb") as w:
+    return base64.b64decode(part["data"]), rate
+
+
+def _write_wav(path: Path, pcm: bytes, rate: int) -> float:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(path), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
         w.setframerate(rate)
         w.writeframes(pcm)
     return len(pcm) / 2 / rate
+
+
+def speak(text: str, out_wav: Path, voice: str | None = None) -> float:
+    """문장 하나를 읽은 WAV 파일을 만들고 길이(초)를 돌려줍니다."""
+    pcm, rate = _tts_pcm(text, voice)
+    return _write_wav(out_wav, pcm, rate)
+
+
+def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = None) -> list[float]:
+    """영상 한 편의 내레이션을 한 번의 요청으로 읽고 장면별로 나눕니다.
+    (무료 등급은 음성 요청 횟수가 하루 몇 번으로 제한돼서, 장면마다 따로 요청하지 않습니다.)"""
+    import subprocess
+
+    prompt = "차분하고 또렷한 한국어 과학 해설자 톤으로 읽어 주세요. 문단 사이에는 1초씩 쉬어 주세요.\n\n" + "\n\n".join(
+        n.strip() for n in narrations
+    )
+    pcm, rate = _tts_pcm(prompt, voice)
+    total = len(pcm) / 2 / rate
+    n = len(narrations)
+    cuts: list[float] = []
+    if n > 1:
+        full = out_wavs[0].parent / "narration_full.wav"
+        _write_wav(full, pcm, rate)
+        p = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-i", str(full), "-af", "silencedetect=noise=-35dB:d=0.35", "-f", "null", "-"],
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+        )
+        sil, start = [], None
+        for line in p.stderr.splitlines():
+            m1 = re.search(r"silence_start: ([\d.]+)", line)
+            m2 = re.search(r"silence_end: ([\d.]+) \| silence_duration: ([\d.]+)", line)
+            if m1:
+                start = float(m1.group(1))
+            elif m2 and start is not None:
+                end, dur = float(m2.group(1)), float(m2.group(2))
+                if 0.3 < start and end < total - 0.3:
+                    sil.append((dur, (start + end) / 2))
+                start = None
+        if len(sil) >= n - 1:
+            cuts = sorted(mid for _, mid in sorted(sil, reverse=True)[: n - 1])
+        else:  # 쉬는 구간을 못 찾으면 글자 수 비율로 나눔
+            weights = [max(len(x), 1) for x in narrations]
+            acc, cuts = 0.0, []
+            for w in weights[:-1]:
+                acc += total * w / sum(weights)
+                cuts.append(acc)
+    bounds = [0.0] + cuts + [total]
+    durs = []
+    for i, wav in enumerate(out_wavs):
+        a = int(bounds[i] * rate) * 2
+        b = int(bounds[i + 1] * rate) * 2
+        durs.append(_write_wav(wav, pcm[a:b], rate))
+    return durs
 
 
 # ---------------------------------------------------------------- 주제 추천

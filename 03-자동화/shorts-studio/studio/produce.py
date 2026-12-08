@@ -70,21 +70,19 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
                 images.generate(sc["image_prompt"], img, seed=None)
                 key.write_text(sc["image_prompt"], encoding="utf-8")
 
-            # 2) 음성
-            durs = []
-            for i, sc in enumerate(scenes):
-                wav = d / f"scene{i+1}.wav"
-                meta = d / f"scene{i+1}.voice.json"
-                sig = _h(sc["narration"] + config.tts_voice() + config.tts_model())
-                if wav.exists() and meta.exists():
-                    m = json.loads(meta.read_text(encoding="utf-8"))
-                    if m.get("sig") == sig:
-                        durs.append(m["dur"])
-                        continue
-                db.update(vid, progress=f"음성 생성 중 ({i+1}/{n})")
-                dur = gemini.speak(sc["narration"], wav)
-                meta.write_text(json.dumps({"sig": sig, "dur": dur}), encoding="utf-8")
-                durs.append(dur)
+            # 2) 음성: 영상 한 편을 한 번에 읽고 장면별로 나눔 (무료 한도 절약)
+            meta = d / "voice.json"
+            sig = _h("|".join(sc["narration"] for sc in scenes) + config.tts_voice())
+            wavs = [d / f"scene{i+1}.wav" for i in range(n)]
+            durs = None
+            if meta.exists() and all(w.exists() for w in wavs):
+                m = json.loads(meta.read_text(encoding="utf-8"))
+                if m.get("sig") == sig:
+                    durs = m["durs"]
+            if durs is None:
+                db.update(vid, progress="음성 생성 중")
+                durs = gemini.speak_all([sc["narration"] for sc in scenes], wavs)
+                meta.write_text(json.dumps({"sig": sig, "durs": durs}), encoding="utf-8")
 
             # 3) 장면 영상
             from .fonts import ensure_fonts

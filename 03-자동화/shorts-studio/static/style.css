@@ -45,3 +45,10 @@ form.inline { display:inline; }
 code { background:#eef0f3; padding:1px 5px; border-radius:4px; }
 input[type=checkbox] { width:auto; }
 .flash { background:#e6f4ea; border-radius:8px; padding:10px 14px; font-weight:600; }
+@media (max-width: 640px) {
+  main { padding:12px; } .top { padding:10px 12px; gap:12px; } .top nav { gap:10px; font-size:14px; }
+  .stats { gap:8px; } .stat { padding:10px; } .stat b { font-size:22px; }
+  .scene-row { flex-direction:column; } .thumb { width:100%; height:auto; aspect-ratio:1; }
+  .row input, .row select { min-width:100%; } .list td { padding:8px 4px; }
+  .head-row { flex-wrap:wrap; } h1 { font-size:19px; }
+}
