@@ -27,7 +27,7 @@ def available() -> bool:
 def _ensure_sfx() -> dict:
     """효과음을 FFmpeg 로 직접 합성 (저작권 걱정 없음). assets/sfx 에 파일이 있으면 그걸 씀."""
     SFX_OUT.mkdir(parents=True, exist_ok=True)
-    whoosh, pop = SFX_OUT / "whoosh.wav", SFX_OUT / "pop.wav"
+    whoosh, pop, impact = SFX_OUT / "whoosh.wav", SFX_OUT / "pop.wav", SFX_OUT / "impact.wav"
     user_whoosh = render._pick(config.SFX_DIR, "whoosh") or render._pick(config.SFX_DIR, "transition")
     user_pop = render._pick(config.SFX_DIR, "pop")
     ff = render.ffmpeg_bin()
@@ -44,7 +44,15 @@ def _ensure_sfx() -> dict:
         render.run([ff, "-y", "-f", "lavfi", "-i",
                     "aevalsrc='0.9*sin(2*PI*(500+1800*exp(-35*t))*t)*exp(-22*t)':d=0.25:s=44100",
                     "-ac", "2", str(pop)])
-    return {"whoosh": "sfx/whoosh.wav", "pop": "sfx/pop.wav"}
+    user_impact = render._pick(config.SFX_DIR, "impact")
+    if user_impact:
+        shutil.copy(user_impact, impact)
+    elif not impact.exists():
+        # 반전 순간 '쿵': 낮은 음이 빠르게 내려가며 사라짐 + 살짝 잔향
+        render.run([ff, "-y", "-f", "lavfi", "-i",
+                    "aevalsrc='0.9*sin(2*PI*(45+90*exp(-9*t))*t)*exp(-4*t)+0.15*(random(0)-0.5)*exp(-30*t)':d=0.9:s=44100",
+                    "-af", "aecho=0.6:0.4:60:0.25,lowpass=f=1800", "-ac", "2", str(impact)])
+    return {"whoosh": "sfx/whoosh.wav", "pop": "sfx/pop.wav", "impact": "sfx/impact.wav"}
 
 
 def _chunks(narration: str, dur: float, keyword: str) -> list[dict]:
@@ -83,6 +91,7 @@ def render_video(scenes: list[dict], images: list[Path], wavs: list[Path], durs:
             "label": "",  # 라벨은 정신없어서 끔 (2026-12-08 피드백)
             "chunks": _chunks(sc.get("narration", ""), d, sc.get("keyword", "")),
             "number": (sc.get("big_number") or "").strip(),
+            "twist": bool(sc.get("twist")),
         })
     music = ""
     bgm = render._pick(config.MUSIC_DIR)
