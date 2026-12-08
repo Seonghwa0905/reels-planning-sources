@@ -79,6 +79,7 @@ SCRIPT_SCHEMA = {
         "title_line2": {"type": "STRING"},
         "description": {"type": "STRING"},
         "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "tags": {"type": "ARRAY", "items": {"type": "STRING"}},
         "scenes": {
             "type": "ARRAY",
             "items": {
@@ -96,7 +97,7 @@ SCRIPT_SCHEMA = {
         "next_teaser": {"type": "STRING"},
         "fact_check": {"type": "ARRAY", "items": {"type": "STRING"}},
     },
-    "required": ["title", "hook_text", "title_line1", "title_line2", "description", "hashtags", "scenes", "next_teaser", "fact_check"],
+    "required": ["title", "hook_text", "title_line1", "title_line2", "description", "hashtags", "tags", "scenes", "next_teaser", "fact_check"],
 }
 
 

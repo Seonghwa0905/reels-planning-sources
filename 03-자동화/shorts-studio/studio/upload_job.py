@@ -35,7 +35,7 @@ def main() -> int:
         publish_at = datetime.fromisoformat(when) if when else None
         if publish_at and publish_at <= datetime.now(timezone.utc) + timedelta(minutes=10):
             raise ValueError("공개 시각이 너무 가깝거나 지났어요. 최소 15분 뒤로 다시 정해 주세요.")
-        yt_id = youtube.upload(path, it["title"], it["description"], [h.lstrip("#") for h in it.get("hashtags", [])], publish_at)
+        yt_id = youtube.upload(path, it["title"], it["description"], (it.get("tags") or []) + [h.lstrip("#") for h in it.get("hashtags", []) if h.lstrip("#") not in (it.get("tags") or [])], publish_at)
         set_entry(vid, status="scheduled", youtube_id=yt_id, publish_at=publish_at.isoformat() if publish_at else "", error="")
         print("예약 완료:", yt_id)
     except Exception as e:
