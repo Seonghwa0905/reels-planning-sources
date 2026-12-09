@@ -197,5 +197,99 @@
   "publish_at": "",
   "youtube_id": "",
   "error": ""
+ },
+ {
+  "id": "short-20261209-1108",
+  "date": "2026-12-09T11:08+09:00",
+  "topic": "엘리베이터가 밑으로 추락할 때 살아남는 유일한 방법",
+  "series": "",
+  "title": "엘리베이터가 추락할 때 살아남는 진짜 방법",
+  "description": "엘리베이터가 밑으로 추락할 때 살아남는 유일한 방법은 뭘까요? 영화처럼 점프를 하면 살 수 있을지, 실제로 어떻게 행동해야 하는지 알려드립니다. 매일 타는 엘리베이터에서 혹시 모를 비상 상황에 대비하는 필수 생활 상식을 알아보세요.\n\n다음 편: 비행기 창문에 난 작은 구멍의 진짜 용도는?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#엘리베이터추락 #상식 #쇼츠",
+  "hashtags": [
+   "엘리베이터추락",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "엘리베이터 추락",
+   "엘리베이터 사고",
+   "엘리베이터 갇혔을때",
+   "엘리베이터 점프",
+   "추락 사고 대처법",
+   "생활 상식",
+   "잡학",
+   "신기한 사실",
+   "알쓸신잡",
+   "몰랐던 사실",
+   "엘리베이터추락",
+   "상식",
+   "쇼츠"
+  ],
+  "duration": 40.0,
+  "scenes": [
+   {
+    "narration": "엘리베이터를 타고 가는데, 갑자기 뚝 떨어진다면 어떨까요?",
+    "on_screen_text": "갑자기 추락?",
+    "image_prompt": "A cute vector illustration of a terrified person inside a falling elevator.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "바닥에 부딪히기 직전에 점프하면 살 수 있다는 얘기, 들어보셨죠?",
+    "on_screen_text": "점프하면 산다?",
+    "image_prompt": "A simple flat illustration of a person jumping inside an elevator.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "결론부터 말씀드리면, 이거 진짜 위험한 행동이에요.",
+    "on_screen_text": "절대 금지",
+    "image_prompt": "A simple flat illustration of a red warning sign with a person jumping.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "우리가 떨어지는 속도보다 정확히 타이밍을 맞추는 건 불가능하거든요.",
+    "on_screen_text": "타이밍 불가능",
+    "image_prompt": "A simple flat illustration of a clock and a falling box representing speed.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "게다가 천장에 머리를 박거나 더 크게 다치게 돼요.",
+    "on_screen_text": "머리 부상",
+    "image_prompt": "A simple flat illustration of a person bumping their head on a ceiling.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "진짜 살아남는 방법은 따로 있어요.",
+    "on_screen_text": "진짜 방법은?",
+    "image_prompt": "A simple flat illustration of a lightbulb moment inside an elevator.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "바닥에 완전히 누워서 충격을 온몸으로 분산시켜야 해요.",
+    "on_screen_text": "바닥에 눕기",
+    "image_prompt": "A simple flat illustration of a person lying flat on the floor for safety.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "머리와 목을 감싸고 최대한 뼈를 보호하는 거죠.",
+    "on_screen_text": "머리 감싸기",
+    "image_prompt": "A simple flat illustration of a person protecting their head with hands.",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "다음에 이런 일이 생기면, 점프하지 말고 꼭 엎드리세요.",
+    "on_screen_text": "기억하기",
+    "image_prompt": "A simple flat illustration of a thumbs up sign representing a safe tip.",
+    "image": "scene9.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 엘리베이터 추락 시 바닥에 눕는 자세가 충격 분산에 가장 유리하다는 전문가 의견이 존재함.",
+   "확인: 추락 직전 점프는 물리적으로 타이밍 맞기가 불가능하며 더 위험하다."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
