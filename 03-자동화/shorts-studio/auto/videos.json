@@ -95,5 +95,100 @@
   "youtube_id": "",
   "error": "",
   "requested_at": "2026-12-09T01:15:54.018Z"
+ },
+ {
+  "id": "short-20261209-1023",
+  "date": "2026-12-09T10:23+09:00",
+  "topic": "눈 오는 날 유독 최신 LED 신호등에만 눈이 하얗게 쌓이는 진짜 이유",
+  "series": "",
+  "title": "LED 신호등에만 눈이 쌓이는 진짜 이유",
+  "description": "겨울철 눈 오는 날 LED 신호등에만 눈이 덮이는 이유는 뭘까요? 옛날 백열전구 신호등은 뜨거운 열이 나와 눈이 쉽게 녹았지만, 최신 LED 신호등은 전기를 아끼는 대신 열이 거의 나지 않습니다. 이 때문에 눈이 녹지 않고 신호등을 가리게 되면서 최근에는 열선이나 방설 커버를 설치하고 있습니다. 겨울철 눈길 운전 시 신호가 가려져 있을 수 있으니 항상 서행 운전하세요.\n\n다음 편: 겨울철 아파트 복도 창문, 왜 다 닫아두면 안 될까?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#LED신호등 #상식 #쇼츠",
+  "hashtags": [
+   "LED신호등",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "신호등 눈 쌓임",
+   "LED 신호등 눈",
+   "겨울 신호등 안보임",
+   "신호등 열선",
+   "LED 단점",
+   "백열전구 신호등",
+   "겨울철 운전 상식",
+   "생활상식",
+   "잡학",
+   "상식",
+   "너무 궁금해",
+   "LED신호등",
+   "쇼츠"
+  ],
+  "duration": 37.5,
+  "scenes": [
+   {
+    "narration": "LED 신호등에만 눈이 쌓이는 진짜 이유, 아세요?",
+    "on_screen_text": "",
+    "image_prompt": "A cute, simple vector illustration of a snowy city street with a traffic light completely covered in white snow, minimalist winter cartoon style.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "눈 오는 날 신호등을 보면 색깔이 안 보일 때가 있죠.",
+    "on_screen_text": "신호가 안 보여?",
+    "image_prompt": "A driver in a cute small car looking confused at a completely white snow-covered traffic light, minimalist cartoon illustration.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "옛날 백열전구 신호등은 멀쩡했는데 말이에요.",
+    "on_screen_text": "옛날엔 멀쩡했다?",
+    "image_prompt": "An old vintage round incandescent traffic light in the snow, clean and clearly glowing red with no snow on it, cute simple art style.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "고장 난 게 아니라 사실 전기 효율이 너무 좋아서 그래요.",
+    "on_screen_text": "고장이 아니다?",
+    "image_prompt": "A smiling modern traffic light character wearing glasses looking smart, cute flat vector illustration.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "옛날 전구는 표면이 백 도까지 올라가서 눈을 녹였거든요.",
+    "on_screen_text": "표면 온도 100도",
+    "image_prompt": "An old incandescent light bulb radiating hot orange heat waves melting snowflakes into water droplets instantly, simple diagram style.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "근데 엘이디는 열을 거의 내지 않거든요.",
+    "on_screen_text": "열이 안 나온다",
+    "image_prompt": "A cool LED traffic light bulb with cold blue ice crystals around it, flat minimalist illustration.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그러다 보니 눈이 녹지 않고 그대로 쌓이는 거죠.",
+    "on_screen_text": "녹지 않고 차곡차곡",
+    "image_prompt": "Heavy snowflakes sticking and piling up thick layer by layer on the flat surface of an LED lamp cover, cute educational illustration.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그래서 요즘은 신호등에 열선을 따로 붙이기도 한대요.",
+    "on_screen_text": "신호등용 열선 등장",
+    "image_prompt": "A modern traffic light with tiny red heating wires warming the front glass cover to clear the snow, simple diagram illustration.",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "전기는 아꼈지만 눈 치우는 일이 늘어난 셈이에요.",
+    "on_screen_text": "",
+    "image_prompt": "A whimsical illustration showing an energy-saving green leaf icon and a baffled traffic light covered in snow side by side, soft pastel colors.",
+    "image": "scene9.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 기존 백열전구 신호등은 표면 온도가 약 80~100℃까지 올라가 눈이 닿으면 바로 녹았음.",
+   "확인: LED 신호등은 에너지 효율이 높으나 열 발생이 적어 폭설 시 눈이 쌓이는 단점이 존재함.",
+   "확인: 이를 해결하기 위해 최근 지자체와 경찰청에서 열선 내장형 커버 및 방설 장치를 설치하고 있음."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
