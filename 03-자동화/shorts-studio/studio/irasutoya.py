@@ -17,7 +17,7 @@ from . import config
 
 FEED = "https://www.irasutoya.com/feeds/posts/summary"
 MAX_PER_VIDEO = 20
-BG = (255, 248, 236)  # 따뜻한 크림색 배경 (모든 장면 통일)
+BG = (255, 255, 255)  # 흰 배경 (いらすとや 그림 배경과 같게, 모든 장면 통일)
 UA = {"user-agent": "shorts-studio/1.0 (personal YouTube channel; few requests per day)"}
 
 
