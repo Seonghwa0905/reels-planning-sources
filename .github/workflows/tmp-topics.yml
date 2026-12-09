@@ -1,0 +1,31 @@
+name: 임시 주제 테스트
+on:
+  push:
+    branches: ["claude/relatable-topics-*"]
+    paths: [".github/workflows/tmp-topics.yml"]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 03-자동화/shorts-studio
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          from studio import gemini, db, produce
+          ts = gemini.suggest_topics(12, "", "", [])
+          print("=== 후보 12개"); [print(" -", t) for t in ts]
+          best = gemini.pick_topic(ts)
+          print("=== 1위:", best)
+          vid = db.add(best, "")
+          produce.make_script(vid)
+          s = db.get(vid)["script_obj"] or {}
+          print("=== 제목:", s.get("title"))
+          for sc in s.get("scenes", [])[:4]: print("  >", sc["narration"])
+          PY
