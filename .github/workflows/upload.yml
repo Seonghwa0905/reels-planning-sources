@@ -32,7 +32,7 @@ jobs:
           python-version: "3.12"
 
       - name: 준비
-        run: pip install -q requests
+        run: pip install -q -r requirements.txt
 
       - name: 영상 파일 받기
         env:
