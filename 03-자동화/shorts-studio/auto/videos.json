@@ -1,1 +1,98 @@
-[]
+[
+ {
+  "id": "short-20261209-0948",
+  "date": "2026-12-09T09:48+09:00",
+  "topic": "산타의 썰매를 끄는 루돌프는 왜 전부 암컷일까?",
+  "series": "",
+  "title": "루돌프가 사실 암컷인 진짜 이유",
+  "description": "크리스마스에 산타 썰매를 끄는 루돌프는 왜 전부 암컷일까요? 크리스마스 카드나 그림 속에서 멋진 뿔을 달고 썰매를 끄는 순록들에게는 놀라운 비밀이 있습니다. 수컷 순록은 늦가을에 뿔이 전부 떨어지지만, 암컷 순록은 한겨울에도 뿔을 유지하기 때문입니다. 동심 가득한 루돌프 이야기 속에 숨은 재미있는 생물학 상식을 확인해 보세요.\n\n다음 편: 다음 편: 산타클로스는 왜 항상 빨간 옷만 입을까?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#루돌프 #상식 #쇼츠",
+  "hashtags": [
+   "루돌프",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "루돌프 암컷 이유",
+   "산타 썰매 순록",
+   "루돌프 뿔 비밀",
+   "순록 뿔 빠지는 시기",
+   "크리스마스 루돌프",
+   "순록 암수 구별",
+   "겨울 순록 뿔",
+   "생활상식",
+   "잡학",
+   "신기한 사실",
+   "알쓸신잡",
+   "루돌프",
+   "상식",
+   "쇼츠"
+  ],
+  "duration": 35.9,
+  "scenes": [
+   {
+    "narration": "루돌프가 사실 암컷인 진짜 이유, 아세요?",
+    "on_screen_text": "",
+    "image_prompt": "A cute reindeer with big antlers pulling a wooden sleigh in a magical starry winter sky, simple warm illustration",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "크리스마스에 뿔 달린 순록이 썰매 끄는 모습 익숙하시죠.",
+    "on_screen_text": "산타의 썰매",
+    "image_prompt": "A gentle reindeer pulling a sleigh piled with wrapped Christmas gifts on snow, soft cute art style",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 생물학적으로 보면 이 순록들은 전부 암컷이래요.",
+    "on_screen_text": "전부 암컷?",
+    "image_prompt": "A cute reindeer tilting its head curiously with a floating question mark, simple flat vector",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "비밀은 머리에 멋지게 자란 뿔에 숨어 있어요.",
+    "on_screen_text": "비밀은 뿔!",
+    "image_prompt": "Close-up of impressive branching antlers on a cute cartoon reindeer, clean vector illustration",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "수컷 순록은 늦가을이 되면 뿔이 싹 떨어져 버리거든요.",
+    "on_screen_text": "수컷: 늦가을에 탈각",
+    "image_prompt": "A male reindeer in an autumn forest looking shocked with antlers fallen on the ground, cute illustration",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "반대로 암컷 순록은 겨울 내내 뿔을 그대로 유지해요.",
+    "on_screen_text": "암컷: 겨울에도 유지",
+    "image_prompt": "A female reindeer standing proudly in snowy forest with large majestic antlers, bright cheerful vector",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "즉 십이월에 뿔 달린 순록은 거의 백 퍼센트 암컷인 거죠.",
+    "on_screen_text": "12월에는 100% 암컷",
+    "image_prompt": "A neat calendar page showing the month of December with a cute reindeer icon, flat graphic art",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "산타 할아버지 썰매는 사실 든든한 누나들이 끌었던 거예요.",
+    "on_screen_text": "든든한 누나 순록들",
+    "image_prompt": "Santa riding his sled led by strong and happy female reindeer across the moonlit sky, fairytale illustration",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "올 크리스마스엔 루돌프 누나한테 고마워해야겠네요.",
+    "on_screen_text": "고마워요 루돌프 누나!",
+    "image_prompt": "A cheerful child smiling and offering a carrot to a gentle reindeer beside a Christmas tree, heartwarming cute style",
+    "image": "scene9.jpg"
+   }
+  ],
+  "hint": "크리스마스",
+  "fact_check": [
+   "확인: 수컷 순록은 번식기(10~11월)가 끝난 늦가을에서 초겨울 사이에 뿔이 탈각됩니다.",
+   "확인: 암컷 순록은 겨울 동안 뿔을 유지하며, 봄철 출산기(4~5월) 전후에 뿔이 빠집니다.",
+   "확인: 거세된 수컷 순록도 겨울까지 뿔을 유지하는 경우가 있으나, 자연 상태에서 12월 말 뿔이 있는 야생 성체 순록은 암컷으로 보는 것이 생물학적으로 타당합니다."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ }
+]
