@@ -190,5 +190,99 @@
   "youtube_id": "",
   "error": "",
   "requested_at": "2026-12-09T02:09:23.829Z"
+ },
+ {
+  "id": "short-20261209-1208",
+  "date": "2026-12-09T12:08+09:00",
+  "topic": "에베레스트 산에 시신 300구가 그대로 방치된 진짜 이유",
+  "series": "",
+  "title": "에베레스트에 시신 300구가 방치된 진짜 이유",
+  "description": "에베레스트 산에 시신 300구가 그대로 방치된 이유는 뭘까요? 세계 최고봉 에베레스트에는 지금까지 300구가 넘는 등반가 시신이 남아 있습니다. 시신을 수습하지 못하는 것은 매정해서가 아니라, 시신 한 구를 가져오기 위해 여러 명의 목숨을 걸어야 하는 혹독한 데스존의 현실 때문입니다. 에베레스트에 시신이 남아있는 진짜 이유를 알아봅니다.\n\n다음 편: 우주정거장 우주비행사들은 빨래를 어떻게 할까요?\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#에베레스트 #상식 #쇼츠",
+  "hashtags": [
+   "에베레스트",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "에베레스트 시신 방치 이유",
+   "에베레스트 시신 수습",
+   "에베레스트 데스존",
+   "에베레스트 등반 위험",
+   "히말라야 조난",
+   "에베레스트 사망자",
+   "잡학",
+   "상식",
+   "신기한 사실",
+   "알쓸신잡",
+   "에베레스트",
+   "쇼츠"
+  ],
+  "duration": 41.1,
+  "scenes": [
+   {
+    "narration": "에베레스트에는 시신 300구가 그대로 남아 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "A cute minimalist illustration of a gigantic snowy mountain peak with cold wind blowing, cute cartoon style, simple vector art, clean background, no text.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "가족들이 시신을 그냥 버려둔 걸까요?",
+    "on_screen_text": "버려둔 걸까?",
+    "image_prompt": "A cute character wearing a warm winter coat looking puzzled with a question mark above their head, simple vector illustration, no text.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "구하고 싶어도 절대 못 내려오는 진짜 이유가 있어요.",
+    "on_screen_text": "수습 불가능",
+    "image_prompt": "A harsh snowstorm blowing over high icy cliffs, minimalist cute art, simple clean vector, no text.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "시신이 있는 곳은 대부분 해발 팔천 미터 높이에요.",
+    "on_screen_text": "해발 8,000m",
+    "image_prompt": "An extreme high altitude mountain zone with thin air clouds below, cute simple flat illustration, no text.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "산소가 평지의 삼분의 일밖에 안 되는 데스존이죠.",
+    "on_screen_text": "산소 1/3",
+    "image_prompt": "A cute climber character struggling to breathe with an oxygen mask in deep snow, simple cute vector art, no text.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "시신 한 구를 옮기려면 다른 여러 명이 목숨을 걸어야 하거든요.",
+    "on_screen_text": "목숨을 건 작업",
+    "image_prompt": "Multiple brave sherpas tied to ropes on a steep icy cliff slope, working together carefully, cute vector illustration, no text.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "얼어붙은 시신 무게만 백 킬로그램이 넘어가요.",
+    "on_screen_text": "무게 100kg 이상",
+    "image_prompt": "A heavy frozen ice block wrapped in ropes on a snow slope, cute and simple flat art, no text.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "실제로 시신을 수습하려다 목숨을 잃은 사람도 많죠.",
+    "on_screen_text": "수습 중 조난",
+    "image_prompt": "A tiny flag planted sadly in pure white deep snow on an icy ridge, cute minimalist vector art, no text.",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "살아있는 사람들을 지키기 위해 그곳에 남아있는 셈이에요.",
+    "on_screen_text": "산에 남아있는 이유",
+    "image_prompt": "A majestic and quiet snowy mountain top under a serene blue sky, beautiful minimalist cute illustration, no text.",
+    "image": "scene9.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 에베레스트 8,000m 이상 데스존 구역에는 방치된 시신이 약 200~300구 이상 존재하는 것으로 추정됨",
+   "확인: 8,000m 이상 고도는 해수면 산소량의 약 3분의 1 수준으로 인간 생존 한계선임",
+   "확인: 시신 수습 과정에서 강풍, 고산병, 무게 부담으로 인해 구조대원이나 셰르파가 추락사하거나 조난당하는 사고가 빈번히 발생함"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
