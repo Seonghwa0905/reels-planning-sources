@@ -88,11 +88,12 @@ SCRIPT_SCHEMA = {
                     "narration": {"type": "STRING"},
                     "on_screen_text": {"type": "STRING"},
                     "image_prompt": {"type": "STRING"},
+                    "irasutoya_query": {"type": "STRING"},
                     "keyword": {"type": "STRING"},
                     "big_number": {"type": "STRING"},
                     "twist": {"type": "BOOLEAN"},
                 },
-                "required": ["narration", "on_screen_text", "image_prompt", "keyword", "big_number", "twist"],
+                "required": ["narration", "on_screen_text", "image_prompt", "irasutoya_query", "keyword", "big_number", "twist"],
             },
         },
         "next_teaser": {"type": "STRING"},
@@ -248,6 +249,38 @@ def suggest_topics(count: int, series: str, hint: str, existing: list[str]) -> l
         if t and t not in seen and t not in out:
             out.append(t)
     return out[:count]
+
+
+def pick_illustrations(scenes: list[dict], cands: list[list[dict]]) -> list[int]:
+    """장면마다 いらすとや 후보 중 내용에 딱 맞는 그림 번호를 고름. 맞는 게 없으면 -1 (→ AI 그림)."""
+    lines = []
+    for i, (sc, cs) in enumerate(zip(scenes, cands)):
+        opts = " / ".join(f"{j}:{c['title']}" for j, c in enumerate(cs)) or "(후보 없음)"
+        lines.append(f"장면 {i}: \"{sc.get('narration', '')}\" 그림설명: {sc.get('image_prompt', '')}\n  후보: {opts}")
+    prompt = (
+        "유튜브 쇼츠 장면마다 일본 무료 일러스트 사이트 いらすとや 의 후보 그림 제목이 있습니다. "
+        "이 채널은 いらすとや 의 귀여운 그림을 최대한 많이 쓰고 싶습니다. 각 장면의 말을 들으면서 봤을 때 "
+        "어울리는 그림(그 물건·장소·사람·행동·기분을 보여 주는 그림)이면 그 번호를 고르세요. 꼭 똑같지 않아도 됩니다. "
+        "내용과 엉뚱하게 어긋나 시청자가 헷갈릴 그림만 -1 로 두세요. 같은 그림을 두 장면에 쓰지 마세요. "
+        "장면 수와 같은 길이의 정수 배열로 답하세요.\n\n" + "\n".join(lines)
+    )
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseSchema": {"type": "ARRAY", "items": {"type": "INTEGER"}},
+            "temperature": 0.1,
+        },
+    }
+    try:
+        _, data = _call_with_retry(config.text_models(), body)
+        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+        picks = [int(x) for x in json.loads(text)]
+    except Exception as e:
+        print(f"[いらすとや 고르기] 실패, 전부 AI 그림: {e}")
+        return [-1] * len(scenes)
+    picks = (picks + [-1] * len(scenes))[: len(scenes)]
+    return [p if 0 <= p < len(cands[i]) else -1 for i, p in enumerate(picks)]
 
 
 def pick_topic(topics: list[str]) -> str:

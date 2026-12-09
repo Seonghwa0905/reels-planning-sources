@@ -1,6 +1,12 @@
-"""이미지 생성: Cloudflare Workers AI (FLUX.1 schnell), 테스트용 placeholder."""
+"""이미지 생성: Cloudflare Workers AI (FLUX.1 schnell).
+
+Cloudflare 하루 무료 한도가 다 떨어지면 Pollinations(무료, 가입 없음)로 자동 대체.
+IMAGE_FALLBACK=off 로 끌 수 있음. 테스트용 placeholder.
+"""
 import base64
 import hashlib
+import time
+import urllib.parse
 from pathlib import Path
 
 import requests
@@ -27,9 +33,67 @@ def generate(prompt: str, out_png: Path, seed: int | None = None) -> Path:
     out_png.parent.mkdir(parents=True, exist_ok=True)
     if provider == "placeholder":
         return _placeholder(full, out_png)
+    if provider == "pollinations":
+        return _pollinations(full, out_png, seed)
     if provider == "cloudflare":
-        return _cloudflare(full, out_png, seed)
+        global _cf_quota_out
+        if not _cf_quota_out:
+            try:
+                return _cloudflare(full, out_png, seed)
+            except ImageError as e:
+                if not _is_quota(str(e)) or config.env("IMAGE_FALLBACK", "on").lower() == "off":
+                    raise
+                print("Cloudflare 무료 한도 소진 → 남은 그림은 Pollinations로 그립니다.")
+                _cf_quota_out = True
+        return _pollinations(full, out_png, seed)
     raise ImageError(f"알 수 없는 IMAGE_PROVIDER: {provider}")
+
+
+_cf_quota_out = False  # 한 번 한도가 떨어지면 이번 제작 동안은 바로 대체 사용
+_last_poll = 0.0
+
+
+def _is_quota(msg: str) -> bool:
+    m = msg.lower()
+    return "429" in m or "neurons" in m or "daily free allocation" in m
+
+
+def _pollinations(prompt: str, out_png: Path, seed: int | None) -> Path:
+    """무료·무가입 이미지 API. 같은 IP는 45초에 1장, 최대 768x768, 구석에 작은 로고."""
+    global _last_poll
+    q = urllib.parse.quote(prompt[:900], safe="")
+    params = {"width": 768, "height": 768, "seed": seed if seed is not None else int(time.time()) % 100000}
+    url = f"https://image.pollinations.ai/prompt/{q}?" + urllib.parse.urlencode(params)
+    last = ""
+    for _ in range(6):
+        wait = 47 - (time.time() - _last_poll)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            r = requests.get(url, timeout=180)
+        except requests.RequestException as e:
+            last = str(e)
+            _last_poll = time.time()
+            continue
+        _last_poll = time.time()
+        if r.status_code in (402, 429):
+            ra = r.headers.get("retry-after", "")
+            time.sleep(min(int(ra), 120) if ra.isdigit() else 30)
+            last = f"{r.status_code}"
+            continue
+        if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
+            last = f"{r.status_code}: {r.text[:150]}"
+            continue
+        tmp = out_png.with_suffix(".tmp")
+        tmp.write_bytes(r.content)
+        img = Image.open(tmp).convert("RGB")
+        w, h = img.size
+        c = int(min(w, h) * 0.07)  # 오른쪽 아래 로고가 안 보이게 가장자리를 살짝 잘라냄
+        img = img.crop((0, 0, w - c, h - c)).resize((1024, 1024), Image.LANCZOS)
+        img.save(out_png)
+        tmp.unlink(missing_ok=True)
+        return out_png
+    raise ImageError(f"Pollinations 그림 실패 ({last}). Cloudflare 한도도 오늘 다 썼어요. 오전 9시 이후 다시 시도하세요.")
 
 
 def _cloudflare(prompt: str, out_png: Path, seed: int | None) -> Path:
