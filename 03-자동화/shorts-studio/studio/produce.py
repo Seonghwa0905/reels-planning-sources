@@ -88,8 +88,9 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
                                 and i not in redo_images)]
                 if todo:
                     db.update(vid, progress="いらすとや 그림 찾는 중")
-                    cands = [irasutoya.search(scenes[i].get("irasutoya_query", "")) if i in todo else [] for i in range(n)]
+                    cands = [irasutoya.search_many(scenes[i].get("irasutoya_query", "")) if i in todo else [] for i in range(n)]
                     picks = gemini.pick_illustrations(scenes, cands)
+                    print("いらすとや 후보 수:", [len(c) for c in cands], "고른 것:", picks)
                     used = sum(1 for i in range(n) if (d / f"scene{i+1}.src").exists() and i not in todo)
                     for i in todo:
                         (d / f"scene{i+1}.src").unlink(missing_ok=True)

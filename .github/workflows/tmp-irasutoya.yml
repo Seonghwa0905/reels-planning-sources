@@ -45,7 +45,7 @@ jobs:
           IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'cloudflare' }}
           TTS_VOICE: ${{ vars.TTS_VOICE || 'Kore' }}
           AUTO_SERIES: ${{ github.event.inputs.series || vars.AUTO_SERIES }}
-          AUTO_HINT: 겨울 생활 속 숨은 이유
+          AUTO_HINT: 마트·편의점 속 숨은 이유
           YT_AUTO_UPLOAD: ${{ vars.YT_AUTO_UPLOAD }}
           YT_PUBLISH_HOUR: ${{ vars.YT_PUBLISH_HOUR || '18' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

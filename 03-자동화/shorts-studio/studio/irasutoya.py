@@ -49,6 +49,17 @@ def search(q: str, n: int = 8) -> list[dict]:
     return out
 
 
+def search_many(queries: str, limit: int = 12) -> list[dict]:
+    """쉼표로 나눈 검색어 여러 개(최대 3개)로 찾아 합침. 같은 그림은 한 번만."""
+    out, seen = [], set()
+    for q in [x.strip() for x in re.split(r"[,、，/]", queries or "") if x.strip()][:3]:
+        for c in search(q, 6):
+            if c["url"] not in seen:
+                seen.add(c["url"])
+                out.append(c)
+    return out[:limit]
+
+
 def save(url: str, out_png: Path) -> Path:
     r = requests.get(url, headers=UA, timeout=60)
     r.raise_for_status()
