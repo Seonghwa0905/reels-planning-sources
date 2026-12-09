@@ -1,0 +1,21 @@
+name: 임시 이라스토야 테스트
+on:
+  push:
+    branches: ["claude/irasutoya-*"]
+    paths: [".github/workflows/tmp-irasutoya.yml"]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          mkdir -p tmp-test
+          curl -sS https://www.irasutoya.com/robots.txt > tmp-test/robots.txt || true
+          for q in 窓 プチプチ ダウンジャケット ケーキ 冬; do
+            curl -sS -G "https://www.irasutoya.com/feeds/posts/summary" --data-urlencode "q=$q" -d alt=json -d max-results=3 > "tmp-test/feed_$q.json" || true
+          done
+          ls -la tmp-test
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add tmp-test && git commit -m "임시" && git push
