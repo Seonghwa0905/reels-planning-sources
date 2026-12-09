@@ -6,7 +6,7 @@ import threading
 import traceback
 from pathlib import Path
 
-from . import config, db, gemini, images, render
+from . import config, db, gemini, images, irasutoya, render
 
 _lock = threading.Lock()  # 한 번에 영상 하나씩 제작 (무료 한도 보호)
 
@@ -79,14 +79,40 @@ def produce(vid: int, redo_images: set[int] | None = None) -> None:
         n = len(scenes)
         try:
             db.update(vid, status="producing", error="")
-            # 1) 이미지
+            # 1) 이미지: いらすとや 에서 딱 맞는 그림이 있으면 그걸, 없으면 AI 그림
+            ira_done: set[int] = set()
+            if irasutoya.enabled():
+                todo = [i for i, sc in enumerate(scenes)
+                        if not ((d / f"scene{i+1}.png").exists() and (d / f"scene{i+1}.prompt").exists()
+                                and (d / f"scene{i+1}.prompt").read_text(encoding="utf-8") == sc["image_prompt"]
+                                and i not in redo_images)]
+                if todo:
+                    db.update(vid, progress="いらすとや 그림 찾는 중")
+                    cands = [irasutoya.search(scenes[i].get("irasutoya_query", "")) if i in todo else [] for i in range(n)]
+                    picks = gemini.pick_illustrations(scenes, cands)
+                    used = sum(1 for i in range(n) if (d / f"scene{i+1}.src").exists() and i not in todo)
+                    for i in todo:
+                        (d / f"scene{i+1}.src").unlink(missing_ok=True)
+                        if picks[i] < 0 or used >= irasutoya.MAX_PER_VIDEO:
+                            continue
+                        try:
+                            irasutoya.save(cands[i][picks[i]]["url"], d / f"scene{i+1}.png")
+                            (d / f"scene{i+1}.prompt").write_text(scenes[i]["image_prompt"], encoding="utf-8")
+                            used += 1
+                            ira_done.add(i)
+                            print(f"장면 {i+1}: いらすとや '{cands[i][picks[i]]['title']}'")
+                        except Exception as e:
+                            print(f"장면 {i+1}: いらすとや 저장 실패 → AI 그림 ({e})")
             for i, sc in enumerate(scenes):
+                if i in ira_done:
+                    continue
                 img = d / f"scene{i+1}.png"
                 key = d / f"scene{i+1}.prompt"
                 if img.exists() and key.exists() and key.read_text(encoding="utf-8") == sc["image_prompt"] and i not in redo_images:
                     continue
                 db.update(vid, progress=f"이미지 생성 중 ({i+1}/{n})")
                 images.generate(sc["image_prompt"], img, seed=None)
+                (d / f"scene{i+1}.src").unlink(missing_ok=True)
                 key.write_text(sc["image_prompt"], encoding="utf-8")
 
             # 2) 음성: 영상 한 편을 한 번에 읽고 장면별로 나눔 (무료 한도 절약)
@@ -156,7 +182,10 @@ def upload_text(vid: int) -> dict:
     tags = " ".join("#" + t.lstrip("#").replace(" ", "") for t in s.get("hashtags", [])[:5])
     desc = s.get("description", "").strip()
     teaser = s.get("next_teaser", "").strip()
-    body = desc + (f"\n\n다음 편: {teaser}" if teaser else "") + "\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n\n" + tags
+    credit = "※ 일부 장면은 AI로 만든 시각화입니다."
+    if any(video_dir(vid).glob("scene*.src")):
+        credit += "\n그림 출처: いらすとや (irasutoya.com)"
+    body = desc + (f"\n\n다음 편: {teaser}" if teaser else "") + "\n\n" + credit + "\n\n" + tags
     title = s.get("title", v["topic"]).strip()
     if v["series"] and v["series"] not in title:
         title = f"{title} | {v['series']}"

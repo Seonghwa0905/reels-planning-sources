@@ -1,4 +1,4 @@
-name: 임시 이라스토야 테스트
+name: 임시 이라스토야 전체 테스트
 on:
   push:
     branches: ["claude/irasutoya-*"]
@@ -6,16 +6,59 @@ on:
 permissions:
   contents: write
 jobs:
-  t:
+  make:
     runs-on: ubuntu-latest
+    timeout-minutes: 50
+    defaults:
+      run:
+        working-directory: 03-자동화/shorts-studio
     steps:
       - uses: actions/checkout@v5
-      - run: |
-          mkdir -p tmp-test
-          curl -sS https://www.irasutoya.com/robots.txt > tmp-test/robots.txt || true
-          for q in 窓 プチプチ ダウンジャケット ケーキ 冬; do
-            curl -sS -G "https://www.irasutoya.com/feeds/posts/summary" --data-urlencode "q=$q" -d alt=json -d max-results=3 > "tmp-test/feed_$q.json" || true
-          done
-          ls -la tmp-test
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 프로그램 설치 (FFmpeg, 폰트, 패키지)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-nanum > /dev/null
+          pip install -q -r requirements.txt
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: 03-자동화/shorts-studio/remotion/package-lock.json
+
+      - name: 모션 편집 도구 설치 (Remotion)
+        working-directory: 03-자동화/shorts-studio/remotion
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+
+      - name: 영상 만들기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'cloudflare' }}
+          TTS_VOICE: ${{ vars.TTS_VOICE || 'Kore' }}
+          AUTO_SERIES: ${{ github.event.inputs.series || vars.AUTO_SERIES }}
+          AUTO_HINT: 겨울 생활 속 숨은 이유
+          YT_AUTO_UPLOAD: ${{ vars.YT_AUTO_UPLOAD }}
+          YT_PUBLISH_HOUR: ${{ vars.YT_PUBLISH_HOUR || '18' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AUTO_PUBLISH_WITHOUT_REVIEW: ${{ vars.AUTO_PUBLISH_WITHOUT_REVIEW }}
+          REVIEW_SITE_URL: ${{ vars.REVIEW_SITE_URL }}
+        run: python -m studio.auto
+
+      - name: 결과 저장
+        if: always()
+        working-directory: .
+        run: |
+          mkdir -p tmp-test && cp 03-자동화/shorts-studio/auto_out/*.jpg 03-자동화/shorts-studio/auto_out/final.mp4 tmp-test/ 2>/dev/null || true
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add tmp-test && git commit -m "임시" && git push
+          git add tmp-test && git commit -m "임시 결과" && git push
