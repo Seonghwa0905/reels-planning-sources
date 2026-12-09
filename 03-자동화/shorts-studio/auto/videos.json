@@ -185,9 +185,9 @@
    "확인: 엘리베이터 추락 시 바닥에 눕는 자세가 충격 분산에 가장 유리하다는 전문가 의견이 존재함.",
    "확인: 추락 직전 점프는 물리적으로 타이밍 맞기가 불가능하며 더 위험하다."
   ],
-  "status": "uploading",
-  "publish_at": "2026-12-09T18:00+09:00",
-  "youtube_id": "",
+  "status": "scheduled",
+  "publish_at": "2026-12-09T18:00:00+09:00",
+  "youtube_id": "EGfGtdzrfPI",
   "error": "",
   "requested_at": "2026-12-09T02:09:23.829Z"
  },
