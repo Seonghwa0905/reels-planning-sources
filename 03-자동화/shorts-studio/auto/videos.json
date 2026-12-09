@@ -285,5 +285,93 @@
   "youtube_id": "RV07xN5gB4k",
   "error": "",
   "requested_at": "2026-12-09T03:23:46.956Z"
+ },
+ {
+  "id": "short-20261209-1823",
+  "date": "2026-12-09T18:23+09:00",
+  "topic": "비행기 조종사 2명이 절대로 같은 기내식을 안 먹는 이유",
+  "series": "",
+  "title": "비행기 조종사들이 다른 밥을 먹는 진짜 이유",
+  "description": "비행기 조종사 두 명이 절대로 같은 기내식을 먹지 않는 이유는 뭘까요? 기장과 부기장이 각자 다른 메뉴를 골라 시간차를 두고 먹는 데는 승객 수백 명의 목숨이 걸려 있습니다. 만약 한 사람이 먹은 음식에 식중독균이 있더라도 다른 한 명은 안전하게 비행기를 몰아야 하기 때문이죠. 하늘 위 안전을 지키는 비행기 속 숨겨진 규칙을 알아보세요.\n\n다음 편: 비행기 창문 아래쪽에 아주 작은 구멍이 뚫려 있는 진짜 이유\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#비행기조종사 #상식 #쇼츠",
+  "hashtags": [
+   "비행기조종사",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "비행기 기내식 비밀",
+   "조종사 기내식 다른 이유",
+   "기장 부기장 기내식",
+   "비행기 조종사 식사",
+   "기내식 식중독",
+   "항공 안전 규정",
+   "잡학",
+   "상식",
+   "생활상식",
+   "신기한 사실",
+   "알쓸신잡",
+   "비행기조종사",
+   "쇼츠"
+  ],
+  "duration": 36.0,
+  "scenes": [
+   {
+    "narration": "비행기 기장과 부기장은 절대로 같은 밥을 안 먹어요.",
+    "on_screen_text": "",
+    "image_prompt": "Cute illustration of two airline pilots in uniform sitting in an airplane cockpit with completely different lunch trays",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "입맛이 달라서 메뉴를 따로 시키는 게 아니에요.",
+    "on_screen_text": "메뉴가 다름",
+    "image_prompt": "Cute illustration of one pilot eating steak and another eating fish, looking curious",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "한 명이 소고기를 먹으면 다른 한 명은 무조건 생선을 먹죠.",
+    "on_screen_text": "서로 다른 메뉴",
+    "image_prompt": "Cute illustration of two contrasting meal trays, beef steak on left and grilled fish on right",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "심지어 밥 먹는 시간도 겹치지 않게 시차를 두고 먹는데요.",
+    "on_screen_text": "시간차 식사",
+    "image_prompt": "Cute illustration of a wall clock with an arrow indicating delayed eating times in cockpit",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "답은 단순해요. 승객 삼백 명의 목숨이 걸려 있거든요.",
+    "on_screen_text": "승객 300명",
+    "image_prompt": "Cute illustration of a large commercial airplane flying safely through fluffy white clouds",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "음식 하나 잘못 먹고 둘 다 쓰러지면 비행기를 몰 사람이 없잖아요.",
+    "on_screen_text": "동시 식중독 방지",
+    "image_prompt": "Cute illustration of an airplane steering wheel with empty cockpit seats, simple and clear",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "과거에 조종사들이 단체로 탈이 난 뒤에 생긴 철칙이래요.",
+    "on_screen_text": "항공 안전 수칙",
+    "image_prompt": "Cute illustration of an airline captain carefully checking a safety manual with a green checkmark",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "오늘도 기장님들은 안전을 위해 먹고 싶은 메뉴를 양보하는 거죠.",
+    "on_screen_text": "오늘도 안전 비행",
+    "image_prompt": "Cute illustration of a friendly airline pilot giving a thumbs up out the cockpit window",
+    "image": "scene8.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: FAA 및 ICAO 권고에 따라 대다수 항공사는 조종사 간 음식 매개 질환(식중독)의 동시 발생을 방지하기 위해 기장과 부기장에게 서로 다른 메뉴를 제공하고 식사 시간차를 두도록 사내 규정으로 의무화하고 있다.",
+   "확인: 1975년 일본항공 747 전세기에서 발생한 승무원 및 승객 197명 집단 식중독 사건 등 실제 기내 음식 오염 사고 이후 조종사 식사 분리 규정이 전 세계 항공업계 표준 안전 수칙으로 정착되었다."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
