@@ -19,6 +19,7 @@ jobs:
         run: |
           python - <<'PY'
           from studio import gemini, db, produce
+          db.init()
           ts = gemini.suggest_topics(12, "", "", [])
           print("=== 후보 12개"); [print(" -", t) for t in ts]
           best = gemini.pick_topic(ts)
@@ -27,5 +28,5 @@ jobs:
           produce.make_script(vid)
           s = db.get(vid)["script_obj"] or {}
           print("=== 제목:", s.get("title"))
-          for sc in s.get("scenes", [])[:4]: print("  >", sc["narration"])
+          for sc in s.get("scenes", [])[:5]: print("  >", sc["narration"])
           PY
