@@ -95,5 +95,107 @@
   "youtube_id": "",
   "error": "",
   "requested_at": "2026-12-09T01:15:54.018Z"
+ },
+ {
+  "id": "short-20261209-1044",
+  "date": "2026-12-09T10:44+09:00",
+  "topic": "편의점 온장고 음료를 2주 넘게 두면 안 되는 진짜 이유",
+  "series": "",
+  "title": "편의점 온장고 음료를 2주 넘게 두면 안 되는 진짜 이유",
+  "description": "편의점 온장고 음료는 왜 2주 넘게 두면 안 될까요? 날씨가 추워지면 편의점 따뜻한 캔커피나 병음료를 자주 찾게 되죠. 하지만 온장고 온도는 세균이 활동하기 좋은 환경이라 유통기한과 상관없이 오래 보관하면 변질될 수 있습니다. 안전을 위해 온장고 보관 기간은 보통 14일 이내로 권장돼요. 따뜻한 음료를 사실 땐 손님이 자주 찾는 매장을 이용하는 것이 좋습니다.\n\n다음 편: 전기장판 위에 라텍스 베개를 올려두면 불이 나는 진짜 이유\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#온장고음료 #상식 #쇼츠",
+  "hashtags": [
+   "온장고음료",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "편의점 온장고 음료",
+   "온장고 음료 유통기한",
+   "편의점 따뜻한 캔커피",
+   "편의점 온장고 보관기간",
+   "온장고 세균",
+   "따뜻한 음료",
+   "편의점 꿀팁",
+   "생활상식",
+   "잡학",
+   "알쓸신잡",
+   "너무궁금해",
+   "온장고음료",
+   "상식",
+   "쇼츠"
+  ],
+  "duration": 43.8,
+  "scenes": [
+   {
+    "narration": "편의점 온장고 음료를 2주 넘게 두면 안 되는 진짜 이유",
+    "on_screen_text": "",
+    "image_prompt": "A cute cartoon illustration of a glowing heated showcase at a convenience store filled with warm canned drinks and glass bottles in winter.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "날씨 추울 때 온장고에서 꺼낸 캔커피, 정말 따뜻하잖아요.",
+    "on_screen_text": "따끈따끈",
+    "image_prompt": "A cute cartoon illustration of two hands holding a hot canned coffee with steam gently rising in a cozy atmosphere.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "유통기한도 일 년 넘게 남아서 아무 걱정 없이 마시게 되죠.",
+    "on_screen_text": "유통기한 1년?",
+    "image_prompt": "A cute cartoon illustration of looking at an expiration date stamped on the bottom of a beverage can with a magnifying glass.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그런데 음료 제조사 지침엔 딱 십사 일만 둬야 한다고 적혀 있어요.",
+    "on_screen_text": "최대 14일 권장",
+    "image_prompt": "A cute cartoon illustration of a calendar page with two weeks circled in red pen with a warning symbol nearby.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그 이상 두면 음료가 서서히 상하기 시작하거든요.",
+    "on_screen_text": "",
+    "image_prompt": "A cute cartoon illustration of a beverage can turning dark inside with a subtle sad face icon.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "온장고 온도는 보통 육십 도 안팎을 유지하거든요.",
+    "on_screen_text": "온장고 온도",
+    "image_prompt": "A cute cartoon illustration of a red mercury thermometer showing around 60 degrees Celsius next to a hot bottle.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이 온도가 열을 좋아하는 호열균에겐 최적의 환경이에요.",
+    "on_screen_text": "열 좋아하는 세균",
+    "image_prompt": "A cute cartoon illustration of harmless cartoon microbes wearing winter scarves smiling inside a warm liquid environment.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "살균을 거쳐 잠들어 있던 균이 따뜻한 곳에서 깨어나는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "A cute cartoon illustration of a microscopic spore waking up and stretching happily in warm liquid.",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "오래 두면 맛이 변하거나 배탈을 부를 수도 있어요.",
+    "on_screen_text": "변질 주의",
+    "image_prompt": "A cute cartoon illustration of a disappointed person clutching their stomach in discomfort.",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "따뜻한 음료를 사실 땐 회전율이 좋은 매장을 이용해 보세요.",
+    "on_screen_text": "구입 전 체크!",
+    "image_prompt": "A cute cartoon illustration of a smart shopper checking a warm drink can at a busy convenience store shelf.",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 식약처 및 음료 제조사 지침상 온장고(50~60℃) 보관 음료의 권장 기간은 10~14일(2주) 이내임",
+   "확인: 50~60℃ 온장 환경은 살균 후 휴면 상태인 내열성 호열균(바실러스 등)이 증식하기 적합해 장기 보관 시 음료 변질 위험이 있음",
+   "확인: 상온 기준 유통기한이 1~2년이라도 온장 보관 시 유효 기간이 대폭 단축됨"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
