@@ -563,5 +563,95 @@
   "youtube_id": "qY0UapDHZJQ",
   "error": "",
   "requested_at": "2026-12-10T04:28:24.377Z"
+ },
+ {
+  "id": "short-20261210-1356",
+  "date": "2026-12-10T13:56+09:00",
+  "topic": "물에 빠져 죽어가는 사람이 절대로 살려달라고 외치지 못하는 이유",
+  "series": "",
+  "title": "물에 빠진 사람이 절대 살려달라고 못 외치는 이유",
+  "description": "물에 빠진 사람이 살려달라고 소리치지 못하는 이유는 뭘까요? 영화와 달리 실제 물에 빠진 사람은 비명을 지르거나 손을 흔들지 못합니다. 뇌가 발성보다 생존을 위한 호흡을 최우선으로 처리하고, 입이 물 밖으로 나오는 영점 오 초 남짓한 순간에 숨을 쉬는 데만 전념하기 때문입니다. 물놀이 중 누군가 소리 없이 멍하니 떠 있다면 즉시 상태를 확인하세요.\n\n다음 편: 다음 편: 상어가 피 냄새를 맡고 수 킬로미터 밖에서 몰려온다는 소문의 진짜 정체!\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#물놀이안전 #상식 #쇼츠",
+  "hashtags": [
+   "물놀이안전",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "물에 빠졌을 때",
+   "물에 빠진 사람 특징",
+   "익수 반응",
+   "본능적 익수 반응",
+   "물놀이 사고",
+   "물놀이 안전수칙",
+   "익사 조용한 이유",
+   "해수욕장 안전",
+   "수영장 안전",
+   "잡학",
+   "상식",
+   "알쓸신잡",
+   "생활상식",
+   "물놀이안전",
+   "쇼츠"
+  ],
+  "duration": 36.8,
+  "scenes": [
+   {
+    "narration": "영화 보면 물에 빠질 때 살려달라고 소리치죠?",
+    "on_screen_text": "",
+    "image_prompt": "A cute cartoon illustration of clear swimming pool water with gentle ripples. Clean line art, minimalist background, bright aesthetic.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "근데 실제로는 절대 소리를 못 지른다고 해요.",
+    "on_screen_text": "소리를 못 지른다?",
+    "image_prompt": "A cute illustration of a person showing a surprised facial expression with a question mark above head. Pastel colors, cute style.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "위기 상황이 오면 우리 뇌가 보이는 반응 때문인데요.",
+    "on_screen_text": "뇌의 생존 반응",
+    "image_prompt": "A cute cartoon icon of a human brain with a small glowing lightbulb nearby. Soft colors, simple graphic design.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "뇌는 말하는 것보다 숨 쉬는 걸 최우선으로 정하거든요.",
+    "on_screen_text": "말하기 vs 호흡",
+    "image_prompt": "A simple cute diagram showing lungs absorbing clean air floating around. Flat vector style, smooth pastel palette.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "입이 물 밖으로 나오는 시간은 겨우 영점 오 초도 안 돼요.",
+    "on_screen_text": "숨 쉴 시간",
+    "image_prompt": "A cute illustration of a stylized stopwatch showing a tiny fraction of a second. Clean vector art, pastel background.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "이 짧은 순간 소리 대신 산소를 마시는 데만 집중하는 거죠.",
+    "on_screen_text": "산소 흡입 집중",
+    "image_prompt": "Cute stylized oxygen air bubbles floating upwards gracefully. Minimalist Japanese standard illustration style.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이걸 본능적 익수 반응이라고 하는데, 소리 없이 조용히 가라앉아요.",
+    "on_screen_text": "조용히 가라앉음",
+    "image_prompt": "A cute simple icon showing subtle water drops and gentle waves without sound. Soft blue pastel color tones.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "물놀이할 때 누군가 멍하니 떠 있다면 당장 구하셔야 합니다.",
+    "on_screen_text": "위험 신호!",
+    "image_prompt": "A cute cartoon lifeguard ring tube float floating safely on calm blue ocean water. Vibrant clean flat vector style.",
+    "image": "scene8.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 프란체스코 피아(Francesco A. Pia) 박사가 정립한 '본능적 익수 반응(Instinctive Drowning Response)'에 따르면, 물에 빠진 사람은 발성 자극보다 생존 호흡 자극이 우선하여 소리를 지르지 못함.",
+   "확인: 수면 위로 입이 노출되는 시간은 대개 0.5초 미만의 아주 짧은 시간이며, 그 순간 사람의 몸은 숨을 들이쉬는 행동만 수행함."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
