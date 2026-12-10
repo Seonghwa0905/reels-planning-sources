@@ -3568,5 +3568,1005 @@
     "publish_at": "",
     "youtube_id": "",
     "error": ""
+  },
+  {
+    "id": "short-20261210-1901",
+    "date": "2026-12-10T19:01+09:00",
+    "topic": "뜨거운 사막에서 얼어 죽는다고?",
+    "series": "고양이 3D",
+    "title": "뜨거운 사막에서 사람이 얼어 죽는 이유",
+    "description": "낮엔 50도, 밤엔 영하! 구름 이불이 없는 사막은 밤이 되면 열이 하늘로 싹 날아가요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#사막 #날씨 #생존 #쇼츠",
+    "hashtags": [
+      "사막",
+      "날씨",
+      "생존",
+      "쇼츠"
+    ],
+    "tags": [
+      "사막 밤",
+      "사막 추위",
+      "일교차",
+      "복사냉각",
+      "생존 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "사막",
+      "날씨",
+      "생존",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "낮엔 50도까지 오르는 사막. 그런데 여기서 얼어 죽을 수 있대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 이렇게 뜨거운데 무슨 소리야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "범인은 바로 사막의 밤이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "해가 지면 기온이 뚝뚝, 영하까지 떨어지기도 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "사막엔 구름도, 물기도 거의 없거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "구름은 땅의 열을 덮어주는 이불 같은 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "이불이 없으니 낮에 모은 열이 하늘로 싹 날아가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "게다가 낮에 흘린 땀에 옷까지 젖어 있으면 더 빨리 식어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 사막 여행엔 꼭 두꺼운 옷을 챙겨야 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "사막의 진짜 적은, 더위가 아니라 밤입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "사막 일교차 수십 도, 밤 영하 가능",
+      "구름·수증기 적어 복사냉각 강함",
+      "젖은 옷은 체온 손실 증가"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1902",
+    "date": "2026-12-10T19:02+09:00",
+    "topic": "잠수함이 갑자기 쑥 떨어지는 바다?",
+    "series": "고양이 3D",
+    "title": "잠수함을 쑥 떨어뜨리는 바닷속 벼랑",
+    "description": "바닷물 무게가 갑자기 가벼워지는 구역에 들어가면 잠수함이 쑥! 눈에 안 보이는 수중 절벽이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#잠수함 #바다 #과학 #쇼츠",
+    "hashtags": [
+      "잠수함",
+      "바다",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "수중 절벽",
+      "잠수함",
+      "해수 밀도",
+      "부력",
+      "바다 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "잠수함",
+      "바다",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "바닷속에 잠수함을 갑자기 쑥 떨어뜨리는 벼랑이 있대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "물속에 무슨 벼랑이 있어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "바닷물은 곳곳마다 무게가 조금씩 달라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "짜고 차가운 물은 무겁고, 덜 짜고 따뜻한 물은 가벼워요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "잠수함은 무거운 물 위에 둥둥 떠 있는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "그런데 갑자기 가벼운 물 구역으로 들어가면?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "받쳐주던 힘이 줄어서 잠수함이 쑥 가라앉아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "이게 바로 바닷속 벼랑, 수중 절벽이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 잠수함은 물을 빨리 빼서 다시 떠오르는 훈련을 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "바다엔 눈에 안 보이는 절벽이 숨어 있습니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "해수 밀도는 염분·수온에 따라 다름",
+      "밀도 급변층에서 부력 감소로 급강하 가능(일명 해중 단애)",
+      "잠수함은 긴급 부상(메인 밸러스트 블로우) 절차 보유"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1903",
+    "date": "2026-12-10T19:03+09:00",
+    "topic": "용암보다 무서운 화산의 진짜 악마",
+    "series": "고양이 3D",
+    "title": "용암보다 무서운 화산의 진짜 악마, 화쇄류",
+    "description": "용암은 걸어서 피할 수도 있지만, 화쇄류는 시속 수백 km에 수백 도! 폼페이를 덮친 회색 구름이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#화산 #화쇄류 #자연재해 #쇼츠",
+    "hashtags": [
+      "화산",
+      "화쇄류",
+      "자연재해",
+      "쇼츠"
+    ],
+    "tags": [
+      "화쇄류",
+      "화산",
+      "폼페이",
+      "용암",
+      "자연재해",
+      "과학 상식",
+      "알쓸신잡",
+      "화산",
+      "화쇄류",
+      "자연재해",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "화산 하면 빨간 용암이 제일 무서울 것 같죠?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "사실 용암은 생각보다 느려서 걸어서 피할 수도 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "진짜 무서운 건 따로 있어요. 바로 화쇄류!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "뜨거운 가스와 화산재가 산을 타고 우르르 쏟아지는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "속도는 자동차보다 빠른 시속 수백 킬로미터!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "온도는 수백 도라서 닿는 건 다 타버려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "옛날 로마의 폼페이도 이 화쇄류에 한순간에 덮였어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 보이면 도망가면 되잖아?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "보였을 땐 이미 늦어요. 그래서 미리 대피하는 게 답이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "화산의 진짜 악마는, 빨간 용암이 아니라 회색 구름입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "대부분 용암류 속도는 느림(보행 수준인 경우 많음)",
+      "화쇄류 속도 시속 100~700km, 온도 수백 도",
+      "서기 79년 베수비오 화산 폼페이 매몰"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1904",
+    "date": "2026-12-10T19:04+09:00",
+    "topic": "바다 한가운데 갑자기 솟는 괴물 파도",
+    "series": "고양이 3D",
+    "title": "바다 한가운데 갑자기 솟는 괴물 파도",
+    "description": "여러 방향 파도가 한 곳에서 겹치면 거대한 벽! 1995년 25m 괴물 파도가 진짜로 관측됐어요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#파도 #바다 #과학 #쇼츠",
+    "hashtags": [
+      "파도",
+      "바다",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "괴물 파도",
+      "도적파도",
+      "드라우프너",
+      "바다",
+      "파도 겹침",
+      "과학 상식",
+      "알쓸신잡",
+      "파도",
+      "바다",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "잔잔한 바다에서 갑자기 아파트 10층 높이 파도가 솟는대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "이걸 도적파도, 괴물 파도라고 불러요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "헐, 그런 게 진짜 있어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "옛날엔 뱃사람들 허풍인 줄 알았대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그런데 1995년, 기계가 25미터 파도를 진짜로 찍었어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "바다엔 크고 작은 파도가 여러 방향으로 다녀요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "가끔 파도들이 딱 한 곳에서 겹치면?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "작은 파도들이 합쳐져 거대한 벽이 돼요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 예고도 없이 나타났다가 금방 사라지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "괴물 파도는 전설이 아니라, 파도들이 뭉친 진짜입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "1995 드라우프너 플랫폼 약 25.6m 파도 계측",
+      "파도 중첩 등으로 발생",
+      "예측 어려움"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1905",
+    "date": "2026-12-10T19:05+09:00",
+    "topic": "겨울 도로의 암살자 블랙아이스",
+    "series": "고양이 3D",
+    "title": "겨울 도로의 암살자 블랙아이스",
+    "description": "젖은 도로처럼 보이는 투명한 얼음! 브레이크를 꽉 밟으면 차가 쭉 미끄러져요. 겨울엔 천천히, 살살.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#블랙아이스 #겨울 #안전 #쇼츠",
+    "hashtags": [
+      "블랙아이스",
+      "겨울",
+      "안전",
+      "쇼츠"
+    ],
+    "tags": [
+      "블랙아이스",
+      "겨울 운전",
+      "빙판길",
+      "제동거리",
+      "안전 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "블랙아이스",
+      "겨울",
+      "안전",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "겨울 도로에 눈에 안 보이는 얼음이 있대요. 블랙아이스!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "얇고 투명해서 그냥 젖은 도로처럼 보여요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "주로 다리 위나 그늘진 터널 입구에 잘 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "이 위에서 브레이크를 꽉 밟으면 어떻게 될까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "바퀴는 멈췄는데, 차는 그대로 쭉 미끄러져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "헐, 브레이크가 고장 난 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "아니요! 얼음이 너무 미끄러워서 바퀴가 못 붙잡는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "마른 길보다 멈추는 거리가 몇 배나 길어져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 겨울엔 천천히, 브레이크는 살살 나눠 밟아야 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "반짝이는 젖은 길, 겨울엔 얼음이라고 생각하세요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "다리·터널 입구·그늘에서 잘 생김",
+      "빙판 제동거리 마른 노면 대비 수 배",
+      "급제동 대신 감속·부드러운 제동 권장"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1906",
+    "date": "2026-12-10T19:06+09:00",
+    "topic": "1그램에 80조 원? 세상에서 제일 비싼 물질",
+    "series": "고양이 3D",
+    "title": "1그램에 80조 원, 세상에서 제일 비싼 물질",
+    "description": "정답은 반물질! 물질과 만나면 함께 사라져서 만들기도 보관하기도 너무 어려워요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#반물질 #우주 #과학 #쇼츠",
+    "hashtags": [
+      "반물질",
+      "우주",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "반물질",
+      "제일 비싼 물질",
+      "CERN",
+      "입자",
+      "과학 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "반물질",
+      "우주",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "세상에서 제일 비싼 물질은 1그램에 80조 원이래요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "금도 다이아몬드도 아니에요. 바로 반물질!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "반물질은 우리 몸을 이루는 물질의 거울 쌍둥이예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "문제는 둘이 만나면 펑! 함께 사라져버려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그래서 만들어도 어디에도 닿지 않게 공중에 띄워 둬야 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "거대한 기계로 아주 조금씩 만드는데,",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "지금까지 만든 걸 다 모아도 1그램은커녕 먼지보다 적어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 80조 원은 어떻게 나온 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "1그램을 만드는 데 드는 돈을 계산해 본 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "너무 만들기 힘들어서, 세상에서 제일 비싼 겁니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "NASA(1999) 추정 반수소 1g 약 62.5조 달러 수준",
+      "물질과 만나면 쌍소멸",
+      "지금까지 만든 총량은 극미량(나노그램 이하)"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1907",
+    "date": "2026-12-10T19:07+09:00",
+    "topic": "꿀벌은 왜 침을 쏘면 죽을까?",
+    "series": "고양이 3D",
+    "title": "꿀벌은 왜 침을 쏘면 죽을까?",
+    "description": "꿀벌 침의 갈고리가 사람 피부에 콱 박혀서, 날아갈 때 배 끝이 찢겨요. 말벌은 여러 번 쏠 수 있어요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#꿀벌 #동물 #곤충 #쇼츠",
+    "hashtags": [
+      "꿀벌",
+      "동물",
+      "곤충",
+      "쇼츠"
+    ],
+    "tags": [
+      "꿀벌 침",
+      "벌 쏘임",
+      "말벌",
+      "곤충",
+      "동물 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "꿀벌",
+      "동물",
+      "곤충",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "꿀벌은 침을 한 번 쏘면 죽는대요. 왜 그럴까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "꿀벌 침 끝엔 낚싯바늘 같은 갈고리가 달려 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "사람 피부는 질겨서 이 갈고리가 콱 박혀버려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "벌이 날아가려고 하면 침이 안 빠지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "결국 침과 함께 배 끝이 찢겨 나가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "헐, 너무 슬프다. 그럼 말벌도 죽어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "말벌 침은 매끈해서 몇 번이고 쏠 수 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "꿀벌은 목숨을 걸고 벌집을 지키는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "박힌 침은 손톱으로 긁어서 빼는 게 좋아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "꿀벌의 침 한 방은, 목숨을 건 마지막 한 방입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "일벌 침에 미늘(갈고리)",
+      "포유류 피부에서 침·독샘 분리되어 벌 사망",
+      "말벌 침은 매끈해 반복 쏘기 가능",
+      "침은 긁어서 제거 권장"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1908",
+    "date": "2026-12-10T19:08+09:00",
+    "topic": "코를 막으면 왜 맛이 안 날까?",
+    "series": "고양이 3D",
+    "title": "코를 막으면 맛이 안 나는 이유",
+    "description": "혀는 단짠신쓴감칠 정도만! 딸기 맛, 커피 맛은 코가 맡는 거예요. 맛있다는 건 코도 같이 먹는 것.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#맛 #냄새 #인체 #쇼츠",
+    "hashtags": [
+      "맛",
+      "냄새",
+      "인체",
+      "쇼츠"
+    ],
+    "tags": [
+      "코 막으면 맛",
+      "후각",
+      "미각",
+      "감기 입맛",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "맛",
+      "냄새",
+      "인체",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "코를 막고 먹으면 사과랑 양파 맛을 구분 못 한대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 맛은 혀로 느끼는 거 아니야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "혀가 아는 맛은 생각보다 적어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "단맛, 짠맛, 신맛, 쓴맛, 감칠맛 정도예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "딸기 맛, 커피 맛 같은 건 사실 코가 맡는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "음식을 씹으면 향이 목 뒤로 올라가 코에 닿거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "코를 막으면 이 향이 막혀서 맛이 밍밍해져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "감기 걸렸을 때 밥맛이 없는 것도 이 때문이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "우리가 느끼는 맛의 대부분은 사실 냄새래요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "맛있다는 건, 코가 같이 먹고 있다는 뜻입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "기본 미각 5가지",
+      "풍미는 비강 후방 후각(retronasal)이 큰 비중",
+      "코 막으면 사과·양파 구분 어려움(대표 실험)"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1909",
+    "date": "2026-12-10T19:09+09:00",
+    "topic": "꿈은 왜 금방 까먹을까?",
+    "series": "고양이 3D",
+    "title": "우리가 꿈을 금방 까먹는 이유",
+    "description": "꿈꾸는 동안 기억 저장 담당이 쉬고 있어서! 눈 뜨자마자 메모하면 훨씬 오래 기억나요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#꿈 #뇌 #수면 #쇼츠",
+    "hashtags": [
+      "꿈",
+      "뇌",
+      "수면",
+      "쇼츠"
+    ],
+    "tags": [
+      "꿈",
+      "꿈 기억",
+      "수면",
+      "꿈 일기",
+      "뇌과학",
+      "과학 상식",
+      "알쓸신잡",
+      "꿈",
+      "뇌",
+      "수면",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "분명 엄청 재밌는 꿈이었는데, 깨자마자 기억이 안 나죠?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "우리 뇌에는 기억을 저장하는 담당이 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "그런데 꿈꾸는 동안 이 담당이 거의 쉬고 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "꿈은 상영되는데, 녹화 버튼이 꺼져 있는 셈이죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그래서 깨고 나면 금방 흐릿하게 사라져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "헐, 그럼 꿈은 절대 기억 못 해?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "아니요! 깨자마자 바로 떠올리면 붙잡을 수 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "눈 뜨자마자 꿈을 적어 두면 훨씬 오래 기억나요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "꿈 일기를 쓰는 사람은 꿈을 더 자주 기억한대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "꿈을 잡고 싶다면, 눈 뜨자마자 메모하세요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "수면 중 기억 형성 관련 신경조절물질(노르에피네프린) 낮음",
+      "깨어난 직후 회상 시 기억 확률 증가",
+      "꿈 일기로 꿈 회상 빈도 증가 연구"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1910",
+    "date": "2026-12-10T19:10+09:00",
+    "topic": "목이 긴 기린도 목뼈는 7개?",
+    "series": "고양이 3D",
+    "title": "기린 목뼈는 사람이랑 똑같이 7개?",
+    "description": "정답은 7개! 대신 뼈 하나하나가 엄청 길어요. 쥐도 고래도 포유류는 거의 다 목뼈 7개.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#기린 #동물 #뼈 #쇼츠",
+    "hashtags": [
+      "기린",
+      "동물",
+      "뼈",
+      "쇼츠"
+    ],
+    "tags": [
+      "기린 목뼈",
+      "목뼈 7개",
+      "포유류",
+      "동물 상식",
+      "기린",
+      "과학 상식",
+      "알쓸신잡",
+      "기린",
+      "동물",
+      "뼈",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "기린 목은 2미터나 되는데, 목뼈는 몇 개일까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "정답은 사람이랑 똑같이 7개!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "헐, 저렇게 긴데 7개밖에 없다고?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "대신 뼈 하나하나가 엄청 길어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "기린 목뼈 하나가 사람 팔뚝만 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "사실 쥐도, 고래도 목뼈는 7개예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "포유류는 거의 다 목뼈 개수가 똑같거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "목 길이는 뼈 개수가 아니라 뼈 길이로 정해지는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 기린은 목을 휙휙 잘 못 꺾어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "기린 목뼈 7개, 숫자는 같아도 크기가 다릅니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "기린 경추 7개, 개당 최대 약 25cm 이상",
+      "포유류 대부분 경추 7개(나무늘보·매너티 예외)"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
   }
 ]
