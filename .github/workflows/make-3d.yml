@@ -7,6 +7,7 @@ on:
     paths:
       - "03-자동화/shorts-3d/queue.json"
       - "03-자동화/shorts-3d/eps/**"
+      - ".github/workflows/make-3d.yml"
   workflow_dispatch:
     inputs:
       redo:
@@ -43,7 +44,8 @@ jobs:
   make:
     needs: plan
     if: needs.plan.outputs.todo != '[]'
-    runs-on: ubuntu-latest
+    # Playwright 크롬이 아직 ubuntu 26.04를 지원하지 않아서 24.04로 고정
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     strategy:
       fail-fast: false
