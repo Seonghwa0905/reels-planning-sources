@@ -217,9 +217,9 @@
    "출입문 장애물 감지 방식(감압 고무 에지, 모터 전류 감지)은 노선·차량마다 다름",
    "모든 문이 닫혀야 출발하는 연동 장치(인터록) 확인"
   ],
-  "status": "uploading",
-  "publish_at": "2026-12-11T12:00+09:00",
-  "youtube_id": "",
+  "status": "scheduled",
+  "publish_at": "2026-12-11T12:00:00+09:00",
+  "youtube_id": "gJrw_rne_5o",
   "error": "",
   "requested_at": "2026-12-10T06:38:41.156Z"
  },
