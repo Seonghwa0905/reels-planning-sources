@@ -7,7 +7,7 @@ on:
         description: "영상 ID (예: short-20261209-0900)"
         required: true
       publish_at:
-        description: "공개 시각 (예: 2026-12-10T18:00+09:00)"
+        description: "공개 시각 (예: 2026-12-10T18:00+09:00, 바로 공개는 now)"
         required: true
 
 permissions:

@@ -270,18 +270,19 @@ const TYPES = { mp4: "video/mp4", jpg: "image/jpeg", png: "image/png" };
 async function schedule(env, body) {
   const { id, publish_at } = body;
   if (!TAG_RE.test(id || "")) return json({ error: "영상 ID가 이상해요." }, 400);
-  const t = new Date(publish_at);
-  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$/.test(publish_at || "") || isNaN(t)) {
+  const now = publish_at === "now"; // 바로 공개
+  const t = now ? new Date(Date.now() + 3600e3) : new Date(publish_at);
+  if (!now && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$/.test(publish_at || "") || isNaN(t)) {
     return json({ error: "시간 형식이 이상해요." }, 400);
   }
-  if (t - Date.now() < 15 * 60e3) return json({ error: "공개 시각은 지금부터 15분 뒤 이후로 정해 주세요." }, 400);
+  if (!now && t - Date.now() < 15 * 60e3) return json({ error: "공개 시각은 지금부터 15분 뒤 이후로 정해 주세요." }, 400);
   if (t - Date.now() > 180 * 864e5) return json({ error: "6개월 안쪽으로 정해 주세요." }, 400);
 
   const it = await updateEntry(
     env,
     id,
-    { status: "uploading", publish_at, error: "", requested_at: new Date().toISOString() },
-    `예약 요청: ${id}`,
+    { status: "uploading", publish_at: now ? new Date().toISOString() : publish_at, error: "", requested_at: new Date().toISOString() },
+    now ? `바로 올리기 요청: ${id}` : `예약 요청: ${id}`,
   );
   const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${WORKFLOW}/dispatches`, {
     method: "POST",

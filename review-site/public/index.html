@@ -289,7 +289,7 @@ function renderDetail(id) {
     ${state}
 
     ${canSchedule ? `<section class="box" aria-labelledby="sh">
-      <h3 id="sh">📅 유튜브 예약</h3>
+      <h3 id="sh">📅 유튜브에 올리기</h3>
       <div class="chips">
         <button class="chip" data-d="0" data-h="18">오늘 오후 6시</button>
         <button class="chip" data-d="1" data-h="12">내일 낮 12시</button>
@@ -300,6 +300,7 @@ function renderDetail(id) {
       <input type="datetime-local" id="when" value="${kstInput(def)}" step="300">
       <p class="hint" id="whenHint" aria-live="polite"></p>
       <button class="primary" id="go">${it.status === "failed" || it.status === "uploading" ? "다시 예약하기" : "이 시간에 예약하기"}</button>
+      <button class="ghost" id="now" style="margin-top:8px;font-weight:700">⚡ 지금 바로 올리기</button>
       <div class="actions">
         ${it.status === "rejected" ? `<button class="ghost" id="restore">↩ 되살리기</button>` : `<button class="ghost" id="reject">보류</button>`}
         ${canDelete(it) ? `<button class="ghost danger" id="del">🗑 삭제</button>` : ""}
@@ -333,6 +334,17 @@ function renderDetail(id) {
       toast("예약을 요청했어요. 2~4분 뒤 '예약됨'으로 바뀌어요.");
       renderDetail(it.id); startPoll();
     } catch (e) { go.disabled = false; go.textContent = "이 시간에 예약하기"; hint.textContent = e.message; hint.className = "hint err"; }
+  };
+  $("#now").onclick = async () => {
+    if (!confirm(`"${it.title}"\n\n지금 바로 유튜브에 공개로 올릴까요? 3~5분 뒤 올라가요.`)) return;
+    if (it.status === "uploading" && !confirm("아직 올리는 중일 수 있어요. 그래도 다시 보낼까요? (두 번 올라갈 수 있어요)")) return;
+    const b = $("#now"); b.disabled = true; b.textContent = "올리는 중…";
+    try {
+      await api("schedule", { id: it.id, publish_at: "now" });
+      Object.assign(it, { status: "uploading", publish_at: new Date().toISOString(), error: "" });
+      toast("바로 올리기를 시작했어요. 3~5분 뒤 '공개됨'으로 바뀌어요.");
+      renderDetail(it.id); startPoll();
+    } catch (e) { b.disabled = false; b.textContent = "⚡ 지금 바로 올리기"; hint.textContent = e.message; hint.className = "hint err"; }
   };
   const flip = async (action, label) => {
     try { const d = await api(action, { id: it.id }); Object.assign(it, d.item); toast(label); location.hash = ""; }

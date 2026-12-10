@@ -1,6 +1,6 @@
 """검토 사이트의 [예약] 버튼이 실행하는 작업: 영상 하나를 유튜브에 예약 업로드하고 목록을 갱신.
 
-python -m studio.upload_job <영상ID> <공개시각 ISO, 예: 2026-12-10T18:00+09:00> <영상파일>
+python -m studio.upload_job <영상ID> <공개시각 ISO, 예: 2026-12-10T18:00+09:00 | now(바로 공개)> <영상파일>
 """
 import json
 import sys
@@ -32,12 +32,17 @@ def main() -> int:
         set_entry(vid, status="failed", error="유튜브 연결 전입니다. 설정 안내서의 '유튜브 연결' 단계를 마쳐 주세요.")
         return 0
     try:
-        publish_at = datetime.fromisoformat(when) if when else None
+        now = when in ("", "now")  # 바로 공개
+        publish_at = None if now else datetime.fromisoformat(when)
         if publish_at and publish_at <= datetime.now(timezone.utc) + timedelta(minutes=10):
             raise ValueError("공개 시각이 너무 가깝거나 지났어요. 최소 15분 뒤로 다시 정해 주세요.")
         yt_id = youtube.upload(path, it["title"], it["description"], (it.get("tags") or []) + [h.lstrip("#") for h in it.get("hashtags", []) if h.lstrip("#") not in (it.get("tags") or [])], publish_at)
-        set_entry(vid, status="scheduled", youtube_id=yt_id, publish_at=publish_at.isoformat() if publish_at else "", error="")
-        print("예약 완료:", yt_id)
+        if now:
+            set_entry(vid, status="published", youtube_id=yt_id, publish_at=datetime.now(timezone.utc).isoformat(timespec="minutes"), error="")
+            print("바로 공개 완료:", yt_id)
+        else:
+            set_entry(vid, status="scheduled", youtube_id=yt_id, publish_at=publish_at.isoformat(), error="")
+            print("예약 완료:", yt_id)
     except Exception as e:
         set_entry(vid, status="failed", error=str(e)[:500])
         print("실패:", e)
