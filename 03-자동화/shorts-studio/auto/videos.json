@@ -285,5 +285,101 @@
   "youtube_id": "RV07xN5gB4k",
   "error": "",
   "requested_at": "2026-12-09T03:23:46.956Z"
+ },
+ {
+  "id": "short-20261210-1257",
+  "date": "2026-12-10T12:57+09:00",
+  "topic": "얼어 죽기 직전 사람들이 옷을 벗는 진짜 이유",
+  "series": "",
+  "title": "얼어 죽기 직전 옷을 벗어던지는 이유",
+  "description": "저체온증으로 얼어 죽기 직전 사람들이 왜 옷을 벗는지 궁금하셨나요? 극한의 추위 속에서 조난당한 시신이 옷을 벗은 채 발견되는 현상을 이상 탈의 현상이라고 부릅니다. 체온이 위험 수준까지 떨어지면 수축했던 혈관이 마비되면서 갑자기 온몸에 뜨거운 피가 몰려 극심한 더위를 느끼게 됩니다. 결국 몸을 지키려는 뇌와 혈관의 착각 때문에 옷을 스스로 벗어 던지게 되는 안타까운 현상입니다. 겨울철 야외 활동 시에는 체온이 급격히 떨어지지 않도록 철저한 방한 준비가 필수입니다.\n\n다음 편: 바다 한가운데 조난당했을 때 절대 바닷물을 마시면 안 되는 이유\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#저체온증 #상식 #쇼츠",
+  "hashtags": [
+   "저체온증",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "저체온증 옷 벗는 이유",
+   "동사 직전 옷 벗는 이유",
+   "이상탈의 현상",
+   "저체온증 이상탈의",
+   "조난 시신 옷",
+   "저체온증 증상",
+   "체온 저하 뇌 착각",
+   "인체의 신비",
+   "잡학",
+   "상식",
+   "생활상식",
+   "신기한 사실",
+   "알쓸신잡",
+   "저체온증",
+   "쇼츠"
+  ],
+  "duration": 40.1,
+  "scenes": [
+   {
+    "narration": "설산에서 조난당한 시신, 옷을 벗고 있을 때가 있대요.",
+    "on_screen_text": "",
+    "image_prompt": "Cute flat illustration of a snowy mountain peak with harsh blizzard winds blowing white snow, simple pastel aesthetic.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "얼어 죽기 직전에 왜 옷을 벗어 던진 걸까요?",
+    "on_screen_text": "추운데 벗는다?",
+    "image_prompt": "Cute flat illustration of a winter hiker jacket and warm clothes lying abandoned in the deep snow.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "처음엔 정신을 잃고 미쳐서 그런 줄 알았거든요.",
+    "on_screen_text": "실성한 걸까?",
+    "image_prompt": "Cute flat illustration of a question mark floating with swirls of cold mist, minimal pastel style.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "근데 사실 몸이 살려고 벌이는 마지막 발버둥이에요.",
+    "on_screen_text": "생존 본능",
+    "image_prompt": "Cute flat illustration of a glowing red human heart silhouette fighting against cold blue frost.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "체온이 삼십이 도 밑으로 떨어지면 뇌가 착각을 해요.",
+    "on_screen_text": "체온 저하",
+    "image_prompt": "Cute flat illustration of a small digital thermometer showing extreme cold surrounded by winter ice crystals.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "수축했던 혈관이 풀리며 뜨거운 피가 확 쏠리거든요.",
+    "on_screen_text": "혈관 이완",
+    "image_prompt": "Cute flat illustration of stylized red blood vessels suddenly opening wide with warm red energy flowing.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "극한의 추위 속에서 온몸이 불타듯 뜨거워지는 거죠.",
+    "on_screen_text": "타는 듯한 착각",
+    "image_prompt": "Cute flat illustration of a warm orange flame burning gently inside an ice cube, conceptual contrast.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "결국 너무 더워서 스스로 옷을 벗어 던진 거래요.",
+    "on_screen_text": "이상 탈의 현상",
+    "image_prompt": "Cute flat illustration of winter heavy clothes and boots scattered on pure white snow, simple flat art.",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "몸을 살리려는 뇌의 착각이 만든 안타까운 비극이죠.",
+    "on_screen_text": "뇌의 착각",
+    "image_prompt": "Cute flat illustration of a peaceful snowy mountain under a calm sunset sky, melancholy and gentle mood.",
+    "image": "scene9.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 이상 탈의 현상(Paradoxical undressing)은 심부 체온이 약 32도 이하로 떨어지는 중증 저체온증 사망자의 20~50%에서 실제로 관찰되는 현상임.",
+   "확인: 체온 저하로 혈관 수축을 담당하는 뇌의 혈관운동중추 및 근육이 마비되어 말초 혈관이 일시 확장하면서 피가 쏠려 극심한 더위를 느끼게 됨."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
