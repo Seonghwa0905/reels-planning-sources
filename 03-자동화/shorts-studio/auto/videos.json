@@ -381,5 +381,95 @@
   "publish_at": "",
   "youtube_id": "",
   "error": ""
+ },
+ {
+  "id": "short-20261210-1307",
+  "date": "2026-12-10T13:07+09:00",
+  "topic": "죽은 고래 사체가 해변에서 폭탄처럼 터지는 이유",
+  "series": "",
+  "title": "죽은 고래가 해변에서 폭발하는 이유",
+  "description": "해변에 밀려온 죽은 고래 사체가 갑자기 폭발하는 이유를 알고 계신가요? 고래가 죽으면 몸속에서 부패가 진행되며 메탄가스가 대량으로 생겨납니다. 두꺼운 지방층 때문에 가스가 밖으로 빠져나가지 못하고 내부 압력이 계속 높아지는데요. 해변에서 크게 부풀어 오른 고래를 발견하면 위험하니 절대 가까이 가지 마세요.\n\n다음 편: 다음 편: 귀여운 해달이 자면서 서로 손을 잡는 진짜 이유\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#고래폭발 #상식 #쇼츠",
+  "hashtags": [
+   "고래폭발",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "죽은 고래 폭발",
+   "고래 사체 폭발 이유",
+   "고래 폭발 원인",
+   "고래 메탄가스",
+   "해변 고래 사체",
+   "고래 부패 폭발",
+   "해양생물",
+   "잡학",
+   "상식",
+   "생활상식",
+   "신기한 사실",
+   "알쓸신잡",
+   "고래폭발",
+   "쇼츠"
+  ],
+  "duration": 33.0,
+  "scenes": [
+   {
+    "narration": "해변에 밀려온 죽은 고래, 절대 가까이 가면 안 돼요.",
+    "on_screen_text": "",
+    "image_prompt": "A cute simple 2D illustration of a large dead whale lying washed up on a sandy beach under a blue sky.",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "가만히 있어 보여도 갑자기 폭발할 수 있거든요.",
+    "on_screen_text": "갑작스러운 폭발",
+    "image_prompt": "A cute 2D illustration of a dead whale swollen like a giant balloon on the coast, with warning symbols around it.",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "실제로 장기와 피가 삼십 미터나 튀어 나간 사고도 있죠.",
+    "on_screen_text": "위험한 사고",
+    "image_prompt": "A simple 2D illustration of a whale body bursting upwards with dynamic motion lines, illustrated gently and safely without gore.",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "고래가 죽으면 몸속 세균이 장기를 부패시키며 가스를 만들거든요.",
+    "on_screen_text": "몸속 가스 발생",
+    "image_prompt": "A simple cross-section illustration of a whale stomach with cute little green microbe characters producing gas bubbles inside.",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "근데 두꺼운 지방층 때문에 가스가 밖으로 못 빠져나가요.",
+    "on_screen_text": "가스 배출 불가",
+    "image_prompt": "A cute cross-section diagram showing a thick skin layer blocking gas arrows from escaping outside.",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "결국 고래 몸속은 빵빵하게 부풀어 오른 가스 폭탄이 되는 거죠.",
+    "on_screen_text": "가스 폭탄",
+    "image_prompt": "A cute 2D illustration of a whale swollen up extremely round like a tight balloon, looking ready to pop.",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이때 살짝만 건드려도 풍선처럼 펑 하고 터져 버리는 거예요.",
+    "on_screen_text": "펑 터짐",
+    "image_prompt": "A cute illustration of a sharp point gently touching a ballooned whale body with a dramatic comic style shock effect.",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "해변에서 부풀어 오른 고래를 보면 꼭 멀찍이 피하셔야 해요.",
+    "on_screen_text": "멀리 피하기",
+    "image_prompt": "A cute 2D illustration of a person running away quickly from a swollen whale on a sandy beach.",
+    "image": "scene8.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 고래 사체 부패 과정에서 내부 미생물에 의해 메탄가스 및 황화수소가 대량 발생함.",
+   "확인: 2004년 대만 타이난 사례처럼 고래 사체가 가스 압력으로 폭발한 실제 사고 기록이 존재함.",
+   "확인: 고래의 두꺼운 지방층(블러버)이 가스 배출을 차단해 내부 압력을 극도로 높이는 원인이 맞음."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
