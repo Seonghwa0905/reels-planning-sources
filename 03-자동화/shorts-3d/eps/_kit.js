@@ -48,5 +48,12 @@ K.mosquito=()=>{const g=new THREE.Group();const b=ball(.12,'#343a40',10);b.scale
 K.cake=()=>{const g=new THREE.Group();const a=cyl(.6,.6,.35,'#f4a261',24);a.position.y=.18;const cr=cyl(.62,.62,.1,'#ffffff',24);cr.position.y=.4;const b=cyl(.45,.45,.3,'#f4a261',24);b.position.y=.6;const cr2=cyl(.47,.47,.08,'#ffc8dd',24);cr2.position.y=.78;
  const ch=ball(.1,'#d00000',12);ch.position.y=.9;g.add(a,cr,b,cr2,ch);return g;};
 K.steak=()=>{const g=new THREE.Group();const p=cyl(.8,.7,.06,'#ffffff',28);const m=ball(.45,'#8d5524',16);m.scale.set(1.2,.3,.9);m.position.y=.1;g.add(p,m);return g;};
+
+K.mouse=(col='#adb5bd')=>{const g=new THREE.Group();const b=ball(.3,col,16);b.scale.set(1.5,1,1);b.position.y=.3;const h=ball(.2,col,14);h.position.set(.45,.42,0);
+ const n=ball(.05,'#ff8fab',8);n.position.set(.65,.42,0);for(const s of[-1,1]){const e=ball(.13,col,12);e.scale.z=.3;e.position.set(.38,.62,s*.14);e.rotation.y=Math.PI/2;g.add(e);const ey=basic(new THREE.SphereGeometry(.025,6,4),'#111');ey.position.set(.6,.48,s*.08);g.add(ey);}
+ const t=new THREE.Mesh(new THREE.TorusGeometry(.35,.02,6,20,Math.PI),M('#ffb3c1'));t.position.set(-.75,.3,0);t.rotation.z=Math.PI/2;g.add(b,h,n,t);return g;};
+K.cheese=()=>{const g=new THREE.Group();const w=new THREE.Mesh(new THREE.CylinderGeometry(.55,.55,.45,3),M('#ffd60a'));w.position.y=.225;w.rotation.y=Math.PI/6+Math.PI;g.add(w);
+ for(let i=0;i<4;i++){const h=basic(new THREE.CircleGeometry(.05+(i%2)*.03,10),'#e9a800');h.position.set(-.25+i*.15,.12+(i%2)*.18,.28);g.add(h);}return g;};
+K.jar=(col='#c68b59')=>{const g=new THREE.Group();const j=cyl(.3,.3,.6,col,18);j.position.y=.3;const lid=cyl(.32,.32,.12,'#e63946',18);lid.position.y=.66;const lb=cyl(.305,.305,.25,'#fefae0',18);lb.position.y=.3;g.add(j,lb,lid);return g;};
 K.label3d=null;
 return K;}
