@@ -146,7 +146,7 @@ const Subtitle: React.FC<{chunks: Chunk[]}> = ({chunks}) => {
   if (cur < 0) return null;
   const c = chunks[cur];
   const isKw = !!c.kw && c.text.includes(c.kw);
-  const size = 88;
+  const size = c.text.length > 10 ? 78 : 88;
   return (
     <div style={{position: 'absolute', top: SUB_Y - 70, width: '100%', display: 'flex', justifyContent: 'center', padding: '0 50px'}}>
       <div
@@ -156,6 +156,7 @@ const Subtitle: React.FC<{chunks: Chunk[]}> = ({chunks}) => {
           fontWeight: 800,
           textAlign: 'center',
           lineHeight: 1.2,
+          wordBreak: 'keep-all',  // 한국어도 띄어쓰기에서만 줄바꿈 ("안/먹어요" 방지)
           WebkitTextStroke: '14px #000',
           paintOrder: 'stroke fill',
           textShadow: '0 6px 18px rgba(0,0,0,0.6)',
