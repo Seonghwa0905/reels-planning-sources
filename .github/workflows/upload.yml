@@ -40,7 +40,7 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: |
           [[ "$TAG" =~ ^short-[0-9]{8}-[0-9]{4}$ ]] || { echo "잘못된 영상 ID"; exit 1; }
-          gh release download "$TAG" -p final.mp4 -D /tmp/up --clobber
+          gh release download "$TAG" -p final.mp4 -p thumbnail.jpg -D /tmp/up --clobber || gh release download "$TAG" -p final.mp4 -D /tmp/up --clobber
 
       - name: 유튜브에 예약 업로드
         env:
