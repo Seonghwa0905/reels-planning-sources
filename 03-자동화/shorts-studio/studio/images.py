@@ -41,6 +41,8 @@ def generate(prompt: str, out_png: Path, seed: int | None = None) -> Path:
             try:
                 return _cloudflare(full, out_png, seed)
             except ImageError as e:
+                if _is_nsfw(str(e)):
+                    return _safe_retry(prompt, out_png, seed)
                 if not _is_quota(str(e)) or config.env("IMAGE_FALLBACK", "on").lower() == "off":
                     raise
                 print("Cloudflare 무료 한도 소진 → 남은 그림은 Pollinations로 그립니다.")
@@ -51,6 +53,48 @@ def generate(prompt: str, out_png: Path, seed: int | None = None) -> Path:
 
 _cf_quota_out = False  # 한 번 한도가 떨어지면 이번 제작 동안은 바로 대체 사용
 _last_poll = 0.0
+
+
+def _is_nsfw(msg: str) -> bool:
+    return "nsfw" in msg.lower()
+
+
+# 그림 생성기가 막는 단어 → 순한 표현
+_SOFTEN = {
+    r"\b(taking|takes|take|took|removing|removes|remove|throwing|throws) off (his |her |their |the )?(clothes|clothing|shirts?|jackets?)\b": "shivering",
+    r"\bgetting naked\b": "shivering",
+    r"\b(naked|nude|nudity|undress(ed|ing)?|strip(ping|ped|s)?( off)?|topless|bare[- ]?(skin|body|chest)|unclothed|without clothes|no clothes)\b": "wrapped in a warm blanket",
+    r"\b(blood(y)?|gore|corpses?|dead bod(y|ies)|bod(y|ies) of the dead|wounds?|injur(y|ies)|severed|guts)\b": "",
+    r"\b(sexy|sexual|erotic|lingerie|underwear|bikini)\b": "",
+    r"\b(kill(ing|ed)?|die|dying|death)\b": "danger",
+}
+
+
+def soften(prompt: str) -> str:
+    import re
+
+    s = prompt
+    for pat, rep in _SOFTEN.items():
+        s = re.sub(pat, rep, s, flags=re.I)
+    s = re.sub(r"\s{2,}", " ", s).strip(" ,")
+    return f"{s}, fully clothed, wholesome, family friendly, safe for kids"
+
+
+def _safe_retry(prompt: str, out_png: Path, seed: int | None) -> Path:
+    """그림 생성기가 '야한/잔인한 내용'으로 막으면 표현을 순하게 바꿔 다시 그린다."""
+    soft = f"{soften(prompt)}, {style_suffix()}".strip(", ")
+    print(f"그림 설명이 막혀서 순하게 바꿔 다시 그립니다: {soft[:120]}")
+    try:
+        return _cloudflare(soft, out_png, seed)
+    except ImageError as e:
+        if not (_is_nsfw(str(e)) or _is_quota(str(e))):
+            raise
+    # 그래도 막히면 아주 단순한 그림으로 대체 (제작이 멈추지 않게)
+    plain = f"a cute simple illustration of a curious person thinking with a big question mark, fully clothed, {style_suffix()}"
+    try:
+        return _cloudflare(plain, out_png, seed)
+    except ImageError:
+        return _pollinations(soft, out_png, seed)
 
 
 def _is_quota(msg: str) -> bool:
