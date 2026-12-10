@@ -4568,5 +4568,1004 @@
     "publish_at": "",
     "youtube_id": "",
     "error": ""
+  },
+  {
+    "id": "short-20261210-2001",
+    "date": "2026-12-10T20:01+09:00",
+    "topic": "햄스터는 왜 볼에 음식을 넣을까?",
+    "series": "고양이 3D",
+    "title": "햄스터가 볼에 음식을 잔뜩 넣는 이유",
+    "description": "햄스터 볼 속엔 어깨까지 이어진 주머니가! 먹는 게 아니라 장바구니처럼 담아서 굴 창고로 옮겨요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#햄스터 #동물 #반려동물 #쇼츠",
+    "hashtags": [
+      "햄스터",
+      "동물",
+      "반려동물",
+      "쇼츠"
+    ],
+    "tags": [
+      "햄스터 볼",
+      "볼주머니",
+      "햄스터 습성",
+      "반려동물",
+      "동물 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "햄스터",
+      "동물",
+      "반려동물",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "햄스터는 왜 볼이 터질 듯이 음식을 넣을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "햄스터 볼 안에는 쭉 늘어나는 주머니가 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "이 주머니는 어깨 근처까지 길게 이어져 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "헐, 그럼 그거 다 먹는 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "아니요! 볼 주머니는 장바구니 같은 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "야생 햄스터는 먹이를 찾으면 일단 볼에 담아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그리고 안전한 굴로 돌아와서 퉤 하고 꺼내요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그렇게 모은 먹이를 굴 속 창고에 차곡차곡 쌓아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "밖에 오래 있으면 위험하니까, 빨리 담고 빨리 튀는 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "햄스터 볼은, 들고 다니는 장바구니입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "햄스터 볼주머니(협낭)는 어깨 근처까지 확장",
+      "먹이를 운반해 굴에 저장하는 습성"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2002",
+    "date": "2026-12-10T20:02+09:00",
+    "topic": "양파를 썰면 왜 눈물이 날까?",
+    "series": "고양이 3D",
+    "title": "양파를 썰면 눈물이 나는 진짜 이유",
+    "description": "자르면 세포가 터지면서 맵고 찌르는 가스가 슝! 양파를 차갑게, 칼은 잘 들게 하면 눈물이 줄어요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#양파 #요리 #생활과학 #쇼츠",
+    "hashtags": [
+      "양파",
+      "요리",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "양파 눈물",
+      "최루 성분",
+      "양파 써는 법",
+      "생활 과학",
+      "요리 팁",
+      "과학 상식",
+      "알쓸신잡",
+      "양파",
+      "요리",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "양파만 썰면 왜 눈물이 줄줄 날까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "슬퍼서가 아니라, 양파의 방어 작전 때문이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "칼로 양파를 자르면 세포가 톡톡 터져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그러면 맵고 찌르는 가스가 슝 하고 날아올라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "이 가스가 눈에 닿으면 따끔따끔!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "눈은 이걸 씻어내려고 눈물을 쏟는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "헐, 그럼 안 울고 써는 방법은 없어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "양파를 냉장고에 넣어 차갑게 하면 가스가 덜 나와요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "칼이 잘 들면 세포가 덜 터져서 눈물도 줄어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "양파 눈물은, 양파가 보내는 따끔한 경고입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "세포 손상 시 효소 반응으로 최루 물질(syn-propanethial-S-oxide) 생성",
+      "차갑게 하면 휘발 감소",
+      "잘 드는 칼이 세포 손상 줄임"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2003",
+    "date": "2026-12-10T20:03+09:00",
+    "topic": "머리카락은 자르면 왜 안 아플까?",
+    "series": "고양이 3D",
+    "title": "머리카락은 자르면 안 아픈데 뽑으면 아픈 이유",
+    "description": "보이는 머리카락은 신경 없는 죽은 부분! 뿌리 쪽 모낭 주변엔 신경이 촘촘해서 뽑으면 아파요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#머리카락 #인체 #신경 #쇼츠",
+    "hashtags": [
+      "머리카락",
+      "인체",
+      "신경",
+      "쇼츠"
+    ],
+    "tags": [
+      "머리카락",
+      "모낭",
+      "신경",
+      "손톱",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "머리카락",
+      "인체",
+      "신경",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "머리카락은 잘라도 안 아픈데, 뽑으면 왜 아플까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "우리가 보는 머리카락은 사실 이미 죽은 부분이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "신경이 하나도 없어서 잘라도 아무 느낌이 없죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그런데 머리카락 뿌리는 살아 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "뿌리는 피부 속 주머니에 쏙 박혀 있거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이 주머니 주변엔 신경이 촘촘하게 감겨 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 뽑으면 신경이 깜짝 놀라 아프다고 소리쳐요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 손톱도 그래서 잘라도 안 아픈 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "맞아요! 손톱 끝도 죽은 부분이라 안 아파요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "자를 땐 괜찮지만, 뽑는 건 뿌리를 건드리는 겁니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "모간(보이는 부분)은 각질화된 죽은 세포",
+      "모낭 주변 신경 분포로 뽑을 때 통증",
+      "손톱 끝도 신경 없음"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2004",
+    "date": "2026-12-10T20:04+09:00",
+    "topic": "개미는 높은 데서 떨어져도 왜 멀쩡할까?",
+    "series": "고양이 3D",
+    "title": "개미는 높은 데서 떨어져도 왜 안 죽을까?",
+    "description": "몸이 엄청 가벼워서 공기가 받쳐주니까 천천히 동동! 게다가 단단한 껍질까지. 개미한테 높은 곳은 미끄럼틀이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#개미 #곤충 #물리 #쇼츠",
+    "hashtags": [
+      "개미",
+      "곤충",
+      "물리",
+      "쇼츠"
+    ],
+    "tags": [
+      "개미 낙하",
+      "종단속도",
+      "공기저항",
+      "곤충",
+      "과학 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "개미",
+      "곤충",
+      "물리",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "개미는 빌딩 꼭대기에서 떨어져도 멀쩡하대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 진짜? 어떻게 그래?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "비밀은 몸이 엄청 가볍다는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "떨어질 땐 공기가 몸을 위로 살짝 밀어줘요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "가벼운 개미는 이 공기 덕분에 속도가 금방 멈춰요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "더 빨라지지 않고 천천히 동동 떨어지는 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "게다가 몸이 단단한 껍질로 덮여 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그래서 땅에 툭 떨어져도 털고 그냥 걸어가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "작고 가벼운 게, 떨어질 땐 큰 장점이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "개미에게 높은 곳은, 그냥 미끄럼틀입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "작은 동물은 질량 대비 공기저항 커 종단속도 낮음",
+      "개미 종단속도 수 m/s 수준",
+      "외골격이 충격 완화"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2005",
+    "date": "2026-12-10T20:05+09:00",
+    "topic": "물에 빠진 휴대폰 쌀에 넣으면 살까?",
+    "series": "고양이 3D",
+    "title": "물에 빠진 휴대폰, 쌀에 넣으면 살까?",
+    "description": "실험해 보니 쌀은 효과가 거의 없었어요. 전원 끄고, 물기 닦고, 바람 잘 드는 곳에 말리기! 충전은 다 마른 뒤에.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#휴대폰 #생활팁 #실험 #쇼츠",
+    "hashtags": [
+      "휴대폰",
+      "생활팁",
+      "실험",
+      "쇼츠"
+    ],
+    "tags": [
+      "휴대폰 침수",
+      "쌀통 속설",
+      "휴대폰 말리기",
+      "생활 팁",
+      "전자기기",
+      "과학 상식",
+      "알쓸신잡",
+      "휴대폰",
+      "생활팁",
+      "실험",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "휴대폰이 물에 빠지면 쌀통에 넣으라는 말, 들어봤죠?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "쌀이 물기를 쫙 빨아들인다는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "그런데 실험해 보니, 효과가 거의 없었대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "헐, 그럼 그동안 다 헛수고였어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "쌀은 휴대폰 속 깊은 곳까지 물기를 못 빼거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "오히려 쌀가루가 구멍에 들어갈 수도 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "휴대폰 회사들도 쌀에 넣지 말라고 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "정답은 전원을 끄고, 물기를 닦고, 바람 잘 드는 곳에 말리기!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그리고 충전기는 다 마를 때까지 꽂지 마세요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "젖은 휴대폰엔 쌀 말고, 기다림이 약입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "2014 Gazelle 실험 등: 쌀은 공기 건조보다 효과 미미",
+      "Apple(2024) 쌀에 넣지 말 것 권고",
+      "젖은 상태 충전 금지"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2006",
+    "date": "2026-12-10T20:06+09:00",
+    "topic": "코끼리는 왜 점프를 못 할까?",
+    "series": "고양이 3D",
+    "title": "코끼리는 왜 점프를 못 할까?",
+    "description": "몸무게가 자동차 몇 대! 점프 후 착지하면 다리뼈가 감당하기 너무 힘들어요. 대신 기둥 같은 다리로 든든하게 걸어요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#코끼리 #동물 #몸무게 #쇼츠",
+    "hashtags": [
+      "코끼리",
+      "동물",
+      "몸무게",
+      "쇼츠"
+    ],
+    "tags": [
+      "코끼리 점프",
+      "코끼리 다리",
+      "동물 상식",
+      "몸무게",
+      "코끼리",
+      "과학 상식",
+      "알쓸신잡",
+      "코끼리",
+      "동물",
+      "몸무게",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "코끼리는 평생 한 번도 점프를 못 한대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 저렇게 힘센데 왜 못 해?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "코끼리는 몸무게가 자동차 몇 대만큼 무거워요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "점프하고 내려오면 그 무게가 다리에 쾅 쏟아져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그러면 다리뼈가 버티기 너무 힘들어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "그래서 코끼리 다리는 기둥처럼 곧게 서 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "뛰는 대신, 무게를 안전하게 받치는 데 특화된 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그래도 걸음은 꽤 빨라서 사람보다 빠르게 걸을 수 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "점프는 못 해도, 땅 위에선 든든한 탱크예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "코끼리는 점프 대신, 묵직하게 걷는 걸 택했습니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "아프리카코끼리 수컷 최대 6톤 내외",
+      "네 다리가 동시에 지면을 떠나지 않음",
+      "다리뼈가 수직 기둥 구조로 체중 지지"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2007",
+    "date": "2026-12-10T20:07+09:00",
+    "topic": "소름은 왜 돋을까?",
+    "series": "고양이 3D",
+    "title": "소름은 왜 돋을까?",
+    "description": "털 뿌리의 작은 근육이 꽉! 털북숭이 동물에겐 보온과 몸 부풀리기에 쓸모 있지만, 사람한텐 흔적만 남았어요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#소름 #인체 #진화 #쇼츠",
+    "hashtags": [
+      "소름",
+      "인체",
+      "진화",
+      "쇼츠"
+    ],
+    "tags": [
+      "소름",
+      "입모근",
+      "닭살",
+      "진화 흔적",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "소름",
+      "인체",
+      "진화",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "추울 때나 무서울 때, 팔에 왜 소름이 돋을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "털 뿌리마다 아주 작은 근육이 붙어 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "춥거나 놀라면 이 근육이 꽉 당겨져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그러면 털이 쭈뼛 서고, 피부가 오돌토돌해지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "털이 많은 동물한테는 이게 엄청 쓸모 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "털이 서면 공기층이 생겨서 따뜻해지거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "또 털이 부풀면 몸이 커 보여서 적을 겁줄 수 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 사람은?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "사람은 털이 적어서 별 효과는 없고, 흔적만 남은 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "소름은, 털북숭이 조상이 남긴 기념품입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "입모근 수축으로 털이 섬",
+      "동물: 공기층 보온, 몸집 커 보이기",
+      "사람은 흔적 반응(vestigial)"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2008",
+    "date": "2026-12-10T20:08+09:00",
+    "topic": "웃긴 영상도 혼자 보면 덜 웃긴 이유",
+    "series": "고양이 3D",
+    "title": "웃긴 영상도 혼자 보면 덜 웃긴 이유",
+    "description": "사람은 혼자보다 여럿일 때 30배나 더 웃어요. 웃음은 원래 대화 신호라서, 같이 봐야 더 웃겨요!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#웃음 #심리 #뇌과학 #쇼츠",
+    "hashtags": [
+      "웃음",
+      "심리",
+      "뇌과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "웃음",
+      "사회적 웃음",
+      "웃음 전염",
+      "심리학",
+      "뇌과학",
+      "과학 상식",
+      "알쓸신잡",
+      "웃음",
+      "심리",
+      "뇌과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "같은 영상인데, 친구랑 보면 더 웃기지 않나요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "실제로 사람은 혼자일 때보다 여럿일 때 30배나 더 웃는대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "헐, 30배나?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "웃음은 원래 혼자 쓰는 게 아니라 대화하는 신호거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "나 지금 즐거워, 우리 친하지? 하고 알리는 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "그리고 웃음은 옮아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "누가 웃으면 나도 모르게 따라 웃게 돼요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그래서 예능에 웃음소리를 넣는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "혼자일 땐 웃음을 받아줄 사람이 없어서 덜 웃게 되죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "웃긴 건 혼자 말고, 같이 봐야 두 배로 웃깁니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "로버트 프로바인 연구: 혼자일 때보다 사회적 상황에서 약 30배 더 웃음",
+      "웃음은 전염성",
+      "예능 웃음소리 효과"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2009",
+    "date": "2026-12-10T20:09+09:00",
+    "topic": "딸꾹질은 왜 갑자기 시작될까?",
+    "series": "고양이 3D",
+    "title": "딸꾹질은 왜 갑자기 시작될까?",
+    "description": "숨 쉬는 근육 횡격막이 혼자 움찔! 그 순간 목구멍 문이 탁 닫히면서 딸꾹. 대부분 몇 분 지나면 멈춰요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#딸꾹질 #인체 #생활과학 #쇼츠",
+    "hashtags": [
+      "딸꾹질",
+      "인체",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "딸꾹질",
+      "횡격막",
+      "딸꾹질 멈추는 법",
+      "인체 상식",
+      "생활 과학",
+      "과학 상식",
+      "알쓸신잡",
+      "딸꾹질",
+      "인체",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "딸꾹! 딸꾹질은 왜 갑자기 시작될까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "배와 가슴 사이에 숨 쉬는 근육, 횡격막이 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "이 근육이 갑자기 혼자 움찔하면 숨이 확 들어와요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그 순간 목구멍 문이 탁 닫히면서 딸꾹 소리가 나요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "밥을 급하게 먹거나 탄산을 마시면 잘 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "배가 부풀면서 횡격막을 툭 건드리거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "헐, 그럼 깜짝 놀래키면 멈춰?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "효과는 사람마다 달라요. 숨 참기나 찬물 마시기를 많이 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "대부분 몇 분 지나면 저절로 멈춰요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "딸꾹질은, 숨 쉬는 근육의 깜짝 실수입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "횡격막 불수의 수축 + 성문 폐쇄로 소리",
+      "과식·탄산 등이 유발 요인",
+      "대부분 수 분 내 자연 소실"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2010",
+    "date": "2026-12-10T20:10+09:00",
+    "topic": "배가 고프면 왜 꼬르륵 소리가 날까?",
+    "series": "고양이 3D",
+    "title": "배가 고프면 꼬르륵 소리가 나는 이유",
+    "description": "창자는 늘 꿈틀꿈틀! 배가 비면 공기랑 물만 남아서 부글부글 크게 울려요. 꼬르륵은 배 속 청소차 소리.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#꼬르륵 #인체 #소화 #쇼츠",
+    "hashtags": [
+      "꼬르륵",
+      "인체",
+      "소화",
+      "쇼츠"
+    ],
+    "tags": [
+      "꼬르륵",
+      "배고픔",
+      "장 운동",
+      "소화",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "꼬르륵",
+      "인체",
+      "소화",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "조용한 교실에서 꼬르륵! 이 소리는 왜 날까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "배 속 창자는 늘 꿈틀꿈틀 움직이고 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "음식을 앞으로 쭉쭉 밀어 보내는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "배가 비어 있으면 안에 공기랑 물만 남아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그 상태로 꿈틀대면 공기가 부글부글 울려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "배가 부를 땐 음식이 소리를 막아줘서 덜 들려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "헐, 그럼 배고플 때만 나는 게 아니야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "맞아요! 배부를 때도 나는데, 빌 때 더 크게 들리는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그리고 배고프면 뇌가 청소 신호를 보내서 더 세게 움직여요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "꼬르륵은, 배 속 청소차가 지나가는 소리입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "장 연동운동 시 가스·액체 이동 소리(보보리그미)",
+      "공복 시 이동성 운동 복합체(MMC)로 청소 운동",
+      "배부를 때도 나지만 공복 시 더 잘 들림"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
   }
 ]
