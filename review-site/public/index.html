@@ -171,6 +171,33 @@ const KST = 9 * 3600e3;
 function kstParts(d) { const k = new Date(d.getTime() + KST); return { y: k.getUTCFullYear(), m: k.getUTCMonth(), d: k.getUTCDate(), h: k.getUTCHours(), mi: k.getUTCMinutes() }; }
 function kstInput(d) { const p = kstParts(d), z = (n) => String(n).padStart(2, "0"); return `${p.y}-${z(p.m + 1)}-${z(p.d)}T${z(p.h)}:${z(p.mi)}`; }
 function kstAt(dayOffset, hour) { const p = kstParts(new Date()); return new Date(Date.UTC(p.y, p.m, p.d + dayOffset, hour) - KST); }
+// 유튜브 하루 업로드 한도 (업로드 1번 1,600 유닛 / 하루 10,000)
+const DAILY_LIMIT = 5;
+function requestedToday() {
+  const day = (d) => new Date(new Date(d).getTime() + KST).toISOString().slice(0, 10);
+  const today = day(Date.now());
+  return items.filter((x) => x.requested_at && day(x.requested_at) === today).length;
+}
+async function bulkSchedule(list) {
+  if (!list.length) return;
+  const plan = [];
+  for (const it of list) { const t = nextSlot(it.id); plan.push([it, t, it.publish_at]); Object.assign(it, { status: "uploading", publish_at: t.toISOString() }); }
+  plan.forEach(([it, , was]) => { it.status = "ready"; it.publish_at = was; });
+  const txt = plan.map(([it, t]) => `· ${fmtKst(t.toISOString())}  ${it.title}`).join("\n");
+  if (!confirm(`이렇게 예약할까요?\n\n${txt}`)) return;
+  const b = $("#bulk"); if (b) { b.disabled = true; b.textContent = "예약 요청 중…"; }
+  let ok = 0;
+  for (const [it, t] of plan) {
+    try {
+      const iso = kstInput(t) + "+09:00";
+      await api("schedule", { id: it.id, publish_at: iso });
+      Object.assign(it, { status: "uploading", publish_at: iso, error: "", requested_at: new Date().toISOString() }); ok++;
+    } catch (e) { toast(`"${it.title}" 예약 실패: ${e.message}`); break; }
+  }
+  toast(`${ok}개 예약을 요청했어요. 하나씩 올라가서 다 끝나려면 10~20분 걸려요.`);
+  startPoll(true); renderList();
+}
+
 // 하루 두 번(낮 12시·저녁 7시) 중 아직 예약 안 된 가장 가까운 시간
 const SLOT_HOURS = [12, 19];
 function nextSlot(selfId) {
@@ -248,7 +275,14 @@ function renderList() {
     app.innerHTML = `<div class="empty"><span class="big">${tab === "todo" ? "🎉" : "📭"}</span>${tab === "todo" ? "검토할 영상이 없어요.<br>매일 오전 9시에 새 영상이 자동으로 만들어져요.<br>지금 더 만들려면 '➕ 새 영상' 탭을 눌러요." : "여기엔 아직 영상이 없어요."}</div>`;
     return;
   }
-  app.innerHTML = `<div class="grid">${list.map((it) => `
+  const ready = items.filter((x) => x.status === "ready").sort((a, b) => a.id.localeCompare(b.id));
+  const left = Math.max(0, DAILY_LIMIT - requestedToday());
+  const bulk = tab === "todo" && ready.length ? `<section class="box" style="margin:0 0 14px">
+      <h3>📅 예약 한 번에 채우기</h3>
+      <p class="meta" style="margin:0">검토 대기 영상을 오래된 것부터 다음 빈 시간(낮 12시·저녁 7시)에 차례로 예약해요. 유튜브 한도 때문에 하루에 ${DAILY_LIMIT}개까지 돼요. ${left ? `오늘은 ${left}개 더 할 수 있어요.` : "오늘 한도를 다 썼어요. 내일 다시 눌러 주세요."}</p>
+      <button class="primary" id="bulk" ${left ? "" : "disabled"}>${Math.min(left, ready.length)}개 자동 예약하기</button>
+    </section>` : "";
+  app.innerHTML = bulk + `<div class="grid">${list.map((it) => `
     <div class="card">
       <button class="open" data-id="${esc(it.id)}" aria-label="${esc(it.title || it.topic)} 열기">
         <div class="thumb" style="background-image:url('/api/file/${esc(it.id)}/thumbnail.jpg')">${badge(it)}${it.duration ? `<span class="dur">${Math.round(it.duration)}초</span>` : ""}</div>
@@ -259,6 +293,7 @@ function renderList() {
       </button>
       ${canDelete(it) ? `<button class="del" data-del="${esc(it.id)}" aria-label="삭제">🗑</button>` : ""}
     </div>`).join("")}</div>`;
+  if ($("#bulk")) $("#bulk").onclick = () => bulkSchedule(ready.slice(0, Math.min(left, ready.length)));
   app.querySelectorAll(".open").forEach((c) => (c.onclick = () => (location.hash = "#v=" + c.dataset.id)));
   app.querySelectorAll(".del").forEach((b) => (b.onclick = async (e) => {
     e.stopPropagation();

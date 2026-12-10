@@ -13,8 +13,9 @@ on:
 permissions:
   contents: write
 
+# 영상마다 따로 돌림 (같은 그룹이면 대기 중인 예약이 취소돼서 한 번에 여러 개를 못 올림)
 concurrency:
-  group: catalog-write
+  group: upload-${{ inputs.tag }}
   cancel-in-progress: false
 
 jobs:
@@ -58,6 +59,12 @@ jobs:
         run: |
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add auto/videos.json
-          git commit -m "예약 결과: $TAG" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m studio.upload_job apply
+            git add auto/videos.json
+            git commit -qm "예약 결과: $TAG" || exit 0
+            git push -q origin main && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          exit 1
