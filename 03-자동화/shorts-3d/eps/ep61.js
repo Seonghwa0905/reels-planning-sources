@@ -1,0 +1,26 @@
+import kit from './_kit.js';
+export default function(c){
+const {THREE,box,ball,cyl,basic,arrow,ease,lerp,clamp,camAt,makeCat,pose,reg,only,sky,hemi,M}=c;const K=kit(c);
+const W=reg(new THREE.Group());W.add(K.indoor('#caffbf','#f1faee'));
+const table=box(3,.1,1.4,'#bc8a5f');table.position.set(0,.7,1.8);W.add(table);
+const bottle=new THREE.Group();const bb=cyl(.22,.22,.8,'#6a040f',16);bb.material=new THREE.MeshStandardMaterial({color:'#6a040f',transparent:true,opacity:.4});bb.position.y=.4;const neck=cyl(.09,.2,.25,'#6a040f',14);neck.material=bb.material;neck.position.y=.92;const cap=cyl(.1,.1,.1,'#e63946',12);cap.position.y=1.09;const lab=cyl(.225,.225,.12,'#ffffff',16);lab.position.y=.62;bottle.add(bb,neck,lab,cap);bottle.userData.cap=cap;W.add(bottle);
+const co2=[];for(let i=0;i<24;i++){const b=basic(new THREE.SphereGeometry(.03,6,4),'#ffffff',.9);b.userData.p=[(Math.random()-.5)*.3,.1+Math.random()*.6,(Math.random()-.5)*.3];bottle.add(b);co2.push(b);}
+const seeds=[];for(let i=0;i<14;i++){const b=basic(new THREE.SphereGeometry(.045,8,6),'#caf0f8');b.userData.p=[(Math.random()-.5)*.3,.1+Math.random()*.6,(Math.random()-.5)*.3];bottle.add(b);seeds.push(b);}
+const foam=[];for(let i=0;i<40;i++){const f=ball(.09,'#fefae0',8);f.userData.o=Math.random();W.add(f);foam.push(f);}
+const cat=makeCat();W.add(cat);const qm=K.qmark(),bg=K.bang(),ck=K.check(),xm=K.xmark(),sw=K.sweat();[qm,bg,ck,xm,sw].forEach(o=>W.add(o));
+const clock=new THREE.Group();const cf=cyl(.3,.3,.05,'#ffffff',20);cf.rotation.x=Math.PI/2;const hand=box(.03,.24,.02,'#212529');hand.geometry.translate(0,.12,0);hand.position.z=.03;clock.add(cf,hand);clock.userData.h=hand;W.add(clock);
+function base(){only(W);sky('#f1faee',30,80);hemi.intensity=1.5;[qm,bg,ck,xm,sw,clock,...foam].forEach(o=>o.visible=false);bottle.visible=true;bottle.position.set(.55,.75,1.8);bottle.rotation.set(0,0,0);bottle.scale.setScalar(1);bottle.userData.cap.visible=true;co2.forEach(b=>{b.visible=false;b.position.set(...b.userData.p);});seeds.forEach(b=>{b.visible=false;b.position.set(...b.userData.p);});cat.visible=true;cat.position.set(-.45,0,1);cat.rotation.set(0,0,0);pose(cat,{});}
+function geyser(t,k,H=2.5){bottle.userData.cap.visible=false;foam.forEach(f=>{f.visible=k>0;const q=(t*1.2+f.userData.o)%1;const top=bottle.position.y+1.1*bottle.scale.y;f.position.set(bottle.position.x+Math.sin(f.userData.o*40)*q*.5,top+Math.sin(q*Math.PI)*H*k*.9+q*.2,bottle.position.z+Math.cos(f.userData.o*40)*q*.3);f.scale.setScalar(.8+q);});}
+const shake=t=>{bottle.rotation.z=Math.sin(t*25)*.5;bottle.position.y=1.2+Math.sin(t*25)*.1;};
+return [
+ (t,d)=>{base();const k=t<d*.4;if(k){shake(t);pose(cat,{armR:1.6});}else{bottle.position.y=.75;geyser(t,1);pose(cat,{shock:1,armsUp:1});bg.visible=true;bg.position.set(-.6,2.2,1);bg.scale.setScalar(.6);}camAt([0,1.7,5.8],[0,1.3,1.3]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,.75,1.8);bottle.scale.setScalar(1.1);co2.forEach(b=>{b.visible=true;b.position.y=b.userData.p[1]+Math.sin(t*2+b.userData.p[0]*20)*.03;});camAt([0,1.5,4.8],[0,1.25,1.8]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,.75,1.8);bottle.scale.setScalar(1.1);bottle.userData.cap.visible=t<.6;co2.forEach((b,i)=>{b.visible=true;if(t>.6){const q=clamp((t-.6)*.8-i*.01);b.position.y=b.userData.p[1]+q*.3;}});camAt([0,1.5,4.8],[0,1.25,1.8]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,.75,1.8);bottle.scale.setScalar(1.1);bottle.userData.cap.visible=false;co2.forEach(b=>{b.visible=true;});qm.visible=true;qm.scale.setScalar(.45);qm.position.set(.7,2.4,1.8);camAt([0,1.5,4.8],[0,1.25,1.8]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,1.2,1.8);bottle.scale.setScalar(1.1);bottle.rotation.z=Math.sin(t*25)*.4;co2.forEach(b=>b.visible=true);seeds.forEach((b,i)=>{b.visible=t>i*.12;});camAt([0,1.8,4.2],[0,1.65,1.8]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,.75,1.8);bottle.scale.setScalar(1.1);co2.forEach(b=>b.visible=true);seeds.forEach(b=>{b.visible=true;b.scale.setScalar(1+Math.sin(t*4)*.3);});K.pop(ck,t,.8,.5);ck.position.set(.8,2.4,1.8);camAt([0,1.5,4.8],[0,1.25,1.8]);},
+ (t,d)=>{base();cat.visible=false;bottle.position.set(0,.75,1.8);bottle.scale.setScalar(1.1);seeds.forEach(b=>{b.visible=true;b.scale.setScalar(1+clamp(t*1.5)*2);});geyser(t,clamp((t-.4)*2),2);camAt([0,1.9,5],[0,1.7,1.8]);},
+ (t,d)=>{base();pose(cat,{armL:-1.3,armR:1.3});qm.visible=true;qm.scale.setScalar(.5);qm.position.set(-.6,2.1,1);bottle.position.set(.55,.75,1.8);pose(cat,{armR:1.4+Math.sin(t*10)*.2,armL:-1.3});K.pop(xm,t,1.2,.45);xm.position.set(.55,2,1.8);camAt([0,1.7,5.2],[0,1.3,1.3]);},
+ (t,d)=>{base();clock.visible=true;clock.position.set(1.2,1.9,.8);clock.userData.h.rotation.z=-t*2;bottle.position.set(.4,.75,1.8);co2.forEach(b=>b.visible=false);seeds.forEach((b,i)=>{b.visible=true;b.position.y=b.userData.p[1]+clamp(t*.4)*(.9-b.userData.p[1]);});pose(cat,{});K.pop(ck,t,d*.6,.5);ck.position.set(-.6,2.1,1);camAt([0,1.7,5.2],[.2,1.3,1.3]);},
+ (t,d)=>{base();const k=t>d*.4;bottle.userData.cap.visible=!k;pose(cat,{armsUp:k?1:0,armR:k?undefined:1.4});if(k){K.pop(ck,t,d*.45,.6);ck.position.set(-.6,2.2,1);}camAt([lerp(.3,0,t/d),1.7,lerp(5,6,ease(t/d))],[0,1.3,1.3]);},
+];}
