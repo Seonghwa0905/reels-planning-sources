@@ -44,7 +44,10 @@ def main() -> int:
         if publish_at and publish_at <= datetime.now(timezone.utc) + timedelta(minutes=10):
             raise ValueError("공개 시각이 너무 가깝거나 지났어요. 최소 15분 뒤로 다시 정해 주세요.")
         yt_id = youtube.upload(path, it["title"], it["description"], (it.get("tags") or []) + [h.lstrip("#") for h in it.get("hashtags", []) if h.lstrip("#") not in (it.get("tags") or [])], publish_at)
-        thumb_err = youtube.set_thumbnail(yt_id, path.with_name("thumbnail.jpg"))
+        try:  # 썸네일은 실패해도(채널 미인증 등) 업로드 결과에 영향 없음
+            thumb_err = youtube.set_thumbnail(yt_id, path.with_name("thumbnail.jpg"))
+        except Exception as te:
+            thumb_err = str(te)
         if thumb_err:
             print("썸네일은 못 올렸어요(영상은 올라감):", thumb_err)
         if now:
