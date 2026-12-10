@@ -472,5 +472,95 @@
   "youtube_id": "PUA4BRWYSpY",
   "error": "",
   "requested_at": "2026-12-10T04:10:44.219Z"
+ },
+ {
+  "id": "short-20261210-1327",
+  "date": "2026-12-10T13:27+09:00",
+  "topic": "눈사태에 파묻혔을 때 침을 뱉어야 살아남는 이유",
+  "series": "",
+  "title": "눈사태에 파묻힌 사람이 침부터 뱉는 이유",
+  "description": "겨울철 등산 중 눈사태로 눈 속에 파묻히면 어디가 위인지 아래인지 감각을 잃게 됩니다. 이때 입안의 침을 흘려보면 중력에 의해 침이 떨어지는 방향이 아래쪽이라는 것을 알 수 있는데요. 침이 흐르는 반대 방향으로 눈을 파내고 올라가야 생존할 수 있습니다. 겨울 산행 전 반드시 알아야 할 생존 팁입니다.\n\n다음 편: 다음 편: 비행기 창문에 조그만 구멍이 뚫려 있는 진짜 이유!\n\n※ 일부 장면은 AI로 만든 시각화입니다.\n그림 출처: いらすとや (irasutoya.com)\n\n#눈사태 #상식 #쇼츠",
+  "hashtags": [
+   "눈사태",
+   "상식",
+   "쇼츠"
+  ],
+  "tags": [
+   "눈사태 생존법",
+   "눈 속에 파묻혔을 때",
+   "눈사태 침 뱉는 이유",
+   "눈사태 매몰",
+   "겨울산행 안전수칙",
+   "생존 팁",
+   "위기탈출",
+   "중력",
+   "골든타임",
+   "잡학",
+   "상식",
+   "생활상식",
+   "신기한 사실",
+   "눈사태",
+   "쇼츠"
+  ],
+  "duration": 36.6,
+  "scenes": [
+   {
+    "narration": "눈사태를 만나 눈 속에 파묻히면 제일 먼저 뭘 해야 할까요?",
+    "on_screen_text": "",
+    "image_prompt": "Cute simple illustration of a person completely trapped inside a white snowdrift on a mountain, flat vector art style",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "당황해서 허우적대면 눈 속으로 더 깊이 파묻히게 돼요.",
+    "on_screen_text": "허우적 금지",
+    "image_prompt": "Cute simple illustration of a person struggling in deep white snow looking panicked, flat vector art style",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "눈 속은 캄캄해서 어디가 위고 아래인지 구분이 안 가거든요.",
+    "on_screen_text": "위아래 상실",
+    "image_prompt": "Cute illustration showing a character surrounded by dark snow with floating question marks, flat design",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "이때 목숨을 구하는 의외의 방법은 침을 흘려보는 거예요.",
+    "on_screen_text": "침을 흘려라",
+    "image_prompt": "Cute simple illustration of a character having a sudden bright lightbulb discovery moment, flat art",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "중력 때문에 침이 고여서 떨어지는 쪽이 무조건 아래거든요!",
+    "on_screen_text": "중력의 방향",
+    "image_prompt": "Simple clear diagram illustrating a tiny liquid droplet falling straight down due to gravity, clean vector icon style",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "침이 흐르는 반대 방향으로 파고 올라가야 살아남을 수 있어요.",
+    "on_screen_text": "반대로 파기",
+    "image_prompt": "Cute illustration showing a glowing bright arrow pointing upward out of white snow, simple flat vector",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "눈 속에 파묻혔을 때 생존 골든타임은 겨우 십오 분뿐이에요.",
+    "on_screen_text": "15분",
+    "image_prompt": "Cute illustration of a stopwatch clock counting down quickly, simple vector line art",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "겨울 산에 갈 땐 이 소중한 생존 팁, 꼭 기억해 두세요!",
+    "on_screen_text": "생존 핵심 팁",
+    "image_prompt": "Cute simple illustration of a hiker smiling safely outdoors with a backpack, friendly flat character style",
+    "image": "scene8.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "확인: 눈사태 매몰 시 15분 이내 구조 시 생존율은 약 90%이며, 35분 경과 시 질식 및 저체온증으로 생존율이 급감함 (통상 골든타임 15분).",
+   "확인: 눈에 매몰되어 감각을 상실했을 때 침을 흘려 중력 방향(아래)을 확인한 뒤 반대 방향(위)으로 파고 나가는 생존 지침이 동계 산악 생존 수칙에 실제로 명시되어 있음."
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  }
 ]
