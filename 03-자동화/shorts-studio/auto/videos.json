@@ -1,1569 +1,2571 @@
 [
-  {
-    "id": "short-20261210-1501",
-    "date": "2026-12-10T15:01+09:00",
-    "topic": "비행기 창문은 왜 동그랄까?",
-    "series": "고양이 3D",
-    "title": "비행기 창문이 전부 동그란 진짜 이유",
-    "description": "비행기 창문은 왜 전부 동그랄까요? 1950년대 네모 창문 여객기에서 비행 중 사고가 이어졌고, 조사 결과 창문 모서리에 몰린 힘 때문에 금속 피로 균열이 생긴 것으로 밝혀졌습니다. 동그란 창문은 힘이 둘레를 따라 고르게 퍼져서 훨씬 튼튼해요.\n\n다음 편: 비행기 창문 아래 작은 구멍은 왜 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #과학 #쇼츠",
-    "hashtags": [
-      "비행기",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "비행기 창문",
-      "비행기 창문 동그란 이유",
-      "금속 피로",
-      "여압",
-      "항공 과학",
-      "생활 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "비행기",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 53.96,
-    "scenes": [
-      {
-        "narration": "비행기 창문은 왜 전부 동그랄까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "네모 창문이 더 넓고 만들기도 쉬운데 말이죠.",
-        "on_screen_text": "네모 창문?",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "사실 옛날엔 진짜 네모 창문 비행기가 있었어요.",
-        "on_screen_text": "1950년대",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "그런데 비행 중에 부서지는 사고가 연달아 났죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "대체 왜 그랬을까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "높은 하늘에서 비행기 안은 밖보다 공기를 꽉 채워 둡니다.",
-        "on_screen_text": "안 > 밖",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "그래서 몸통이 풍선처럼 부풀었다 줄었다를 반복해요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "이때 네모 창문의 뾰족한 모서리에 힘이 몰립니다.",
-        "on_screen_text": "모서리 집중",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그게 수천 번 쌓이면 작은 금이 생기죠.",
-        "on_screen_text": "금속 피로",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "실제로 사고 조사에서도 창문 모서리 금이 발견됐어요.",
-        "on_screen_text": "사고 조사",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "동그란 창문은 힘이 둘레를 따라 고르게 퍼져요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      },
-      {
-        "narration": "그래서 지금 비행기 창문은 전부 동그랗습니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene12.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "드 하빌랜드 코멧 사고(1954) 원인: 여압 반복으로 생긴 금속 피로, 창문·개구부 모서리 응력 집중에서 균열 시작",
-      "'수천 번': 시험 동체가 약 3천 번 여압 반복 후 파손"
-    ],
-    "status": "scheduled",
-    "publish_at": "2026-12-10T18:00:00+09:00",
-    "youtube_id": "LB3mT638Vxk",
-    "error": "",
-    "requested_at": "2026-12-10T06:34:09.128Z"
-  },
-  {
-    "id": "short-20261210-1502",
-    "date": "2026-12-10T15:02+09:00",
-    "topic": "지하철 문은 왜 손을 끼면 다시 열릴까?",
-    "series": "고양이 3D",
-    "title": "지하철 문에 손이 끼면 다시 열리는 이유",
-    "description": "지하철 문에 손이 끼면 왜 다시 열릴까요? 문 끝 고무 안의 감지 장치와 모터의 힘 변화로 끼임을 알아채기 때문이에요. 하지만 얇은 끈이나 옷자락은 못 느낄 수 있으니 닫히는 문엔 타지 않는 게 제일 안전해요.\n\n다음 편: 에스컬레이터 손잡이는 왜 계단보다 빠를까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지하철 #과학 #쇼츠",
-    "hashtags": [
-      "지하철",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "지하철 문",
-      "지하철 문 끼임",
-      "출입문 센서",
-      "장애물 감지",
-      "지하철 안전",
-      "생활 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "지하철",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 54.54,
-    "scenes": [
-      {
-        "narration": "지하철 문에 손이 끼면 왜 다시 열릴까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "문에 눈이라도 달려 있는 걸까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "아니면 누가 화면으로 지켜보고 있는 걸까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "비밀은 문 끝에 붙은 말랑한 고무에 있어요.",
-        "on_screen_text": "고무 패킹",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "고무 속에는 눌리면 신호를 보내는 장치가 숨어 있거든요.",
-        "on_screen_text": "감지 센서",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "손이 끼어 고무가 눌리면 신호가 바로 문 제어 장치로 가죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "동시에 문을 미는 모터도 평소보다 힘이 더 드는 걸 알아채요.",
-        "on_screen_text": "모터 힘 ↑",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "그러면 문은 잠깐 멈췄다가 다시 열립니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그리고 모든 문이 제대로 닫히기 전엔 열차가 출발하지 않아요.",
-        "on_screen_text": "출발 금지",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "헐, 그럼 끼어도 괜찮은 거야?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "아니요, 얇은 가방끈이나 옷자락은 못 느낄 때도 있어요.",
-        "on_screen_text": "얇은 끈 주의",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      },
-      {
-        "narration": "그래서 문이 닫힐 땐 다음 열차를 타는 게 제일 안전하죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene12.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "출입문 장애물 감지 방식(감압 고무 에지, 모터 전류 감지)은 노선·차량마다 다름",
-      "모든 문이 닫혀야 출발하는 연동 장치(인터록) 확인"
-    ],
-    "status": "scheduled",
-    "publish_at": "2026-12-11T12:00:00+09:00",
-    "youtube_id": "gJrw_rne_5o",
-    "error": "",
-    "requested_at": "2026-12-10T06:38:41.156Z"
-  },
-  {
-    "id": "short-20261210-1503",
-    "date": "2026-12-10T15:03+09:00",
-    "topic": "지구가 1초 멈추면 생기는 일",
-    "series": "고양이 3D",
-    "title": "지구가 딱 1초 멈추면 생기는 일",
-    "description": "지구가 1초만 멈추면 어떻게 될까요? 적도에서 지구는 시속 약 1,670km로 돌고 있어서, 땅만 멈추면 그 위의 모든 것이 그 속도로 튕겨 나갑니다. 다행히 지구가 갑자기 멈출 일은 사실상 없어요.\n\n다음 편: 달이 지금보다 2배 가까우면?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지구 #과학 #쇼츠",
-    "hashtags": [
-      "지구",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "지구가 멈추면",
-      "지구 자전 속도",
-      "지구 자전",
-      "만약에",
-      "우주 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "지구",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 56.38,
-    "scenes": [
-      {
-        "narration": "지구가 딱 1초만 멈추면 무슨 일이 생길까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "정답부터 말하면, 우리는 전부 옆으로 날아갑니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "지구는 지금도 엄청난 속도로 돌고 있거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "적도에서는 무려 시속 약 천육백칠십 킬로미터.",
-        "on_screen_text": "시속 1,670km",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "여객기보다 두 배 가까이 빠른 속도죠.",
-        "on_screen_text": "여객기 × 2",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "서울에서도 시속 천삼백 킬로미터가 넘어요.",
-        "on_screen_text": "서울 1,300km",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "그런데 우리는 이 엄청난 속도를 전혀 못 느끼죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "땅이랑 공기랑 우리 몸이 다 같이 돌고 있으니까요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "헐, 그럼 땅만 갑자기 멈추면?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "땅 위의 모든 게 그 속도 그대로 옆으로 튕겨 나갑니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "바닷물도 거대한 파도가 되어 육지를 덮치고요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      },
-      {
-        "narration": "다행히 지구가 갑자기 멈출 일은 사실상 없어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene12.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "적도 자전 속도 약 1,670km/h",
-      "서울(북위 37.5도) 약 1,325km/h",
-      "여객기 순항 속도 약 900km/h"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1504",
-    "date": "2026-12-10T15:04+09:00",
-    "topic": "핫팩은 흔들기만 했는데 왜 뜨거워질까?",
-    "series": "고양이 3D",
-    "title": "핫팩이 흔들기만 해도 뜨거워지는 이유",
-    "description": "핫팩은 왜 흔들면 뜨거워질까요? 안에 든 고운 철가루가 공기 속 산소와 만나 녹이 슬면서 열을 내기 때문이에요. 소금물이 반응을 빠르게 하고, 가루라서 공기와 닿는 면이 넓어 금방 따뜻해집니다.\n\n다음 편: 손난로 똑딱이는 어떻게 다시 쓸 수 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#핫팩 #과학 #쇼츠",
-    "hashtags": [
-      "핫팩",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "핫팩 원리",
-      "핫팩 뜨거워지는 이유",
-      "철 산화",
-      "겨울 과학",
-      "생활 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "핫팩",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 52.36,
-    "scenes": [
-      {
-        "narration": "핫팩은 흔들기만 했는데 왜 뜨거워질까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "안에 불도 없고 배터리도 하나 없는데 말이죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "핫팩을 반으로 잘라 보면 까만 가루가 들어 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "이 가루의 정체는 아주 고운 철가루입니다.",
-        "on_screen_text": "철가루",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "철이 공기 속 산소를 만나면 녹이 슬죠.",
-        "on_screen_text": "철 + 산소",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "그런데 녹이 스는 순간 철은 열을 내뿜어요.",
-        "on_screen_text": "열 발생",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "녹슨 못처럼 보통은 몇 달에 걸쳐 천천히 일어나는 일이죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "그런데 핫팩 속 철은 가루라서 공기와 닿는 면이 엄청 넓어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "같이 들어 있는 소금물이 녹스는 속도를 더 끌어올리고요.",
-        "on_screen_text": "소금물",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "흔들면 가루 사이로 공기가 골고루 들어가 더 빨리 데워지죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "다 쓴 핫팩이 딱딱하게 굳는 건, 철이 전부 녹이 됐다는 뜻이에요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "일회용 핫팩 성분: 철가루, 물, 소금, 활성탄, 질석",
-      "흔들기는 공기 공급을 돕는 정도이며, 포장을 뜯는 순간부터 반응 시작"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1505",
-    "date": "2026-12-10T15:05+09:00",
-    "topic": "달이 지금보다 2배 가까우면?",
-    "series": "고양이 3D",
-    "title": "달이 지금보다 2배 가까워지면 생기는 일",
-    "description": "달이 두 배 가까워지면 어떻게 될까요? 달은 두 배 크고 네 배 밝게 보이지만, 바닷물을 당기는 힘의 차이는 여덟 배로 커져 밀물과 썰물이 훨씬 거세집니다. 지금 달은 딱 알맞은 거리에 있는 셈이에요.\n\n다음 편: 달이 사라지면 지구는 어떻게 될까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#달 #과학 #쇼츠",
-    "hashtags": [
-      "달",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "달이 가까워지면",
-      "밀물 썰물",
-      "조석력",
-      "만약에",
-      "우주 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "달",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 56.04,
-    "scenes": [
-      {
-        "narration": "달이 지금보다 두 배 가까워지면 어떻게 될까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "우선 밤하늘의 달이 지금보다 두 배나 크게 보여요.",
-        "on_screen_text": "크기 ×2",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "달 표면 무늬가 맨눈으로도 훨씬 또렷하게 보일 정도죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "보름달 밝기는 무려 네 배, 밤이 꽤 환해지죠.",
-        "on_screen_text": "밝기 ×4",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "예쁘긴 한데, 진짜 문제는 바다입니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "밀물과 썰물은 달이 바닷물을 끌어당겨서 생기거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "달 쪽 바다가 볼록 솟고, 반대쪽도 같이 부풀어 올라요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "그런데 이 힘은 거리가 반이 되면 여덟 배로 커져요.",
-        "on_screen_text": "당기는 힘 ×8",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "헐, 여덟 배면 바다가 넘치는 거 아니야?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "밀물 땐 바닷가 마을이 하루 두 번씩 물에 잠길 수 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "썰물 땐 바다가 저 멀리까지 쭉 빠져 버리고요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      },
-      {
-        "narration": "그러니 지금 달은 딱 알맞은 거리에 있는 셈입니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene12.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "겉보기 지름 2배, 면적·밝기 약 4배",
-      "조석력은 거리의 세제곱에 반비례 → 거리 절반이면 8배",
-      "해안 침수 정도는 지형마다 다름(가정)"
-    ],
-    "status": "published",
-    "publish_at": "2026-12-10T06:46+00:00",
-    "youtube_id": "u8SezZ6a8Oc",
-    "error": "",
-    "requested_at": "2026-12-10T06:46:19.244Z"
-  },
-  {
-    "id": "short-20261210-1506",
-    "date": "2026-12-10T15:06+09:00",
-    "topic": "눈 결정은 왜 전부 육각형일까?",
-    "series": "고양이 3D",
-    "title": "눈 결정이 전부 육각형인 진짜 이유",
-    "description": "눈 결정은 왜 전부 육각형일까요? 물 분자가 얼면서 서로 수소 결합으로 손을 잡을 때 육각형 고리를 이루기 때문이에요. 뾰족한 꼭짓점이 수증기를 더 빨리 붙잡아 여섯 갈래 가지로 자랍니다.\n\n다음 편: 눈은 왜 하얗게 보일까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#눈결정 #과학 #쇼츠",
-    "hashtags": [
-      "눈결정",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "눈 결정",
-      "눈송이 육각형",
-      "물 분자",
-      "수소 결합",
-      "겨울 과학",
-      "과학 상식",
-      "잡학",
-      "알쓸신잡",
-      "눈결정",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 54.21,
-    "scenes": [
-      {
-        "narration": "눈 결정은 왜 전부 육각형일까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "모양은 다 제각각인데, 뼈대는 늘 꼭짓점 여섯 개죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "비밀은 눈보다 훨씬 작은 물 분자에 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "물 분자는 산소 하나에 수소 두 개가 붙은 V자 모양이에요.",
-        "on_screen_text": "H₂O",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "추워지면 이 분자들이 서로 손을 잡고 얼기 시작하죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "이때 가장 편하게 잡는 모양이 바로 육각형 고리예요.",
-        "on_screen_text": "육각형 고리",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "이 고리가 차곡차곡 쌓이면서 결정도 육각형으로 자랍니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "헐, 그럼 가지 모양은 왜 생기는 거야?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "뾰족한 꼭짓점이 주변 수증기를 더 빨리 붙잡아서 길게 뻗거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "여섯 꼭짓점이 같은 공기 속에서 자라니 거의 똑같이 뻗어 나가죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      },
-      {
-        "narration": "그래서 눈송이는 늘 여섯 갈래로 대칭인 겁니다.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene11.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "얼음 Ih 결정 구조는 육각형",
-      "물 분자 결합각 약 104.5도",
-      "가지 성장: 꼭짓점의 수증기 확산이 유리"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1601",
-    "date": "2026-12-10T16:01+09:00",
-    "topic": "에베레스트 등반가들은 왜 시신을 지나칠까?",
-    "series": "고양이 3D",
-    "title": "에베레스트 등반가들이 시신을 그냥 지나치는 이유",
-    "description": "에베레스트 정상 근처에는 수십 년째 그대로 남은 등반가들이 있어요. 공기가 평지의 3분의 1뿐인 '죽음의 지대'에서는 언 시신을 옮기는 것 자체가 목숨을 건 일이거든요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#에베레스트 #등산 #죽음의지대 #쇼츠",
-    "hashtags": [
-      "에베레스트",
-      "등산",
-      "죽음의지대",
-      "쇼츠"
-    ],
-    "tags": [
-      "에베레스트",
-      "죽음의 지대",
-      "그린 부츠",
-      "고산병",
-      "등산",
-      "미스터리",
-      "과학 상식",
-      "알쓸신잡",
-      "에베레스트",
-      "등산",
-      "죽음의지대",
-      "쇼츠"
-    ],
-    "duration": 47.66,
-    "scenes": [
-      {
-        "narration": "에베레스트 등반가들은 왜 시신을 그냥 지나칠까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "정상 근처엔 수십 년째 그대로 남은 등반가들이 있어요.",
-        "on_screen_text": "8,000m",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "심지어 신발 색깔로 길을 알려주는 이정표가 됐죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "헐, 그럼 그냥 데리고 내려오면 되잖아?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "그런데 거긴 '죽음의 지대'라고 불려요.",
-        "on_screen_text": "죽음의 지대",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "공기가 평지의 삼분의 일뿐이라, 몇 걸음만 걸어도 숨이 차요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "꽁꽁 언 시신은 백 킬로그램이 넘어서 꿈쩍도 안 하죠.",
-        "on_screen_text": "100kg+",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "공기가 너무 옅어서 헬기도 제대로 못 떠요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "억지로 옮기다간 구조대가 더 다칠 수 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "결국 에베레스트에선, 내려오는 게 진짜 승리입니다!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "8,000m 이상은 '죽음의 지대'로 불림",
-      "정상 산소 분압은 해수면의 약 1/3",
-      "'그린 부츠'는 오랫동안 길 표지로 불림(2014년 이후 옮겨짐)",
-      "고도 높을수록 헬기 운용 매우 제한"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1602",
-    "date": "2026-12-10T16:02+09:00",
-    "topic": "얼어 죽기 직전 왜 옷을 벗을까?",
-    "series": "고양이 3D",
-    "title": "얼어 죽기 직전 사람이 옷을 벗는 이유",
-    "description": "동사 직전의 사람들이 외투를 벗어 던지는 '이상 탈의'. 조여 있던 혈관이 한순간에 풀리면서 몸이 가짜 더위를 느끼기 때문이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#저체온증 #인체 #겨울 #쇼츠",
-    "hashtags": [
-      "저체온증",
-      "인체",
-      "겨울",
-      "쇼츠"
-    ],
-    "tags": [
-      "저체온증",
-      "이상 탈의",
-      "동사",
-      "혈관",
-      "인체의 신비",
-      "겨울 안전",
-      "과학 상식",
-      "알쓸신잡",
-      "저체온증",
-      "인체",
-      "겨울",
-      "쇼츠"
-    ],
-    "duration": 45.75,
-    "scenes": [
-      {
-        "narration": "얼어 죽기 직전의 사람들은 왜 옷을 벗을까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "눈밭에서 발견된 사람들이 외투를 벗어 던진 경우가 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "추운데 옷을 벗다니, 말이 안 되죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "범인은 바로 우리 몸의 혈관이에요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "너무 추우면 혈관이 꽉 조여서 열을 지켜요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "그런데 오래 버티다 지치면, 한순간에 확 풀려요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "따뜻한 피가 피부로 몰리면서, 엄청 덥게 느껴지죠.",
-        "on_screen_text": "가짜 더위",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "헐, 몸이 나한테 거짓말을 한 거야?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "맞아요, 뇌가 속아서 옷을 벗게 되는 거예요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "추운 날 갑자기 덥다? 그게 진짜 위험 신호입니다!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "'역설적 탈의(paradoxical undressing)' 법의학 보고 다수",
-      "말초 혈관 수축 후 이완 가설이 대표 설명",
-      "시상하부 체온조절 이상도 거론됨"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1603",
-    "date": "2026-12-10T16:03+09:00",
-    "topic": "해변의 죽은 고래 절대 만지면 안 되는 이유",
-    "series": "고양이 3D",
-    "title": "해변의 죽은 고래를 절대 건드리면 안 되는 이유",
-    "description": "죽은 고래 몸속에선 부패 가스가 계속 생기고, 두꺼운 지방층이 그걸 가둬요. 실제로 2004년 대만에선 옮기던 고래가 길 한복판에서 터졌죠.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#고래 #바다 #과학 #쇼츠",
-    "hashtags": [
-      "고래",
-      "바다",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "죽은 고래",
-      "고래 폭발",
-      "부패 가스",
-      "대만 고래",
-      "바다 상식",
-      "잡학",
-      "과학 상식",
-      "알쓸신잡",
-      "고래",
-      "바다",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 46.64,
-    "scenes": [
-      {
-        "narration": "해변에 떠밀려 온 죽은 고래, 왜 건드리면 안 될까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "버스만 한 크기라 사진 찍고 싶어지죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "그런데 고래 몸속에선 썩으면서 가스가 계속 생겨요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "두꺼운 지방층이 그 가스를 꽉 가둬 버리죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "그래서 고래가 점점 풍선처럼 빵빵해져요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "그러다 펑! 실제로 길 한복판에서 터진 적도 있어요.",
-        "on_screen_text": "2004 대만",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "헐, 고래가 폭탄이었어?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "그래서 전문가들은 조심스럽게 구멍을 내서 가스를 빼요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그때 나오는 냄새는, 상상에 맡길게요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "해변에서 고래를 만나면, 사진은 멀리서 한 장만!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "2004년 대만 타이난 향고래 운반 중 폭발 보도",
-      "부패 가스(메탄 등)가 지방층에 갇혀 팽창",
-      "당국은 가스를 빼는 등 전문 처리"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1604",
-    "date": "2026-12-10T16:04+09:00",
-    "topic": "마리아나 해구에 맨몸으로 떨어지면?",
-    "series": "고양이 3D",
-    "title": "마리아나 해구에 맨몸으로 떨어지면 생기는 일",
-    "description": "마리아나 해구 바닥은 에베레스트를 거꾸로 넣어도 남을 만큼 깊어요. 물로 찬 몸은 의외로 버티지만, 공기가 든 폐는 확 쪼그라들죠.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#마리아나해구 #심해 #바다 #쇼츠",
-    "hashtags": [
-      "마리아나해구",
-      "심해",
-      "바다",
-      "쇼츠"
-    ],
-    "tags": [
-      "마리아나 해구",
-      "챌린저 해연",
-      "심해",
-      "수압",
-      "심해 생물",
-      "바다 미스터리",
-      "과학 상식",
-      "알쓸신잡",
-      "마리아나해구",
-      "심해",
-      "바다",
-      "쇼츠"
-    ],
-    "duration": 45.63,
-    "scenes": [
-      {
-        "narration": "세상에서 제일 깊은 바다에 맨몸으로 떨어지면 어떻게 될까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "마리아나 해구는 에베레스트를 거꾸로 넣어도 남을 만큼 깊어요.",
-        "on_screen_text": "10,900m",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "조금만 내려가도 빛이 사라져서 완전 깜깜해요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "진짜 무서운 건 위에서 누르는 물의 힘이에요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "바닥에선 손톱만 한 곳에 자동차 한 대가 올라탄 셈이죠.",
-        "on_screen_text": "1,000기압",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "헐, 그럼 납작해지는 거야?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "의외로 물로 꽉 찬 근육이나 뼈는 잘 안 찌그러져요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "문제는 공기가 든 폐! 공기는 눌리면 확 쪼그라들거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그래서 심해 생물들은 아예 공기주머니가 없어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "결론, 마리아나 해구는 잠수정 타고 가세요!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "챌린저 해연 수심 약 10,900m",
-      "바닥 압력 약 1,000기압(1cm²당 약 1톤)",
-      "물은 거의 압축되지 않고 기체는 크게 압축",
-      "심해어 상당수는 부레가 없거나 퇴화"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1605",
-    "date": "2026-12-10T16:05+09:00",
-    "topic": "비행기 사고 때 제일 안전한 자리는?",
-    "series": "고양이 3D",
-    "title": "비행기 사고 때 가장 안전한 자리는?",
-    "description": "실제 사고 기록에선 뒤쪽 좌석 생존율이 더 높았어요. 하지만 진짜 정답은 따로 있죠. 비행기는 원래 엄청 안전한 교통수단이거든요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #여행 #안전 #쇼츠",
-    "hashtags": [
-      "비행기",
-      "여행",
-      "안전",
-      "쇼츠"
-    ],
-    "tags": [
-      "비행기 좌석",
-      "비행기 사고",
-      "생존율",
-      "비상구",
-      "항공 안전",
-      "여행 꿀팁",
-      "과학 상식",
-      "알쓸신잡",
-      "비행기",
-      "여행",
-      "안전",
-      "쇼츠"
-    ],
-    "duration": 0,
-    "scenes": [
-      {
-        "narration": "비행기 사고 때 살아남기 좋은 자리는 어디일까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "보통 비싼 앞자리가 더 안전할 것 같죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "그런데 실제 사고 기록을 보면 반대예요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "뒤쪽 좌석의 생존율이 더 높았거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "추락하면 보통 앞부분이 먼저 부딪히니까요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "그리고 비상구에서 다섯 줄 안쪽이면 탈출이 훨씬 빨라요.",
-        "on_screen_text": "비상구 5줄",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "헐, 그럼 이제 맨날 뒤에 앉아야 돼?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "사실 비행기 사고 자체가 엄청 드물어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "자동차보다 훨씬 안전한 교통수단이거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "그러니까 명당보다 중요한 건, 안전벨트 꽉!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "TIME(2015) 35년 사고 분석: 뒤쪽 좌석 사망률 낮음",
-      "Galea 연구: 비상구 5열 이내 탈출 유리",
-      "항공은 거리당 사망률이 자동차보다 훨씬 낮음"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1606",
-    "date": "2026-12-10T16:06+09:00",
-    "topic": "우주에 맨몸으로 나가면 생기는 일",
-    "series": "고양이 3D",
-    "title": "우주에 맨몸으로 나가면 생기는 일",
-    "description": "영화처럼 펑 터지지도, 바로 얼지도 않아요. 진짜 문제는 숨! 15초쯤 지나면 정신을 잃지만, 1~2분 안에 구하면 살 수 있대요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#우주 #과학 #NASA #쇼츠",
-    "hashtags": [
-      "우주",
-      "과학",
-      "NASA",
-      "쇼츠"
-    ],
-    "tags": [
-      "우주 맨몸",
-      "진공",
-      "우주복",
-      "NASA 사고",
-      "우주 과학",
-      "잡학",
-      "과학 상식",
-      "알쓸신잡",
-      "우주",
-      "과학",
-      "NASA",
-      "쇼츠"
-    ],
-    "duration": 0,
-    "scenes": [
-      {
-        "narration": "우주복 없이 우주에 나가면 무슨 일이 생길까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "영화처럼 몸이 펑 터지거나, 바로 꽁꽁 얼 것 같죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "그런데 둘 다 아니에요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "몸이 조금 부풀긴 하지만, 터지진 않아요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "그리고 열을 뺏어 갈 공기가 없어서 바로 얼지도 않죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "진짜 문제는 숨! 우주엔 숨 쉴 공기가 없어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "그래서 십오 초쯤 지나면 정신을 잃어요.",
-        "on_screen_text": "15초",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "헐, 그럼 살 방법은 없어?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "일이 분 안에 다시 공기 속으로 데려오면 살 수 있대요.",
-        "on_screen_text": "1~2분",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "그러니까 우주에선, 우주복 꼭 입기!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "1965년 NASA 진공실 사고: 약 14초 후 의식 소실, 회복",
-      "진공에서는 전도·대류가 없어 즉시 얼지 않음",
-      "동물 실험상 약 90초 이내 회복 사례"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1607",
-    "date": "2026-12-10T16:07+09:00",
-    "topic": "세상에서 제일 조용한 방 왜 오래 못 버틸까?",
-    "series": "고양이 3D",
-    "title": "세상에서 제일 조용한 방에서 오래 못 버티는 이유",
-    "description": "소리를 거의 전부 빨아들이는 무향실. 바깥 소리가 사라지면 심장 소리, 배 소리까지 들리기 시작해요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#무향실 #소리 #과학 #쇼츠",
-    "hashtags": [
-      "무향실",
-      "소리",
-      "과학",
-      "쇼츠"
-    ],
-    "tags": [
-      "무향실",
-      "세상에서 가장 조용한 방",
-      "소음",
-      "균형 감각",
-      "소리 과학",
-      "잡학",
-      "과학 상식",
-      "알쓸신잡",
-      "무향실",
-      "소리",
-      "과학",
-      "쇼츠"
-    ],
-    "duration": 0,
-    "scenes": [
-      {
-        "narration": "세상에서 제일 조용한 방, 사람들은 왜 오래 못 버틸까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "무향실은 소리를 거의 전부 빨아들이는 방이에요.",
-        "on_screen_text": "무향실",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "여기서 사십오 분을 버틴 사람이 드물다는 얘기도 있죠.",
-        "on_screen_text": "45분?",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "조용하면 편할 텐데, 뭐가 힘들까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "바깥 소리가 사라지면, 내 몸 소리가 들리기 시작해요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "쿵쿵 심장 소리, 꾸르륵 배 소리까지요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "소리로 잡던 균형 감각도 헷갈려서 어지럽기도 해요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "헐, 내 몸이 이렇게 시끄러웠어?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그래서 이 방은 이어폰 같은 제품 소음 시험에 쓰여요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "조용함도 너무 지나치면, 소음이 됩니다!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "미국 Orfield 연구소 무향실 기네스 기록(약 -9 dBA)",
-      "'45분' 이야기는 널리 퍼진 주장이지만 검증 불확실",
-      "무향실은 제품 소음 측정에 사용"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1608",
-    "date": "2026-12-10T16:08+09:00",
-    "topic": "심장이 멈추면 뇌는 바로 꺼질까?",
-    "series": "고양이 3D",
-    "title": "심장이 멈춘 직후 뇌에서 일어나는 일",
-    "description": "심장이 멈춰도 뇌는 잠깐 더 버텨요. 그 순간 뇌파가 반짝 강해졌다는 연구도 있죠. 그래서 심폐소생술은 1초라도 빨리!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#뇌 #인체 #심폐소생술 #쇼츠",
-    "hashtags": [
-      "뇌",
-      "인체",
-      "심폐소생술",
-      "쇼츠"
-    ],
-    "tags": [
-      "심정지",
-      "뇌파",
-      "감마파",
-      "주마등",
-      "심폐소생술",
-      "골든타임",
-      "과학 상식",
-      "알쓸신잡",
-      "뇌",
-      "인체",
-      "심폐소생술",
-      "쇼츠"
-    ],
-    "duration": 0,
-    "scenes": [
-      {
-        "narration": "심장이 멈춘 직후, 뇌에선 무슨 일이 생길까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "심장이 멈춰도 뇌는 바로 꺼지지 않고 잠깐 더 버텨요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "어떤 연구에선 그 순간 뇌파가 반짝 강해졌대요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "기억이나 꿈을 떠올릴 때 나오는 신호랑 비슷했죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "그래서 이걸 주마등과 연결 짓는 연구자도 있어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "헐, 주마등이 진짜였어?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "아직 확실히는 몰라요. 연구가 계속되는 중이에요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "확실한 건, 산소 없이 뇌는 몇 분밖에 못 버틴다는 거예요.",
-        "on_screen_text": "4~6분",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "그래서 심폐소생술은 일 초라도 빨리 시작해야 해요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "뇌의 마지막 몇 분, 그게 바로 골든타임입니다!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "2013 미시간대 쥐 연구, 2022 사람 사례 보고: 심정지 직후 감마파 급증",
-      "주마등과의 연관은 가설 단계",
-      "뇌는 산소 없이 약 4~6분 후 손상 시작"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  },
-  {
-    "id": "short-20261210-1609",
-    "date": "2026-12-10T16:09+09:00",
-    "topic": "남극 대원들은 왜 감기에 안 걸릴까?",
-    "series": "고양이 3D",
-    "title": "남극 대원들이 감기에 안 걸리는 이유",
-    "description": "감기의 범인은 추위가 아니라 바이러스! 고립된 남극 기지에선 감기가 사라지지만, 보급선이 오는 순간 쫙 퍼져요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#남극 #감기 #바이러스 #쇼츠",
-    "hashtags": [
-      "남극",
-      "감기",
-      "바이러스",
-      "쇼츠"
-    ],
-    "tags": [
-      "남극",
-      "감기",
-      "바이러스",
-      "남극 기지",
-      "면역",
-      "겨울 상식",
-      "과학 상식",
-      "알쓸신잡",
-      "남극",
-      "감기",
-      "바이러스",
-      "쇼츠"
-    ],
-    "duration": 0,
-    "scenes": [
-      {
-        "narration": "제일 추운 남극에선 왜 감기에 잘 안 걸릴까요?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene1.jpg"
-      },
-      {
-        "narration": "추우면 감기 걸린다고, 다들 들어봤죠?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene2.jpg"
-      },
-      {
-        "narration": "그런데 감기의 진짜 범인은 바이러스예요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene3.jpg"
-      },
-      {
-        "narration": "남극 기지엔 바이러스를 옮겨 줄 새로운 사람이 없어요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene4.jpg"
-      },
-      {
-        "narration": "그래서 몇 달 지나면 대원들 감기가 싹 사라진대요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene5.jpg"
-      },
-      {
-        "narration": "헐, 그럼 남극 가면 감기 끝?",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene6.jpg"
-      },
-      {
-        "narration": "그런데 보급선이 오는 순간, 감기가 쫙 퍼져요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene7.jpg"
-      },
-      {
-        "narration": "새 사람들이 새 바이러스를 같이 싣고 오거든요.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene8.jpg"
-      },
-      {
-        "narration": "오래 깨끗하게 지낸 몸은 그 바이러스에 더 약하죠.",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene9.jpg"
-      },
-      {
-        "narration": "결국 감기는 추위가 아니라, 사람이 옮깁니다!",
-        "on_screen_text": "",
-        "image_prompt": "3D 장면(코드로 렌더링)",
-        "image": "scene10.jpg"
-      }
-    ],
-    "hint": "",
-    "fact_check": [
-      "감기는 리노바이러스 등 바이러스 감염",
-      "남극 월동대 고립 기간 감기 감소, 보급 후 유행 보고",
-      "고립 후 면역 반응 변화 연구 있음"
-    ],
-    "status": "ready",
-    "publish_at": "",
-    "youtube_id": "",
-    "error": ""
-  }
+ {
+  "id": "short-20261210-1501",
+  "date": "2026-12-10T15:01+09:00",
+  "topic": "비행기 창문은 왜 동그랄까?",
+  "series": "고양이 3D",
+  "title": "비행기 창문이 전부 동그란 진짜 이유",
+  "description": "비행기 창문은 왜 전부 동그랄까요? 1950년대 네모 창문 여객기에서 비행 중 사고가 이어졌고, 조사 결과 창문 모서리에 몰린 힘 때문에 금속 피로 균열이 생긴 것으로 밝혀졌습니다. 동그란 창문은 힘이 둘레를 따라 고르게 퍼져서 훨씬 튼튼해요.\n\n다음 편: 비행기 창문 아래 작은 구멍은 왜 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #과학 #쇼츠",
+  "hashtags": [
+   "비행기",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "비행기 창문",
+   "비행기 창문 동그란 이유",
+   "금속 피로",
+   "여압",
+   "항공 과학",
+   "생활 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "비행기",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 53.96,
+  "scenes": [
+   {
+    "narration": "비행기 창문은 왜 전부 동그랄까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "네모 창문이 더 넓고 만들기도 쉬운데 말이죠.",
+    "on_screen_text": "네모 창문?",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "사실 옛날엔 진짜 네모 창문 비행기가 있었어요.",
+    "on_screen_text": "1950년대",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그런데 비행 중에 부서지는 사고가 연달아 났죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "대체 왜 그랬을까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "높은 하늘에서 비행기 안은 밖보다 공기를 꽉 채워 둡니다.",
+    "on_screen_text": "안 > 밖",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그래서 몸통이 풍선처럼 부풀었다 줄었다를 반복해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "이때 네모 창문의 뾰족한 모서리에 힘이 몰립니다.",
+    "on_screen_text": "모서리 집중",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그게 수천 번 쌓이면 작은 금이 생기죠.",
+    "on_screen_text": "금속 피로",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "실제로 사고 조사에서도 창문 모서리 금이 발견됐어요.",
+    "on_screen_text": "사고 조사",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "동그란 창문은 힘이 둘레를 따라 고르게 퍼져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   },
+   {
+    "narration": "그래서 지금 비행기 창문은 전부 동그랗습니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene12.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "드 하빌랜드 코멧 사고(1954) 원인: 여압 반복으로 생긴 금속 피로, 창문·개구부 모서리 응력 집중에서 균열 시작",
+   "'수천 번': 시험 동체가 약 3천 번 여압 반복 후 파손"
+  ],
+  "status": "scheduled",
+  "publish_at": "2026-12-10T18:00:00+09:00",
+  "youtube_id": "LB3mT638Vxk",
+  "error": "",
+  "requested_at": "2026-12-10T06:34:09.128Z"
+ },
+ {
+  "id": "short-20261210-1502",
+  "date": "2026-12-10T15:02+09:00",
+  "topic": "지하철 문은 왜 손을 끼면 다시 열릴까?",
+  "series": "고양이 3D",
+  "title": "지하철 문에 손이 끼면 다시 열리는 이유",
+  "description": "지하철 문에 손이 끼면 왜 다시 열릴까요? 문 끝 고무 안의 감지 장치와 모터의 힘 변화로 끼임을 알아채기 때문이에요. 하지만 얇은 끈이나 옷자락은 못 느낄 수 있으니 닫히는 문엔 타지 않는 게 제일 안전해요.\n\n다음 편: 에스컬레이터 손잡이는 왜 계단보다 빠를까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지하철 #과학 #쇼츠",
+  "hashtags": [
+   "지하철",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "지하철 문",
+   "지하철 문 끼임",
+   "출입문 센서",
+   "장애물 감지",
+   "지하철 안전",
+   "생활 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "지하철",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 54.54,
+  "scenes": [
+   {
+    "narration": "지하철 문에 손이 끼면 왜 다시 열릴까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "문에 눈이라도 달려 있는 걸까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "아니면 누가 화면으로 지켜보고 있는 걸까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "비밀은 문 끝에 붙은 말랑한 고무에 있어요.",
+    "on_screen_text": "고무 패킹",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "고무 속에는 눌리면 신호를 보내는 장치가 숨어 있거든요.",
+    "on_screen_text": "감지 센서",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "손이 끼어 고무가 눌리면 신호가 바로 문 제어 장치로 가죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "동시에 문을 미는 모터도 평소보다 힘이 더 드는 걸 알아채요.",
+    "on_screen_text": "모터 힘 ↑",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그러면 문은 잠깐 멈췄다가 다시 열립니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그리고 모든 문이 제대로 닫히기 전엔 열차가 출발하지 않아요.",
+    "on_screen_text": "출발 금지",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "헐, 그럼 끼어도 괜찮은 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "아니요, 얇은 가방끈이나 옷자락은 못 느낄 때도 있어요.",
+    "on_screen_text": "얇은 끈 주의",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   },
+   {
+    "narration": "그래서 문이 닫힐 땐 다음 열차를 타는 게 제일 안전하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene12.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "출입문 장애물 감지 방식(감압 고무 에지, 모터 전류 감지)은 노선·차량마다 다름",
+   "모든 문이 닫혀야 출발하는 연동 장치(인터록) 확인"
+  ],
+  "status": "scheduled",
+  "publish_at": "2026-12-11T12:00:00+09:00",
+  "youtube_id": "gJrw_rne_5o",
+  "error": "",
+  "requested_at": "2026-12-10T06:38:41.156Z"
+ },
+ {
+  "id": "short-20261210-1503",
+  "date": "2026-12-10T15:03+09:00",
+  "topic": "지구가 1초 멈추면 생기는 일",
+  "series": "고양이 3D",
+  "title": "지구가 딱 1초 멈추면 생기는 일",
+  "description": "지구가 1초만 멈추면 어떻게 될까요? 적도에서 지구는 시속 약 1,670km로 돌고 있어서, 땅만 멈추면 그 위의 모든 것이 그 속도로 튕겨 나갑니다. 다행히 지구가 갑자기 멈출 일은 사실상 없어요.\n\n다음 편: 달이 지금보다 2배 가까우면?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지구 #과학 #쇼츠",
+  "hashtags": [
+   "지구",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "지구가 멈추면",
+   "지구 자전 속도",
+   "지구 자전",
+   "만약에",
+   "우주 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "지구",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 56.38,
+  "scenes": [
+   {
+    "narration": "지구가 딱 1초만 멈추면 무슨 일이 생길까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "정답부터 말하면, 우리는 전부 옆으로 날아갑니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "지구는 지금도 엄청난 속도로 돌고 있거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "적도에서는 무려 시속 약 천육백칠십 킬로미터.",
+    "on_screen_text": "시속 1,670km",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "여객기보다 두 배 가까이 빠른 속도죠.",
+    "on_screen_text": "여객기 × 2",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "서울에서도 시속 천삼백 킬로미터가 넘어요.",
+    "on_screen_text": "서울 1,300km",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그런데 우리는 이 엄청난 속도를 전혀 못 느끼죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "땅이랑 공기랑 우리 몸이 다 같이 돌고 있으니까요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "헐, 그럼 땅만 갑자기 멈추면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "땅 위의 모든 게 그 속도 그대로 옆으로 튕겨 나갑니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "바닷물도 거대한 파도가 되어 육지를 덮치고요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   },
+   {
+    "narration": "다행히 지구가 갑자기 멈출 일은 사실상 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene12.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "적도 자전 속도 약 1,670km/h",
+   "서울(북위 37.5도) 약 1,325km/h",
+   "여객기 순항 속도 약 900km/h"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1504",
+  "date": "2026-12-10T15:04+09:00",
+  "topic": "핫팩은 흔들기만 했는데 왜 뜨거워질까?",
+  "series": "고양이 3D",
+  "title": "핫팩이 흔들기만 해도 뜨거워지는 이유",
+  "description": "핫팩은 왜 흔들면 뜨거워질까요? 안에 든 고운 철가루가 공기 속 산소와 만나 녹이 슬면서 열을 내기 때문이에요. 소금물이 반응을 빠르게 하고, 가루라서 공기와 닿는 면이 넓어 금방 따뜻해집니다.\n\n다음 편: 손난로 똑딱이는 어떻게 다시 쓸 수 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#핫팩 #과학 #쇼츠",
+  "hashtags": [
+   "핫팩",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "핫팩 원리",
+   "핫팩 뜨거워지는 이유",
+   "철 산화",
+   "겨울 과학",
+   "생활 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "핫팩",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 52.36,
+  "scenes": [
+   {
+    "narration": "핫팩은 흔들기만 했는데 왜 뜨거워질까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "안에 불도 없고 배터리도 하나 없는데 말이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "핫팩을 반으로 잘라 보면 까만 가루가 들어 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "이 가루의 정체는 아주 고운 철가루입니다.",
+    "on_screen_text": "철가루",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "철이 공기 속 산소를 만나면 녹이 슬죠.",
+    "on_screen_text": "철 + 산소",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그런데 녹이 스는 순간 철은 열을 내뿜어요.",
+    "on_screen_text": "열 발생",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "녹슨 못처럼 보통은 몇 달에 걸쳐 천천히 일어나는 일이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그런데 핫팩 속 철은 가루라서 공기와 닿는 면이 엄청 넓어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "같이 들어 있는 소금물이 녹스는 속도를 더 끌어올리고요.",
+    "on_screen_text": "소금물",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "흔들면 가루 사이로 공기가 골고루 들어가 더 빨리 데워지죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "다 쓴 핫팩이 딱딱하게 굳는 건, 철이 전부 녹이 됐다는 뜻이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "일회용 핫팩 성분: 철가루, 물, 소금, 활성탄, 질석",
+   "흔들기는 공기 공급을 돕는 정도이며, 포장을 뜯는 순간부터 반응 시작"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1505",
+  "date": "2026-12-10T15:05+09:00",
+  "topic": "달이 지금보다 2배 가까우면?",
+  "series": "고양이 3D",
+  "title": "달이 지금보다 2배 가까워지면 생기는 일",
+  "description": "달이 두 배 가까워지면 어떻게 될까요? 달은 두 배 크고 네 배 밝게 보이지만, 바닷물을 당기는 힘의 차이는 여덟 배로 커져 밀물과 썰물이 훨씬 거세집니다. 지금 달은 딱 알맞은 거리에 있는 셈이에요.\n\n다음 편: 달이 사라지면 지구는 어떻게 될까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#달 #과학 #쇼츠",
+  "hashtags": [
+   "달",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "달이 가까워지면",
+   "밀물 썰물",
+   "조석력",
+   "만약에",
+   "우주 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "달",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 56.04,
+  "scenes": [
+   {
+    "narration": "달이 지금보다 두 배 가까워지면 어떻게 될까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "우선 밤하늘의 달이 지금보다 두 배나 크게 보여요.",
+    "on_screen_text": "크기 ×2",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "달 표면 무늬가 맨눈으로도 훨씬 또렷하게 보일 정도죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "보름달 밝기는 무려 네 배, 밤이 꽤 환해지죠.",
+    "on_screen_text": "밝기 ×4",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "예쁘긴 한데, 진짜 문제는 바다입니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "밀물과 썰물은 달이 바닷물을 끌어당겨서 생기거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "달 쪽 바다가 볼록 솟고, 반대쪽도 같이 부풀어 올라요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그런데 이 힘은 거리가 반이 되면 여덟 배로 커져요.",
+    "on_screen_text": "당기는 힘 ×8",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "헐, 여덟 배면 바다가 넘치는 거 아니야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "밀물 땐 바닷가 마을이 하루 두 번씩 물에 잠길 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "썰물 땐 바다가 저 멀리까지 쭉 빠져 버리고요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   },
+   {
+    "narration": "그러니 지금 달은 딱 알맞은 거리에 있는 셈입니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene12.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "겉보기 지름 2배, 면적·밝기 약 4배",
+   "조석력은 거리의 세제곱에 반비례 → 거리 절반이면 8배",
+   "해안 침수 정도는 지형마다 다름(가정)"
+  ],
+  "status": "published",
+  "publish_at": "2026-12-10T06:46+00:00",
+  "youtube_id": "u8SezZ6a8Oc",
+  "error": "",
+  "requested_at": "2026-12-10T06:46:19.244Z"
+ },
+ {
+  "id": "short-20261210-1506",
+  "date": "2026-12-10T15:06+09:00",
+  "topic": "눈 결정은 왜 전부 육각형일까?",
+  "series": "고양이 3D",
+  "title": "눈 결정이 전부 육각형인 진짜 이유",
+  "description": "눈 결정은 왜 전부 육각형일까요? 물 분자가 얼면서 서로 수소 결합으로 손을 잡을 때 육각형 고리를 이루기 때문이에요. 뾰족한 꼭짓점이 수증기를 더 빨리 붙잡아 여섯 갈래 가지로 자랍니다.\n\n다음 편: 눈은 왜 하얗게 보일까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#눈결정 #과학 #쇼츠",
+  "hashtags": [
+   "눈결정",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "눈 결정",
+   "눈송이 육각형",
+   "물 분자",
+   "수소 결합",
+   "겨울 과학",
+   "과학 상식",
+   "잡학",
+   "알쓸신잡",
+   "눈결정",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 54.21,
+  "scenes": [
+   {
+    "narration": "눈 결정은 왜 전부 육각형일까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "모양은 다 제각각인데, 뼈대는 늘 꼭짓점 여섯 개죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "비밀은 눈보다 훨씬 작은 물 분자에 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "물 분자는 산소 하나에 수소 두 개가 붙은 V자 모양이에요.",
+    "on_screen_text": "H₂O",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "추워지면 이 분자들이 서로 손을 잡고 얼기 시작하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "이때 가장 편하게 잡는 모양이 바로 육각형 고리예요.",
+    "on_screen_text": "육각형 고리",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이 고리가 차곡차곡 쌓이면서 결정도 육각형으로 자랍니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 가지 모양은 왜 생기는 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "뾰족한 꼭짓점이 주변 수증기를 더 빨리 붙잡아서 길게 뻗거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "여섯 꼭짓점이 같은 공기 속에서 자라니 거의 똑같이 뻗어 나가죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   },
+   {
+    "narration": "그래서 눈송이는 늘 여섯 갈래로 대칭인 겁니다.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene11.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "얼음 Ih 결정 구조는 육각형",
+   "물 분자 결합각 약 104.5도",
+   "가지 성장: 꼭짓점의 수증기 확산이 유리"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1601",
+  "date": "2026-12-10T16:01+09:00",
+  "topic": "에베레스트 등반가들은 왜 시신을 지나칠까?",
+  "series": "고양이 3D",
+  "title": "에베레스트 등반가들이 시신을 그냥 지나치는 이유",
+  "description": "에베레스트 정상 근처에는 수십 년째 그대로 남은 등반가들이 있어요. 공기가 평지의 3분의 1뿐인 '죽음의 지대'에서는 언 시신을 옮기는 것 자체가 목숨을 건 일이거든요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#에베레스트 #등산 #죽음의지대 #쇼츠",
+  "hashtags": [
+   "에베레스트",
+   "등산",
+   "죽음의지대",
+   "쇼츠"
+  ],
+  "tags": [
+   "에베레스트",
+   "죽음의 지대",
+   "그린 부츠",
+   "고산병",
+   "등산",
+   "미스터리",
+   "과학 상식",
+   "알쓸신잡",
+   "에베레스트",
+   "등산",
+   "죽음의지대",
+   "쇼츠"
+  ],
+  "duration": 47.66,
+  "scenes": [
+   {
+    "narration": "에베레스트 등반가들은 왜 시신을 그냥 지나칠까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "정상 근처엔 수십 년째 그대로 남은 등반가들이 있어요.",
+    "on_screen_text": "8,000m",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "심지어 신발 색깔로 길을 알려주는 이정표가 됐죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "헐, 그럼 그냥 데리고 내려오면 되잖아?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그런데 거긴 '죽음의 지대'라고 불려요.",
+    "on_screen_text": "죽음의 지대",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "공기가 평지의 삼분의 일뿐이라, 몇 걸음만 걸어도 숨이 차요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "꽁꽁 언 시신은 백 킬로그램이 넘어서 꿈쩍도 안 하죠.",
+    "on_screen_text": "100kg+",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "공기가 너무 옅어서 헬기도 제대로 못 떠요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "억지로 옮기다간 구조대가 더 다칠 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "결국 에베레스트에선, 내려오는 게 진짜 승리입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "8,000m 이상은 '죽음의 지대'로 불림",
+   "정상 산소 분압은 해수면의 약 1/3",
+   "'그린 부츠'는 오랫동안 길 표지로 불림(2014년 이후 옮겨짐)",
+   "고도 높을수록 헬기 운용 매우 제한"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1602",
+  "date": "2026-12-10T16:02+09:00",
+  "topic": "얼어 죽기 직전 왜 옷을 벗을까?",
+  "series": "고양이 3D",
+  "title": "얼어 죽기 직전 사람이 옷을 벗는 이유",
+  "description": "동사 직전의 사람들이 외투를 벗어 던지는 '이상 탈의'. 조여 있던 혈관이 한순간에 풀리면서 몸이 가짜 더위를 느끼기 때문이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#저체온증 #인체 #겨울 #쇼츠",
+  "hashtags": [
+   "저체온증",
+   "인체",
+   "겨울",
+   "쇼츠"
+  ],
+  "tags": [
+   "저체온증",
+   "이상 탈의",
+   "동사",
+   "혈관",
+   "인체의 신비",
+   "겨울 안전",
+   "과학 상식",
+   "알쓸신잡",
+   "저체온증",
+   "인체",
+   "겨울",
+   "쇼츠"
+  ],
+  "duration": 45.75,
+  "scenes": [
+   {
+    "narration": "얼어 죽기 직전의 사람들은 왜 옷을 벗을까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "눈밭에서 발견된 사람들이 외투를 벗어 던진 경우가 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "추운데 옷을 벗다니, 말이 안 되죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "범인은 바로 우리 몸의 혈관이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "너무 추우면 혈관이 꽉 조여서 열을 지켜요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그런데 오래 버티다 지치면, 한순간에 확 풀려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "따뜻한 피가 피부로 몰리면서, 엄청 덥게 느껴지죠.",
+    "on_screen_text": "가짜 더위",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 몸이 나한테 거짓말을 한 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "맞아요, 뇌가 속아서 옷을 벗게 되는 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "추운 날 갑자기 덥다? 그게 진짜 위험 신호입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "'역설적 탈의(paradoxical undressing)' 법의학 보고 다수",
+   "말초 혈관 수축 후 이완 가설이 대표 설명",
+   "시상하부 체온조절 이상도 거론됨"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1603",
+  "date": "2026-12-10T16:03+09:00",
+  "topic": "해변의 죽은 고래 절대 만지면 안 되는 이유",
+  "series": "고양이 3D",
+  "title": "해변의 죽은 고래를 절대 건드리면 안 되는 이유",
+  "description": "죽은 고래 몸속에선 부패 가스가 계속 생기고, 두꺼운 지방층이 그걸 가둬요. 실제로 2004년 대만에선 옮기던 고래가 길 한복판에서 터졌죠.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#고래 #바다 #과학 #쇼츠",
+  "hashtags": [
+   "고래",
+   "바다",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "죽은 고래",
+   "고래 폭발",
+   "부패 가스",
+   "대만 고래",
+   "바다 상식",
+   "잡학",
+   "과학 상식",
+   "알쓸신잡",
+   "고래",
+   "바다",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 46.64,
+  "scenes": [
+   {
+    "narration": "해변에 떠밀려 온 죽은 고래, 왜 건드리면 안 될까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "버스만 한 크기라 사진 찍고 싶어지죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 고래 몸속에선 썩으면서 가스가 계속 생겨요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "두꺼운 지방층이 그 가스를 꽉 가둬 버리죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 고래가 점점 풍선처럼 빵빵해져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그러다 펑! 실제로 길 한복판에서 터진 적도 있어요.",
+    "on_screen_text": "2004 대만",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "헐, 고래가 폭탄이었어?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그래서 전문가들은 조심스럽게 구멍을 내서 가스를 빼요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그때 나오는 냄새는, 상상에 맡길게요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "해변에서 고래를 만나면, 사진은 멀리서 한 장만!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "2004년 대만 타이난 향고래 운반 중 폭발 보도",
+   "부패 가스(메탄 등)가 지방층에 갇혀 팽창",
+   "당국은 가스를 빼는 등 전문 처리"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1604",
+  "date": "2026-12-10T16:04+09:00",
+  "topic": "마리아나 해구에 맨몸으로 떨어지면?",
+  "series": "고양이 3D",
+  "title": "마리아나 해구에 맨몸으로 떨어지면 생기는 일",
+  "description": "마리아나 해구 바닥은 에베레스트를 거꾸로 넣어도 남을 만큼 깊어요. 물로 찬 몸은 의외로 버티지만, 공기가 든 폐는 확 쪼그라들죠.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#마리아나해구 #심해 #바다 #쇼츠",
+  "hashtags": [
+   "마리아나해구",
+   "심해",
+   "바다",
+   "쇼츠"
+  ],
+  "tags": [
+   "마리아나 해구",
+   "챌린저 해연",
+   "심해",
+   "수압",
+   "심해 생물",
+   "바다 미스터리",
+   "과학 상식",
+   "알쓸신잡",
+   "마리아나해구",
+   "심해",
+   "바다",
+   "쇼츠"
+  ],
+  "duration": 45.63,
+  "scenes": [
+   {
+    "narration": "세상에서 제일 깊은 바다에 맨몸으로 떨어지면 어떻게 될까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "마리아나 해구는 에베레스트를 거꾸로 넣어도 남을 만큼 깊어요.",
+    "on_screen_text": "10,900m",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "조금만 내려가도 빛이 사라져서 완전 깜깜해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "진짜 무서운 건 위에서 누르는 물의 힘이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "바닥에선 손톱만 한 곳에 자동차 한 대가 올라탄 셈이죠.",
+    "on_screen_text": "1,000기압",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "헐, 그럼 납작해지는 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "의외로 물로 꽉 찬 근육이나 뼈는 잘 안 찌그러져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "문제는 공기가 든 폐! 공기는 눌리면 확 쪼그라들거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그래서 심해 생물들은 아예 공기주머니가 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "결론, 마리아나 해구는 잠수정 타고 가세요!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "챌린저 해연 수심 약 10,900m",
+   "바닥 압력 약 1,000기압(1cm²당 약 1톤)",
+   "물은 거의 압축되지 않고 기체는 크게 압축",
+   "심해어 상당수는 부레가 없거나 퇴화"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1605",
+  "date": "2026-12-10T16:05+09:00",
+  "topic": "비행기 사고 때 제일 안전한 자리는?",
+  "series": "고양이 3D",
+  "title": "비행기 사고 때 가장 안전한 자리는?",
+  "description": "실제 사고 기록에선 뒤쪽 좌석 생존율이 더 높았어요. 하지만 진짜 정답은 따로 있죠. 비행기는 원래 엄청 안전한 교통수단이거든요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #여행 #안전 #쇼츠",
+  "hashtags": [
+   "비행기",
+   "여행",
+   "안전",
+   "쇼츠"
+  ],
+  "tags": [
+   "비행기 좌석",
+   "비행기 사고",
+   "생존율",
+   "비상구",
+   "항공 안전",
+   "여행 꿀팁",
+   "과학 상식",
+   "알쓸신잡",
+   "비행기",
+   "여행",
+   "안전",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "비행기 사고 때 살아남기 좋은 자리는 어디일까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "보통 비싼 앞자리가 더 안전할 것 같죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 실제 사고 기록을 보면 반대예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "뒤쪽 좌석의 생존율이 더 높았거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "추락하면 보통 앞부분이 먼저 부딪히니까요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그리고 비상구에서 다섯 줄 안쪽이면 탈출이 훨씬 빨라요.",
+    "on_screen_text": "비상구 5줄",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "헐, 그럼 이제 맨날 뒤에 앉아야 돼?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "사실 비행기 사고 자체가 엄청 드물어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "자동차보다 훨씬 안전한 교통수단이거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 명당보다 중요한 건, 안전벨트 꽉!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "TIME(2015) 35년 사고 분석: 뒤쪽 좌석 사망률 낮음",
+   "Galea 연구: 비상구 5열 이내 탈출 유리",
+   "항공은 거리당 사망률이 자동차보다 훨씬 낮음"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1606",
+  "date": "2026-12-10T16:06+09:00",
+  "topic": "우주에 맨몸으로 나가면 생기는 일",
+  "series": "고양이 3D",
+  "title": "우주에 맨몸으로 나가면 생기는 일",
+  "description": "영화처럼 펑 터지지도, 바로 얼지도 않아요. 진짜 문제는 숨! 15초쯤 지나면 정신을 잃지만, 1~2분 안에 구하면 살 수 있대요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#우주 #과학 #NASA #쇼츠",
+  "hashtags": [
+   "우주",
+   "과학",
+   "NASA",
+   "쇼츠"
+  ],
+  "tags": [
+   "우주 맨몸",
+   "진공",
+   "우주복",
+   "NASA 사고",
+   "우주 과학",
+   "잡학",
+   "과학 상식",
+   "알쓸신잡",
+   "우주",
+   "과학",
+   "NASA",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "우주복 없이 우주에 나가면 무슨 일이 생길까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "영화처럼 몸이 펑 터지거나, 바로 꽁꽁 얼 것 같죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 둘 다 아니에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "몸이 조금 부풀긴 하지만, 터지진 않아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그리고 열을 뺏어 갈 공기가 없어서 바로 얼지도 않죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "진짜 문제는 숨! 우주엔 숨 쉴 공기가 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그래서 십오 초쯤 지나면 정신을 잃어요.",
+    "on_screen_text": "15초",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 살 방법은 없어?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "일이 분 안에 다시 공기 속으로 데려오면 살 수 있대요.",
+    "on_screen_text": "1~2분",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 우주에선, 우주복 꼭 입기!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "1965년 NASA 진공실 사고: 약 14초 후 의식 소실, 회복",
+   "진공에서는 전도·대류가 없어 즉시 얼지 않음",
+   "동물 실험상 약 90초 이내 회복 사례"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1607",
+  "date": "2026-12-10T16:07+09:00",
+  "topic": "세상에서 제일 조용한 방 왜 오래 못 버틸까?",
+  "series": "고양이 3D",
+  "title": "세상에서 제일 조용한 방에서 오래 못 버티는 이유",
+  "description": "소리를 거의 전부 빨아들이는 무향실. 바깥 소리가 사라지면 심장 소리, 배 소리까지 들리기 시작해요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#무향실 #소리 #과학 #쇼츠",
+  "hashtags": [
+   "무향실",
+   "소리",
+   "과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "무향실",
+   "세상에서 가장 조용한 방",
+   "소음",
+   "균형 감각",
+   "소리 과학",
+   "잡학",
+   "과학 상식",
+   "알쓸신잡",
+   "무향실",
+   "소리",
+   "과학",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "세상에서 제일 조용한 방, 사람들은 왜 오래 못 버틸까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "무향실은 소리를 거의 전부 빨아들이는 방이에요.",
+    "on_screen_text": "무향실",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "여기서 사십오 분을 버틴 사람이 드물다는 얘기도 있죠.",
+    "on_screen_text": "45분?",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "조용하면 편할 텐데, 뭐가 힘들까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "바깥 소리가 사라지면, 내 몸 소리가 들리기 시작해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "쿵쿵 심장 소리, 꾸르륵 배 소리까지요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "소리로 잡던 균형 감각도 헷갈려서 어지럽기도 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 내 몸이 이렇게 시끄러웠어?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그래서 이 방은 이어폰 같은 제품 소음 시험에 쓰여요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "조용함도 너무 지나치면, 소음이 됩니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "미국 Orfield 연구소 무향실 기네스 기록(약 -9 dBA)",
+   "'45분' 이야기는 널리 퍼진 주장이지만 검증 불확실",
+   "무향실은 제품 소음 측정에 사용"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1608",
+  "date": "2026-12-10T16:08+09:00",
+  "topic": "심장이 멈추면 뇌는 바로 꺼질까?",
+  "series": "고양이 3D",
+  "title": "심장이 멈춘 직후 뇌에서 일어나는 일",
+  "description": "심장이 멈춰도 뇌는 잠깐 더 버텨요. 그 순간 뇌파가 반짝 강해졌다는 연구도 있죠. 그래서 심폐소생술은 1초라도 빨리!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#뇌 #인체 #심폐소생술 #쇼츠",
+  "hashtags": [
+   "뇌",
+   "인체",
+   "심폐소생술",
+   "쇼츠"
+  ],
+  "tags": [
+   "심정지",
+   "뇌파",
+   "감마파",
+   "주마등",
+   "심폐소생술",
+   "골든타임",
+   "과학 상식",
+   "알쓸신잡",
+   "뇌",
+   "인체",
+   "심폐소생술",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "심장이 멈춘 직후, 뇌에선 무슨 일이 생길까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "심장이 멈춰도 뇌는 바로 꺼지지 않고 잠깐 더 버텨요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "어떤 연구에선 그 순간 뇌파가 반짝 강해졌대요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "기억이나 꿈을 떠올릴 때 나오는 신호랑 비슷했죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 이걸 주마등과 연결 짓는 연구자도 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "헐, 주마등이 진짜였어?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "아직 확실히는 몰라요. 연구가 계속되는 중이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "확실한 건, 산소 없이 뇌는 몇 분밖에 못 버틴다는 거예요.",
+    "on_screen_text": "4~6분",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "그래서 심폐소생술은 일 초라도 빨리 시작해야 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "뇌의 마지막 몇 분, 그게 바로 골든타임입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "2013 미시간대 쥐 연구, 2022 사람 사례 보고: 심정지 직후 감마파 급증",
+   "주마등과의 연관은 가설 단계",
+   "뇌는 산소 없이 약 4~6분 후 손상 시작"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1609",
+  "date": "2026-12-10T16:09+09:00",
+  "topic": "남극 대원들은 왜 감기에 안 걸릴까?",
+  "series": "고양이 3D",
+  "title": "남극 대원들이 감기에 안 걸리는 이유",
+  "description": "감기의 범인은 추위가 아니라 바이러스! 고립된 남극 기지에선 감기가 사라지지만, 보급선이 오는 순간 쫙 퍼져요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#남극 #감기 #바이러스 #쇼츠",
+  "hashtags": [
+   "남극",
+   "감기",
+   "바이러스",
+   "쇼츠"
+  ],
+  "tags": [
+   "남극",
+   "감기",
+   "바이러스",
+   "남극 기지",
+   "면역",
+   "겨울 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "남극",
+   "감기",
+   "바이러스",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "제일 추운 남극에선 왜 감기에 잘 안 걸릴까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "추우면 감기 걸린다고, 다들 들어봤죠?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 감기의 진짜 범인은 바이러스예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "남극 기지엔 바이러스를 옮겨 줄 새로운 사람이 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 몇 달 지나면 대원들 감기가 싹 사라진대요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "헐, 그럼 남극 가면 감기 끝?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그런데 보급선이 오는 순간, 감기가 쫙 퍼져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "새 사람들이 새 바이러스를 같이 싣고 오거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "오래 깨끗하게 지낸 몸은 그 바이러스에 더 약하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "결국 감기는 추위가 아니라, 사람이 옮깁니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "감기는 리노바이러스 등 바이러스 감염",
+   "남극 월동대 고립 기간 감기 감소, 보급 후 유행 보고",
+   "고립 후 면역 반응 변화 연구 있음"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1701",
+  "date": "2026-12-10T17:01+09:00",
+  "topic": "고양이는 왜 상자만 보면 들어갈까?",
+  "series": "고양이 3D",
+  "title": "고양이가 상자만 보면 들어가는 이유",
+  "description": "비싼 장난감보다 택배 상자! 숨는 본능과 따뜻함 때문이에요. 테이프로 네모만 붙여도 들어가 앉는 고양이도 많대요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#고양이 #반려묘 #동물 #쇼츠",
+  "hashtags": [
+   "고양이",
+   "반려묘",
+   "동물",
+   "쇼츠"
+  ],
+  "tags": [
+   "고양이 상자",
+   "고양이 습성",
+   "반려묘",
+   "고양이 행동",
+   "동물 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "고양이",
+   "반려묘",
+   "동물",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "고양이는 왜 상자만 보면 무조건 들어갈까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "비싼 장난감보다 택배 상자를 더 좋아하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "첫 번째 이유는 숨는 본능이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "좁은 곳에 쏙 들어가면 적에게 안 들키거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "실제로 상자를 받은 보호소 고양이가 스트레스가 더 빨리 줄었대요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "두 번째 이유는 따뜻함이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "고양이는 사람보다 따뜻한 온도를 좋아해서, 좁은 상자가 딱이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 바닥에 네모만 그려도 들어가?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "실제로 테이프로 네모만 붙여 놔도 들어가 앉는 고양이가 많아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "결론, 고양이한텐 상자가 곧 성입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "2014 위트레흐트대 연구: 보호소 고양이에 상자 제공 시 스트레스 빠르게 감소",
+   "고양이 열중립 온도 약 30~36℃로 사람보다 높음",
+   "2021 '착시 사각형(Kanizsa)' 고양이 시민과학 연구"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1702",
+  "date": "2026-12-10T17:02+09:00",
+  "topic": "모기가 유독 나만 무는 이유",
+  "series": "고양이 3D",
+  "title": "모기가 유독 나만 무는 이유",
+  "description": "모기는 냄새로 골라요. 내쉬는 이산화탄소, 체온, 땀 냄새가 핵심! 피부 냄새 차이로 잘 물리는 체질도 진짜 있대요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#모기 #여름 #생활과학 #쇼츠",
+  "hashtags": [
+   "모기",
+   "여름",
+   "생활과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "모기",
+   "모기 잘 물리는 이유",
+   "이산화탄소",
+   "땀 냄새",
+   "여름 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "모기",
+   "여름",
+   "생활과학",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "같이 있어도 왜 모기는 유독 나만 물까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "모기는 아무나 무는 게 아니라, 냄새로 골라요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "제일 먼저 따라오는 건 우리가 내쉬는 숨이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "숨 속 이산화탄소를 멀리서도 알아채거든요.",
+    "on_screen_text": "CO₂",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "가까이 오면 체온이랑 땀 냄새를 맡아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그래서 덥고, 숨이 거칠고, 땀 많은 사람이 인기 폭발이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "헐, 그럼 운동 끝나면 내가 모기 뷔페야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "게다가 피부 냄새가 사람마다 달라서, 잘 물리는 체질이 진짜 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "참고로 피를 빠는 건 알 낳을 준비를 하는 암컷뿐이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "모기 피하려면? 씻고, 시원하게, 숨은 살살!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "모기는 CO₂를 수십 m 밖에서 감지",
+   "체온·젖산 등 피부 냄새에 반응",
+   "2022 Cell 연구: 피부 카복실산 많은 사람이 더 잘 물림",
+   "흡혈은 산란을 위한 암컷만"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1703",
+  "date": "2026-12-10T17:03+09:00",
+  "topic": "배부른데 디저트는 왜 들어갈까?",
+  "series": "고양이 3D",
+  "title": "배부른데 디저트는 들어가는 이유",
+  "description": "'디저트 배'는 핑계가 아니었어요. 같은 맛에 질린 뇌가 새로운 단맛을 보면 식욕을 다시 켜거든요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#디저트 #뇌과학 #음식 #쇼츠",
+  "hashtags": [
+   "디저트",
+   "뇌과학",
+   "음식",
+   "쇼츠"
+  ],
+  "tags": [
+   "디저트 배",
+   "감각 특정 포만",
+   "식욕",
+   "뇌과학",
+   "음식 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "디저트",
+   "뇌과학",
+   "음식",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "배가 터질 것 같은데, 디저트는 왜 또 들어갈까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "이게 그냥 핑계가 아니라 진짜 있는 현상이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "같은 음식을 계속 먹으면 뇌가 그 맛에 질려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그래서 고기는 더 이상 안 당기죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그런데 완전히 새로운 단맛이 나타나면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "뇌가 '이건 새 음식이네!' 하고 식욕을 다시 켜요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "게다가 단 음식은 뇌가 좋아하는 보상 신호를 팍 줘요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 디저트 배는 진짜 따로 있는 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "배가 따로 있는 건 아니고, 뇌가 자리를 만들어 주는 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 디저트 배의 진짜 주인은, 뇌입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "감각 특정 포만(sensory-specific satiety) 개념",
+   "단맛은 도파민 보상 회로 자극",
+   "위가 따로 있는 것은 아님"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1704",
+  "date": "2026-12-10T17:04+09:00",
+  "topic": "고양이는 어떻게 항상 발로 착지할까?",
+  "series": "고양이 3D",
+  "title": "고양이가 항상 발부터 착지하는 이유",
+  "description": "거꾸로 떨어져도 공중에서 휙! 유연한 등뼈로 머리, 앞몸, 뒷몸을 차례로 돌리는 '정위 반사' 덕분이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#고양이 #물리 #동물 #쇼츠",
+  "hashtags": [
+   "고양이",
+   "물리",
+   "동물",
+   "쇼츠"
+  ],
+  "tags": [
+   "고양이 착지",
+   "정위 반사",
+   "고양이 낙하",
+   "동물 물리",
+   "반려묘",
+   "과학 상식",
+   "알쓸신잡",
+   "고양이",
+   "물리",
+   "동물",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "고양이는 떨어질 때 왜 항상 발부터 착지할까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "거꾸로 떨어져도 공중에서 몸을 휙 돌리죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "비밀은 아주 유연한 등뼈예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "먼저 머리를 돌려서 땅이 어딘지 확인하고,",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "앞몸, 뒷몸을 차례로 비틀어서 바로 서요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "이걸 '정위 반사'라고 불러요.",
+    "on_screen_text": "정위 반사",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "착지할 땐 다리를 쭉 펴서 충격을 쿠션처럼 흡수하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 고양이는 어디서 떨어져도 괜찮아?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "아니요! 너무 낮으면 돌 시간이 없어서 오히려 다쳐요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 고양이 착지는 묘기지, 안전장치가 아닙니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "고양이 정위 반사(righting reflex)는 생후 몇 주부터 발달",
+   "회전에 최소 높이 필요(약 30cm 전후)",
+   "높은 곳 낙상(고층 증후군)은 부상 위험 큼"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1705",
+  "date": "2026-12-10T17:05+09:00",
+  "topic": "목욕 오래 하면 손가락이 쭈글쭈글?",
+  "series": "고양이 3D",
+  "title": "목욕하면 손가락이 쭈글쭈글해지는 이유",
+  "description": "물에 불어서가 아니었어요! 신경이 혈관을 조여서 만드는 '빗길 타이어' 같은 홈이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#인체 #목욕 #생활과학 #쇼츠",
+  "hashtags": [
+   "인체",
+   "목욕",
+   "생활과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "손가락 주름",
+   "목욕",
+   "인체의 신비",
+   "자율신경",
+   "생활 과학",
+   "과학 상식",
+   "알쓸신잡",
+   "인체",
+   "목욕",
+   "생활과학",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "목욕을 오래 하면 손가락이 왜 쭈글쭈글해질까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "보통은 피부가 물에 불어서 그렇다고 생각하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 신경이 끊긴 손가락은 쭈글쭈글해지지 않아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "헐, 그럼 몸이 일부러 하는 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "맞아요, 신경이 혈관을 조여서 피부를 쏙 당겨요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그러면 손끝에 자동차 타이어 같은 홈이 생겨요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "이 홈 덕분에 젖은 물건을 더 잘 잡는다는 연구가 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "물기 많은 곳에서 미끄러지지 말라는 몸의 장치인 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "물에서 나오면 몇 분 뒤 다시 매끈해져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "쭈글쭈글 손가락은, 우리 몸의 빗길 타이어였습니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "신경 손상된 손가락은 주름 생기지 않음(1930년대 관찰)",
+   "교감신경에 의한 혈관 수축 반응",
+   "2013 뉴캐슬대 연구: 주름진 손가락이 젖은 물체 잡기 유리"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1706",
+  "date": "2026-12-10T17:06+09:00",
+  "topic": "녹음한 내 목소리 왜 이렇게 어색할까?",
+  "series": "고양이 3D",
+  "title": "녹음한 내 목소리가 어색한 이유",
+  "description": "평소엔 공기와 머리뼈, 두 길로 내 목소리를 들어요. 녹음엔 공기로 온 소리만 담겨서 더 얇게 들리죠.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#목소리 #소리 #인체 #쇼츠",
+  "hashtags": [
+   "목소리",
+   "소리",
+   "인체",
+   "쇼츠"
+  ],
+  "tags": [
+   "녹음 목소리",
+   "골전도",
+   "목소리 어색",
+   "소리 과학",
+   "인체 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "목소리",
+   "소리",
+   "인체",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "녹음한 내 목소리, 왜 이렇게 어색하게 들릴까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "다들 '이거 내 목소리 아니야' 하고 놀라죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "평소엔 내 목소리를 두 길로 듣고 있어서예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "하나는 공기를 타고 귀로 들어오는 소리.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "또 하나는 머리뼈를 타고 바로 울리는 소리예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "뼈를 타는 소리는 낮고 굵게 들려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "녹음기는 공기로 온 소리만 담으니, 더 얇게 들리는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 녹음된 게 진짜 내 목소리야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "맞아요, 남들이 듣는 내 목소리는 녹음 쪽에 가까워요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "어색해도 괜찮아요, 남들은 그 목소리를 매일 듣고 있으니까요!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "자기 목소리는 공기 전도+골전도로 들림",
+   "골전도는 저음을 강조",
+   "타인이 듣는 소리는 공기 전도(녹음)에 가까움"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1707",
+  "date": "2026-12-10T17:07+09:00",
+  "topic": "고양이 수염 절대 자르면 안 되는 이유",
+  "series": "고양이 3D",
+  "title": "고양이 수염을 절대 자르면 안 되는 이유",
+  "description": "수염은 털이 아니라 센서! 바람, 좁은 틈, 깜깜한 길까지 수염으로 알아내요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#고양이 #반려묘 #동물 #쇼츠",
+  "hashtags": [
+   "고양이",
+   "반려묘",
+   "동물",
+   "쇼츠"
+  ],
+  "tags": [
+   "고양이 수염",
+   "촉모",
+   "반려묘 상식",
+   "고양이 감각",
+   "동물 상식",
+   "과학 상식",
+   "알쓸신잡",
+   "고양이",
+   "반려묘",
+   "동물",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "고양이 수염은 왜 절대 자르면 안 될까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "그냥 멋으로 난 털 같지만, 사실 엄청난 센서예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "수염 뿌리엔 신경이 잔뜩 모여 있거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "바람이 살짝만 바뀌어도 수염이 먼저 알아채요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그리고 수염 폭은 대략 몸통 폭이랑 비슷해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그래서 좁은 틈에 들어갈 수 있을지 수염으로 재보죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "깜깜한 밤에도 수염으로 길을 더듬어 찾아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 수염 자르면 고양이 길 잃어?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "맞아요, 수염을 자르면 어리둥절해서 여기저기 부딪히기도 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "고양이 수염은 털이 아니라, 고양이의 레이더입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "수염(촉모) 뿌리에 신경·혈관 밀집",
+   "공기 흐름 변화 감지",
+   "수염 폭은 대략 몸통 폭과 비슷하다고 알려짐",
+   "자르면 방향감각 혼란 가능"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1708",
+  "date": "2026-12-10T17:08+09:00",
+  "topic": "하품은 왜 옆 사람한테 옮을까?",
+  "series": "고양이 3D",
+  "title": "하품이 옆 사람한테 옮는 이유",
+  "description": "하품 얘기만 들어도 하품이 나와요. 친한 사이일수록 더 잘 옮는다는 연구도 있죠. 지금 하품했나요?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#하품 #심리 #뇌과학 #쇼츠",
+  "hashtags": [
+   "하품",
+   "심리",
+   "뇌과학",
+   "쇼츠"
+  ],
+  "tags": [
+   "하품 전염",
+   "공감",
+   "거울 뉴런",
+   "심리 상식",
+   "강아지 하품",
+   "과학 상식",
+   "알쓸신잡",
+   "하품",
+   "심리",
+   "뇌과학",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "하품은 왜 옆 사람한테 옮을까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "누가 하품하면, 나도 모르게 따라 하게 되죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "심지어 하품 얘기만 들어도 하품이 나와요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "지금 이 영상 보면서도 나올걸요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "과학자들은 이게 공감 능력과 관련 있다고 봐요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "친한 사람일수록 하품이 더 잘 옮는다는 연구도 있죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "강아지는 주인 하품을 따라 하기도 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 그럼 하품 옮으면 우리 친한 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "하품이 옮는다는 건, 마음이 연결돼 있다는 신호일 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 하품이 옮았다면, 우린 이미 친구입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "전염성 하품은 사람·침팬지·개 등에서 관찰",
+   "2011 연구: 가족·친구 사이 전염률 높음",
+   "공감 연관 가설은 아직 논쟁 중"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1709",
+  "date": "2026-12-10T17:09+09:00",
+  "topic": "사람은 하루에 방귀를 몇 번 뀔까?",
+  "series": "고양이 3D",
+  "title": "사람은 하루에 방귀를 몇 번 뀔까?",
+  "description": "정답은 하루 10~20번! 장 속 세균이 만든 가스이고, 냄새는 아주 조금 섞인 황 성분 때문이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#방귀 #인체 #장건강 #쇼츠",
+  "hashtags": [
+   "방귀",
+   "인체",
+   "장건강",
+   "쇼츠"
+  ],
+  "tags": [
+   "방귀",
+   "장내 세균",
+   "인체 상식",
+   "장 건강",
+   "웃긴 과학",
+   "과학 상식",
+   "알쓸신잡",
+   "방귀",
+   "인체",
+   "장건강",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "사람은 하루에 방귀를 몇 번이나 뀔까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "정답은, 평균 열 번에서 스무 번이에요!",
+    "on_screen_text": "하루 10~20번",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "헐, 난 그렇게 많이 안 뀌는데?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "자는 동안에도 모르게 뀌고 있거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "방귀의 정체는 장 속 세균이 음식을 먹고 만든 가스예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "고구마, 콩, 탄산음료를 먹으면 더 많아지죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "냄새는 가스 중 아주 조금 섞인 황 성분 때문이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "대부분의 가스는 사실 냄새가 거의 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "방귀는 장이 건강하게 일하고 있다는 증거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "그러니까 방귀는 부끄러운 게 아니라, 건강 신호입니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "건강한 성인 하루 약 10~20회 방귀",
+   "대부분 질소·수소·CO₂·메탄 등 무취",
+   "냄새는 황화수소 등 미량 황 화합물"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ },
+ {
+  "id": "short-20261210-1710",
+  "date": "2026-12-10T17:10+09:00",
+  "topic": "펭귄은 얼음 위에서 왜 발이 안 얼까?",
+  "series": "고양이 3D",
+  "title": "펭귄 발이 얼음 위에서 안 어는 이유",
+  "description": "다리 속에서 따뜻한 피가 찬 피에게 열을 미리 건네줘요. 발은 얼지 않을 만큼만, 일부러 차갑게!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#펭귄 #동물 #남극 #쇼츠",
+  "hashtags": [
+   "펭귄",
+   "동물",
+   "남극",
+   "쇼츠"
+  ],
+  "tags": [
+   "펭귄",
+   "역류 열교환",
+   "남극 동물",
+   "동물 상식",
+   "펭귄 발",
+   "과학 상식",
+   "알쓸신잡",
+   "펭귄",
+   "동물",
+   "남극",
+   "쇼츠"
+  ],
+  "duration": 0,
+  "scenes": [
+   {
+    "narration": "펭귄은 맨발로 얼음 위에 서 있는데, 왜 발이 안 얼까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "영하 수십 도 얼음 위에서 하루 종일 서 있죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "비밀은 다리 속 혈관 배치에 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "내려가는 따뜻한 피와 올라오는 찬 피가 딱 붙어 흘러요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 내려가는 피가 열을 미리 건네줘요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "발은 얼지 않을 만큼만 살짝 차갑게 유지되죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "열을 덜 뺏기니 몸은 따뜻하게 지킬 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "헐, 다리에 난방 장치가 있는 거야?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   },
+   {
+    "narration": "추우면 발꿈치랑 꼬리로 서서 발바닥을 들기도 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene9.jpg"
+   },
+   {
+    "narration": "펭귄 발은 얼지 않는 게 아니라, 일부러 차갑게 사는 겁니다!",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene10.jpg"
+   }
+  ],
+  "hint": "",
+  "fact_check": [
+   "펭귄 다리의 역류 열교환(counter-current heat exchange)",
+   "발 온도는 어는점보다 약간 높게 유지",
+   "발꿈치·꼬리로 서서 발 접촉 줄이기도 함"
+  ],
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
+ }
 ]
