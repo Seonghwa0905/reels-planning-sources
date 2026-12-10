@@ -1,8 +1,12 @@
-name: 매일 쇼츠 자동 제작
+name: 쇼츠 자동 제작 (미리 만들어 두기)
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # 매일 오전 9시 (한국 시간)
+    # 하루 4번 확인해서, 검토 대기 영상이 READY_BUFFER개(기본 3)보다 적을 때만 하나 더 만든다
+    - cron: "0 0 * * *"    # 오전 9시 (한국 시간)
+    - cron: "0 4 * * *"    # 오후 1시
+    - cron: "0 8 * * *"    # 오후 5시
+    - cron: "0 12 * * *"   # 오후 9시
   workflow_dispatch:
     inputs:
       hint:
@@ -21,7 +25,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      need: ${{ steps.c.outputs.need }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: c
+        name: 미리 만들어 둔 영상이 충분한지 확인
+        env:
+          BUFFER: ${{ vars.READY_BUFFER || '3' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          READY=$(python3 -c "import json;print(sum(1 for v in json.load(open('03-자동화/shorts-studio/auto/videos.json')) if v.get('status')=='ready'))" 2>/dev/null || echo 0)
+          echo "검토 대기 영상: $READY개 / 목표 $BUFFER개"
+          if [ "$EVENT" = "schedule" ] && [ "$READY" -ge "$BUFFER" ]; then echo "need=no" >> "$GITHUB_OUTPUT"; echo "충분해서 이번엔 건너뜀"; else echo "need=yes" >> "$GITHUB_OUTPUT"; fi
+
   make:
+    needs: check
+    if: needs.check.outputs.need == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 50
     defaults:
