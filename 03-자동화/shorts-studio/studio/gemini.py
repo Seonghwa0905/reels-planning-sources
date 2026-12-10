@@ -17,16 +17,22 @@ class GeminiError(RuntimeError):
     pass
 
 
-def _post(model: str, body: dict, timeout=120) -> dict:
+def _post(model: str, body: dict, timeout=180) -> dict:
     key = config.gemini_key()
     if not key:
         raise GeminiError("GEMINI_API_KEY 가 .env 에 없습니다.")
-    r = requests.post(
-        f"{BASE}/{model}:generateContent",
-        params={"key": key},
-        json=body,
-        timeout=timeout,
-    )
+    try:
+        r = requests.post(
+            f"{BASE}/{model}:generateContent",
+            params={"key": key},
+            json=body,
+            timeout=timeout,
+        )
+    except requests.RequestException as e:  # 응답이 늦거나 연결이 끊김 → 다시 시도할 수 있는 오류로
+        err = GeminiError(f"[{model}] 연결 문제: {type(e).__name__}")
+        err.status = 599
+        err.retry_after = 0
+        raise err from e
     data = r.json() if r.content else {}
     if r.status_code != 200:
         msg = data.get("error", {}).get("message", r.text[:300])
@@ -58,7 +64,9 @@ def _call_with_retry(models: list[str], body: dict, tries_per_model=3) -> tuple[
                 status = getattr(e, "status", 0)
                 if status in (400, 403, 404):
                     break  # 이 모델은 못 씀(없음·무료 아님) → 다음 모델
-                if status in (429, 500, 503):
+                if status == 599 and attempt >= 1:
+                    break  # 두 번 연속 응답이 없으면 → 다음 모델
+                if status in (429, 500, 502, 503, 504, 599):
                     wait = getattr(e, "retry_after", 0) or (5 * (attempt + 1))
                     if status == 429 and wait > 90:
                         break  # 하루 한도 등 → 다음 모델
