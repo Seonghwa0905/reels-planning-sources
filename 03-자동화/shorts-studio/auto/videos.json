@@ -1,656 +1,656 @@
 [
- {
-  "id": "short-20261210-1501",
-  "date": "2026-12-10T15:01+09:00",
-  "topic": "비행기 창문은 왜 동그랄까?",
-  "series": "고양이 3D",
-  "title": "비행기 창문이 전부 동그란 진짜 이유",
-  "description": "비행기 창문은 왜 전부 동그랄까요? 1950년대 네모 창문 여객기에서 비행 중 사고가 이어졌고, 조사 결과 창문 모서리에 몰린 힘 때문에 금속 피로 균열이 생긴 것으로 밝혀졌습니다. 동그란 창문은 힘이 둘레를 따라 고르게 퍼져서 훨씬 튼튼해요.\n\n다음 편: 비행기 창문 아래 작은 구멍은 왜 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #과학 #쇼츠",
-  "hashtags": [
-   "비행기",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "비행기 창문",
-   "비행기 창문 동그란 이유",
-   "금속 피로",
-   "여압",
-   "항공 과학",
-   "생활 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "비행기",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 53.96,
-  "scenes": [
-   {
-    "narration": "비행기 창문은 왜 전부 동그랄까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "네모 창문이 더 넓고 만들기도 쉬운데 말이죠.",
-    "on_screen_text": "네모 창문?",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "사실 옛날엔 진짜 네모 창문 비행기가 있었어요.",
-    "on_screen_text": "1950년대",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "그런데 비행 중에 부서지는 사고가 연달아 났죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "대체 왜 그랬을까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "높은 하늘에서 비행기 안은 밖보다 공기를 꽉 채워 둡니다.",
-    "on_screen_text": "안 > 밖",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "그래서 몸통이 풍선처럼 부풀었다 줄었다를 반복해요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "이때 네모 창문의 뾰족한 모서리에 힘이 몰립니다.",
-    "on_screen_text": "모서리 집중",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "그게 수천 번 쌓이면 작은 금이 생기죠.",
-    "on_screen_text": "금속 피로",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "실제로 사고 조사에서도 창문 모서리 금이 발견됐어요.",
-    "on_screen_text": "사고 조사",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "동그란 창문은 힘이 둘레를 따라 고르게 퍼져요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   },
-   {
-    "narration": "그래서 지금 비행기 창문은 전부 동그랗습니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene12.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "드 하빌랜드 코멧 사고(1954) 원인: 여압 반복으로 생긴 금속 피로, 창문·개구부 모서리 응력 집중에서 균열 시작",
-   "'수천 번': 시험 동체가 약 3천 번 여압 반복 후 파손"
-  ],
-  "status": "scheduled",
-  "publish_at": "2026-12-10T18:00:00+09:00",
-  "youtube_id": "LB3mT638Vxk",
-  "error": "",
-  "requested_at": "2026-12-10T06:34:09.128Z"
- },
- {
-  "id": "short-20261210-1502",
-  "date": "2026-12-10T15:02+09:00",
-  "topic": "지하철 문은 왜 손을 끼면 다시 열릴까?",
-  "series": "고양이 3D",
-  "title": "지하철 문에 손이 끼면 다시 열리는 이유",
-  "description": "지하철 문에 손이 끼면 왜 다시 열릴까요? 문 끝 고무 안의 감지 장치와 모터의 힘 변화로 끼임을 알아채기 때문이에요. 하지만 얇은 끈이나 옷자락은 못 느낄 수 있으니 닫히는 문엔 타지 않는 게 제일 안전해요.\n\n다음 편: 에스컬레이터 손잡이는 왜 계단보다 빠를까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지하철 #과학 #쇼츠",
-  "hashtags": [
-   "지하철",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "지하철 문",
-   "지하철 문 끼임",
-   "출입문 센서",
-   "장애물 감지",
-   "지하철 안전",
-   "생활 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "지하철",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 54.54,
-  "scenes": [
-   {
-    "narration": "지하철 문에 손이 끼면 왜 다시 열릴까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "문에 눈이라도 달려 있는 걸까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "아니면 누가 화면으로 지켜보고 있는 걸까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "비밀은 문 끝에 붙은 말랑한 고무에 있어요.",
-    "on_screen_text": "고무 패킹",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "고무 속에는 눌리면 신호를 보내는 장치가 숨어 있거든요.",
-    "on_screen_text": "감지 센서",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "손이 끼어 고무가 눌리면 신호가 바로 문 제어 장치로 가죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "동시에 문을 미는 모터도 평소보다 힘이 더 드는 걸 알아채요.",
-    "on_screen_text": "모터 힘 ↑",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "그러면 문은 잠깐 멈췄다가 다시 열립니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "그리고 모든 문이 제대로 닫히기 전엔 열차가 출발하지 않아요.",
-    "on_screen_text": "출발 금지",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "헐, 그럼 끼어도 괜찮은 거야?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "아니요, 얇은 가방끈이나 옷자락은 못 느낄 때도 있어요.",
-    "on_screen_text": "얇은 끈 주의",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   },
-   {
-    "narration": "그래서 문이 닫힐 땐 다음 열차를 타는 게 제일 안전하죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene12.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "출입문 장애물 감지 방식(감압 고무 에지, 모터 전류 감지)은 노선·차량마다 다름",
-   "모든 문이 닫혀야 출발하는 연동 장치(인터록) 확인"
-  ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
- },
- {
-  "id": "short-20261210-1503",
-  "date": "2026-12-10T15:03+09:00",
-  "topic": "지구가 1초 멈추면 생기는 일",
-  "series": "고양이 3D",
-  "title": "지구가 딱 1초 멈추면 생기는 일",
-  "description": "지구가 1초만 멈추면 어떻게 될까요? 적도에서 지구는 시속 약 1,670km로 돌고 있어서, 땅만 멈추면 그 위의 모든 것이 그 속도로 튕겨 나갑니다. 다행히 지구가 갑자기 멈출 일은 사실상 없어요.\n\n다음 편: 달이 지금보다 2배 가까우면?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지구 #과학 #쇼츠",
-  "hashtags": [
-   "지구",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "지구가 멈추면",
-   "지구 자전 속도",
-   "지구 자전",
-   "만약에",
-   "우주 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "지구",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 56.38,
-  "scenes": [
-   {
-    "narration": "지구가 딱 1초만 멈추면 무슨 일이 생길까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "정답부터 말하면, 우리는 전부 옆으로 날아갑니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "지구는 지금도 엄청난 속도로 돌고 있거든요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "적도에서는 무려 시속 약 천육백칠십 킬로미터.",
-    "on_screen_text": "시속 1,670km",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "여객기보다 두 배 가까이 빠른 속도죠.",
-    "on_screen_text": "여객기 × 2",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "서울에서도 시속 천삼백 킬로미터가 넘어요.",
-    "on_screen_text": "서울 1,300km",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "그런데 우리는 이 엄청난 속도를 전혀 못 느끼죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "땅이랑 공기랑 우리 몸이 다 같이 돌고 있으니까요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "헐, 그럼 땅만 갑자기 멈추면?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "땅 위의 모든 게 그 속도 그대로 옆으로 튕겨 나갑니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "바닷물도 거대한 파도가 되어 육지를 덮치고요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   },
-   {
-    "narration": "다행히 지구가 갑자기 멈출 일은 사실상 없어요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene12.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "적도 자전 속도 약 1,670km/h",
-   "서울(북위 37.5도) 약 1,325km/h",
-   "여객기 순항 속도 약 900km/h"
-  ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
- },
- {
-  "id": "short-20261210-1504",
-  "date": "2026-12-10T15:04+09:00",
-  "topic": "핫팩은 흔들기만 했는데 왜 뜨거워질까?",
-  "series": "고양이 3D",
-  "title": "핫팩이 흔들기만 해도 뜨거워지는 이유",
-  "description": "핫팩은 왜 흔들면 뜨거워질까요? 안에 든 고운 철가루가 공기 속 산소와 만나 녹이 슬면서 열을 내기 때문이에요. 소금물이 반응을 빠르게 하고, 가루라서 공기와 닿는 면이 넓어 금방 따뜻해집니다.\n\n다음 편: 손난로 똑딱이는 어떻게 다시 쓸 수 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#핫팩 #과학 #쇼츠",
-  "hashtags": [
-   "핫팩",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "핫팩 원리",
-   "핫팩 뜨거워지는 이유",
-   "철 산화",
-   "겨울 과학",
-   "생활 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "핫팩",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 40.17,
-  "scenes": [
-   {
-    "narration": "핫팩은 흔들기만 했는데 왜 뜨거워질까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "안에 불도 없고 배터리도 하나 없는데 말이죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "핫팩을 반으로 잘라 보면 까만 가루가 들어 있어요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "이 가루의 정체는 아주 고운 철가루입니다.",
-    "on_screen_text": "철가루",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "철이 공기 속 산소를 만나면 녹이 슬죠.",
-    "on_screen_text": "철 + 산소",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "그런데 녹이 스는 순간 철은 열을 내뿜어요.",
-    "on_screen_text": "열 발생",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "녹슨 못처럼 보통은 몇 달에 걸쳐 천천히 일어나는 일이죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "그런데 핫팩 속 철은 가루라서 공기와 닿는 면이 엄청 넓어요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "같이 들어 있는 소금물이 녹스는 속도를 더 끌어올리고요.",
-    "on_screen_text": "소금물",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "흔들면 가루 사이로 공기가 골고루 들어가 더 빨리 데워지죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "다 쓴 핫팩이 딱딱하게 굳는 건, 철이 전부 녹이 됐다는 뜻이에요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "일회용 핫팩 성분: 철가루, 물, 소금, 활성탄, 질석",
-   "흔들기는 공기 공급을 돕는 정도이며, 포장을 뜯는 순간부터 반응 시작"
-  ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
- },
- {
-  "id": "short-20261210-1505",
-  "date": "2026-12-10T15:05+09:00",
-  "topic": "달이 지금보다 2배 가까우면?",
-  "series": "고양이 3D",
-  "title": "달이 지금보다 2배 가까워지면 생기는 일",
-  "description": "달이 두 배 가까워지면 어떻게 될까요? 달은 두 배 크고 네 배 밝게 보이지만, 바닷물을 당기는 힘의 차이는 여덟 배로 커져 밀물과 썰물이 훨씬 거세집니다. 지금 달은 딱 알맞은 거리에 있는 셈이에요.\n\n다음 편: 달이 사라지면 지구는 어떻게 될까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#달 #과학 #쇼츠",
-  "hashtags": [
-   "달",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "달이 가까워지면",
-   "밀물 썰물",
-   "조석력",
-   "만약에",
-   "우주 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "달",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 42.5,
-  "scenes": [
-   {
-    "narration": "달이 지금보다 두 배 가까워지면 어떻게 될까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "우선 밤하늘의 달이 지금보다 두 배나 크게 보여요.",
-    "on_screen_text": "크기 ×2",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "달 표면 무늬가 맨눈으로도 훨씬 또렷하게 보일 정도죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "보름달 밝기는 무려 네 배, 밤이 꽤 환해지죠.",
-    "on_screen_text": "밝기 ×4",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "예쁘긴 한데, 진짜 문제는 바다입니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "밀물과 썰물은 달이 바닷물을 끌어당겨서 생기거든요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "달 쪽 바다가 볼록 솟고, 반대쪽도 같이 부풀어 올라요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "그런데 이 힘은 거리가 반이 되면 여덟 배로 커져요.",
-    "on_screen_text": "당기는 힘 ×8",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "헐, 여덟 배면 바다가 넘치는 거 아니야?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "밀물 땐 바닷가 마을이 하루 두 번씩 물에 잠길 수 있어요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "썰물 땐 바다가 저 멀리까지 쭉 빠져 버리고요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   },
-   {
-    "narration": "그러니 지금 달은 딱 알맞은 거리에 있는 셈입니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene12.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "겉보기 지름 2배, 면적·밝기 약 4배",
-   "조석력은 거리의 세제곱에 반비례 → 거리 절반이면 8배",
-   "해안 침수 정도는 지형마다 다름(가정)"
-  ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
- },
- {
-  "id": "short-20261210-1506",
-  "date": "2026-12-10T15:06+09:00",
-  "topic": "눈 결정은 왜 전부 육각형일까?",
-  "series": "고양이 3D",
-  "title": "눈 결정이 전부 육각형인 진짜 이유",
-  "description": "눈 결정은 왜 전부 육각형일까요? 물 분자가 얼면서 서로 수소 결합으로 손을 잡을 때 육각형 고리를 이루기 때문이에요. 뾰족한 꼭짓점이 수증기를 더 빨리 붙잡아 여섯 갈래 가지로 자랍니다.\n\n다음 편: 눈은 왜 하얗게 보일까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#눈결정 #과학 #쇼츠",
-  "hashtags": [
-   "눈결정",
-   "과학",
-   "쇼츠"
-  ],
-  "tags": [
-   "눈 결정",
-   "눈송이 육각형",
-   "물 분자",
-   "수소 결합",
-   "겨울 과학",
-   "과학 상식",
-   "잡학",
-   "알쓸신잡",
-   "눈결정",
-   "과학",
-   "쇼츠"
-  ],
-  "duration": 40.46,
-  "scenes": [
-   {
-    "narration": "눈 결정은 왜 전부 육각형일까요?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene1.jpg"
-   },
-   {
-    "narration": "모양은 다 제각각인데, 뼈대는 늘 꼭짓점 여섯 개죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene2.jpg"
-   },
-   {
-    "narration": "비밀은 눈보다 훨씬 작은 물 분자에 있어요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene3.jpg"
-   },
-   {
-    "narration": "물 분자는 산소 하나에 수소 두 개가 붙은 V자 모양이에요.",
-    "on_screen_text": "H₂O",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene4.jpg"
-   },
-   {
-    "narration": "추워지면 이 분자들이 서로 손을 잡고 얼기 시작하죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene5.jpg"
-   },
-   {
-    "narration": "이때 가장 편하게 잡는 모양이 바로 육각형 고리예요.",
-    "on_screen_text": "육각형 고리",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene6.jpg"
-   },
-   {
-    "narration": "이 고리가 차곡차곡 쌓이면서 결정도 육각형으로 자랍니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene7.jpg"
-   },
-   {
-    "narration": "헐, 그럼 가지 모양은 왜 생기는 거야?",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene8.jpg"
-   },
-   {
-    "narration": "뾰족한 꼭짓점이 주변 수증기를 더 빨리 붙잡아서 길게 뻗거든요.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene9.jpg"
-   },
-   {
-    "narration": "여섯 꼭짓점이 같은 공기 속에서 자라니 거의 똑같이 뻗어 나가죠.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene10.jpg"
-   },
-   {
-    "narration": "그래서 눈송이는 늘 여섯 갈래로 대칭인 겁니다.",
-    "on_screen_text": "",
-    "image_prompt": "3D 장면(코드로 렌더링)",
-    "image": "scene11.jpg"
-   }
-  ],
-  "hint": "",
-  "fact_check": [
-   "얼음 Ih 결정 구조는 육각형",
-   "물 분자 결합각 약 104.5도",
-   "가지 성장: 꼭짓점의 수증기 확산이 유리"
-  ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
- }
+  {
+    "id": "short-20261210-1501",
+    "date": "2026-12-10T15:01+09:00",
+    "topic": "비행기 창문은 왜 동그랄까?",
+    "series": "고양이 3D",
+    "title": "비행기 창문이 전부 동그란 진짜 이유",
+    "description": "비행기 창문은 왜 전부 동그랄까요? 1950년대 네모 창문 여객기에서 비행 중 사고가 이어졌고, 조사 결과 창문 모서리에 몰린 힘 때문에 금속 피로 균열이 생긴 것으로 밝혀졌습니다. 동그란 창문은 힘이 둘레를 따라 고르게 퍼져서 훨씬 튼튼해요.\n\n다음 편: 비행기 창문 아래 작은 구멍은 왜 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#비행기 #과학 #쇼츠",
+    "hashtags": [
+      "비행기",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "비행기 창문",
+      "비행기 창문 동그란 이유",
+      "금속 피로",
+      "여압",
+      "항공 과학",
+      "생활 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "비행기",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 53.96,
+    "scenes": [
+      {
+        "narration": "비행기 창문은 왜 전부 동그랄까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "네모 창문이 더 넓고 만들기도 쉬운데 말이죠.",
+        "on_screen_text": "네모 창문?",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "사실 옛날엔 진짜 네모 창문 비행기가 있었어요.",
+        "on_screen_text": "1950년대",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그런데 비행 중에 부서지는 사고가 연달아 났죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "대체 왜 그랬을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "높은 하늘에서 비행기 안은 밖보다 공기를 꽉 채워 둡니다.",
+        "on_screen_text": "안 > 밖",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 몸통이 풍선처럼 부풀었다 줄었다를 반복해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "이때 네모 창문의 뾰족한 모서리에 힘이 몰립니다.",
+        "on_screen_text": "모서리 집중",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그게 수천 번 쌓이면 작은 금이 생기죠.",
+        "on_screen_text": "금속 피로",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "실제로 사고 조사에서도 창문 모서리 금이 발견됐어요.",
+        "on_screen_text": "사고 조사",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "동그란 창문은 힘이 둘레를 따라 고르게 퍼져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      },
+      {
+        "narration": "그래서 지금 비행기 창문은 전부 동그랗습니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene12.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "드 하빌랜드 코멧 사고(1954) 원인: 여압 반복으로 생긴 금속 피로, 창문·개구부 모서리 응력 집중에서 균열 시작",
+      "'수천 번': 시험 동체가 약 3천 번 여압 반복 후 파손"
+    ],
+    "status": "scheduled",
+    "publish_at": "2026-12-10T18:00:00+09:00",
+    "youtube_id": "LB3mT638Vxk",
+    "error": "",
+    "requested_at": "2026-12-10T06:34:09.128Z"
+  },
+  {
+    "id": "short-20261210-1502",
+    "date": "2026-12-10T15:02+09:00",
+    "topic": "지하철 문은 왜 손을 끼면 다시 열릴까?",
+    "series": "고양이 3D",
+    "title": "지하철 문에 손이 끼면 다시 열리는 이유",
+    "description": "지하철 문에 손이 끼면 왜 다시 열릴까요? 문 끝 고무 안의 감지 장치와 모터의 힘 변화로 끼임을 알아채기 때문이에요. 하지만 얇은 끈이나 옷자락은 못 느낄 수 있으니 닫히는 문엔 타지 않는 게 제일 안전해요.\n\n다음 편: 에스컬레이터 손잡이는 왜 계단보다 빠를까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지하철 #과학 #쇼츠",
+    "hashtags": [
+      "지하철",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "지하철 문",
+      "지하철 문 끼임",
+      "출입문 센서",
+      "장애물 감지",
+      "지하철 안전",
+      "생활 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "지하철",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 54.54,
+    "scenes": [
+      {
+        "narration": "지하철 문에 손이 끼면 왜 다시 열릴까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "문에 눈이라도 달려 있는 걸까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "아니면 누가 화면으로 지켜보고 있는 걸까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "비밀은 문 끝에 붙은 말랑한 고무에 있어요.",
+        "on_screen_text": "고무 패킹",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "고무 속에는 눌리면 신호를 보내는 장치가 숨어 있거든요.",
+        "on_screen_text": "감지 센서",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "손이 끼어 고무가 눌리면 신호가 바로 문 제어 장치로 가죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "동시에 문을 미는 모터도 평소보다 힘이 더 드는 걸 알아채요.",
+        "on_screen_text": "모터 힘 ↑",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그러면 문은 잠깐 멈췄다가 다시 열립니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그리고 모든 문이 제대로 닫히기 전엔 열차가 출발하지 않아요.",
+        "on_screen_text": "출발 금지",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "헐, 그럼 끼어도 괜찮은 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "아니요, 얇은 가방끈이나 옷자락은 못 느낄 때도 있어요.",
+        "on_screen_text": "얇은 끈 주의",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      },
+      {
+        "narration": "그래서 문이 닫힐 땐 다음 열차를 타는 게 제일 안전하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene12.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "출입문 장애물 감지 방식(감압 고무 에지, 모터 전류 감지)은 노선·차량마다 다름",
+      "모든 문이 닫혀야 출발하는 연동 장치(인터록) 확인"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1503",
+    "date": "2026-12-10T15:03+09:00",
+    "topic": "지구가 1초 멈추면 생기는 일",
+    "series": "고양이 3D",
+    "title": "지구가 딱 1초 멈추면 생기는 일",
+    "description": "지구가 1초만 멈추면 어떻게 될까요? 적도에서 지구는 시속 약 1,670km로 돌고 있어서, 땅만 멈추면 그 위의 모든 것이 그 속도로 튕겨 나갑니다. 다행히 지구가 갑자기 멈출 일은 사실상 없어요.\n\n다음 편: 달이 지금보다 2배 가까우면?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지구 #과학 #쇼츠",
+    "hashtags": [
+      "지구",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "지구가 멈추면",
+      "지구 자전 속도",
+      "지구 자전",
+      "만약에",
+      "우주 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "지구",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 56.38,
+    "scenes": [
+      {
+        "narration": "지구가 딱 1초만 멈추면 무슨 일이 생길까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "정답부터 말하면, 우리는 전부 옆으로 날아갑니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "지구는 지금도 엄청난 속도로 돌고 있거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "적도에서는 무려 시속 약 천육백칠십 킬로미터.",
+        "on_screen_text": "시속 1,670km",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "여객기보다 두 배 가까이 빠른 속도죠.",
+        "on_screen_text": "여객기 × 2",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "서울에서도 시속 천삼백 킬로미터가 넘어요.",
+        "on_screen_text": "서울 1,300km",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그런데 우리는 이 엄청난 속도를 전혀 못 느끼죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "땅이랑 공기랑 우리 몸이 다 같이 돌고 있으니까요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "헐, 그럼 땅만 갑자기 멈추면?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "땅 위의 모든 게 그 속도 그대로 옆으로 튕겨 나갑니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "바닷물도 거대한 파도가 되어 육지를 덮치고요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      },
+      {
+        "narration": "다행히 지구가 갑자기 멈출 일은 사실상 없어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene12.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "적도 자전 속도 약 1,670km/h",
+      "서울(북위 37.5도) 약 1,325km/h",
+      "여객기 순항 속도 약 900km/h"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1504",
+    "date": "2026-12-10T15:04+09:00",
+    "topic": "핫팩은 흔들기만 했는데 왜 뜨거워질까?",
+    "series": "고양이 3D",
+    "title": "핫팩이 흔들기만 해도 뜨거워지는 이유",
+    "description": "핫팩은 왜 흔들면 뜨거워질까요? 안에 든 고운 철가루가 공기 속 산소와 만나 녹이 슬면서 열을 내기 때문이에요. 소금물이 반응을 빠르게 하고, 가루라서 공기와 닿는 면이 넓어 금방 따뜻해집니다.\n\n다음 편: 손난로 똑딱이는 어떻게 다시 쓸 수 있을까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#핫팩 #과학 #쇼츠",
+    "hashtags": [
+      "핫팩",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "핫팩 원리",
+      "핫팩 뜨거워지는 이유",
+      "철 산화",
+      "겨울 과학",
+      "생활 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "핫팩",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 40.17,
+    "scenes": [
+      {
+        "narration": "핫팩은 흔들기만 했는데 왜 뜨거워질까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "안에 불도 없고 배터리도 하나 없는데 말이죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "핫팩을 반으로 잘라 보면 까만 가루가 들어 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "이 가루의 정체는 아주 고운 철가루입니다.",
+        "on_screen_text": "철가루",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "철이 공기 속 산소를 만나면 녹이 슬죠.",
+        "on_screen_text": "철 + 산소",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "그런데 녹이 스는 순간 철은 열을 내뿜어요.",
+        "on_screen_text": "열 발생",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "녹슨 못처럼 보통은 몇 달에 걸쳐 천천히 일어나는 일이죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그런데 핫팩 속 철은 가루라서 공기와 닿는 면이 엄청 넓어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "같이 들어 있는 소금물이 녹스는 속도를 더 끌어올리고요.",
+        "on_screen_text": "소금물",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "흔들면 가루 사이로 공기가 골고루 들어가 더 빨리 데워지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "다 쓴 핫팩이 딱딱하게 굳는 건, 철이 전부 녹이 됐다는 뜻이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "일회용 핫팩 성분: 철가루, 물, 소금, 활성탄, 질석",
+      "흔들기는 공기 공급을 돕는 정도이며, 포장을 뜯는 순간부터 반응 시작"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1505",
+    "date": "2026-12-10T15:05+09:00",
+    "topic": "달이 지금보다 2배 가까우면?",
+    "series": "고양이 3D",
+    "title": "달이 지금보다 2배 가까워지면 생기는 일",
+    "description": "달이 두 배 가까워지면 어떻게 될까요? 달은 두 배 크고 네 배 밝게 보이지만, 바닷물을 당기는 힘의 차이는 여덟 배로 커져 밀물과 썰물이 훨씬 거세집니다. 지금 달은 딱 알맞은 거리에 있는 셈이에요.\n\n다음 편: 달이 사라지면 지구는 어떻게 될까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#달 #과학 #쇼츠",
+    "hashtags": [
+      "달",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "달이 가까워지면",
+      "밀물 썰물",
+      "조석력",
+      "만약에",
+      "우주 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "달",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 56.04,
+    "scenes": [
+      {
+        "narration": "달이 지금보다 두 배 가까워지면 어떻게 될까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "우선 밤하늘의 달이 지금보다 두 배나 크게 보여요.",
+        "on_screen_text": "크기 ×2",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "달 표면 무늬가 맨눈으로도 훨씬 또렷하게 보일 정도죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "보름달 밝기는 무려 네 배, 밤이 꽤 환해지죠.",
+        "on_screen_text": "밝기 ×4",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "예쁘긴 한데, 진짜 문제는 바다입니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "밀물과 썰물은 달이 바닷물을 끌어당겨서 생기거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "달 쪽 바다가 볼록 솟고, 반대쪽도 같이 부풀어 올라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그런데 이 힘은 거리가 반이 되면 여덟 배로 커져요.",
+        "on_screen_text": "당기는 힘 ×8",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "헐, 여덟 배면 바다가 넘치는 거 아니야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "밀물 땐 바닷가 마을이 하루 두 번씩 물에 잠길 수 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "썰물 땐 바다가 저 멀리까지 쭉 빠져 버리고요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      },
+      {
+        "narration": "그러니 지금 달은 딱 알맞은 거리에 있는 셈입니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene12.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "겉보기 지름 2배, 면적·밝기 약 4배",
+      "조석력은 거리의 세제곱에 반비례 → 거리 절반이면 8배",
+      "해안 침수 정도는 지형마다 다름(가정)"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1506",
+    "date": "2026-12-10T15:06+09:00",
+    "topic": "눈 결정은 왜 전부 육각형일까?",
+    "series": "고양이 3D",
+    "title": "눈 결정이 전부 육각형인 진짜 이유",
+    "description": "눈 결정은 왜 전부 육각형일까요? 물 분자가 얼면서 서로 수소 결합으로 손을 잡을 때 육각형 고리를 이루기 때문이에요. 뾰족한 꼭짓점이 수증기를 더 빨리 붙잡아 여섯 갈래 가지로 자랍니다.\n\n다음 편: 눈은 왜 하얗게 보일까?\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#눈결정 #과학 #쇼츠",
+    "hashtags": [
+      "눈결정",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "눈 결정",
+      "눈송이 육각형",
+      "물 분자",
+      "수소 결합",
+      "겨울 과학",
+      "과학 상식",
+      "잡학",
+      "알쓸신잡",
+      "눈결정",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 40.46,
+    "scenes": [
+      {
+        "narration": "눈 결정은 왜 전부 육각형일까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "모양은 다 제각각인데, 뼈대는 늘 꼭짓점 여섯 개죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "비밀은 눈보다 훨씬 작은 물 분자에 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "물 분자는 산소 하나에 수소 두 개가 붙은 V자 모양이에요.",
+        "on_screen_text": "H₂O",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "추워지면 이 분자들이 서로 손을 잡고 얼기 시작하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이때 가장 편하게 잡는 모양이 바로 육각형 고리예요.",
+        "on_screen_text": "육각형 고리",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "이 고리가 차곡차곡 쌓이면서 결정도 육각형으로 자랍니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 가지 모양은 왜 생기는 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "뾰족한 꼭짓점이 주변 수증기를 더 빨리 붙잡아서 길게 뻗거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "여섯 꼭짓점이 같은 공기 속에서 자라니 거의 똑같이 뻗어 나가죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      },
+      {
+        "narration": "그래서 눈송이는 늘 여섯 갈래로 대칭인 겁니다.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene11.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "얼음 Ih 결정 구조는 육각형",
+      "물 분자 결합각 약 104.5도",
+      "가지 성장: 꼭짓점의 수증기 확산이 유리"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  }
 ]
