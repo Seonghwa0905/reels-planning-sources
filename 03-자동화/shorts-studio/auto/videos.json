@@ -5567,5 +5567,506 @@
     "publish_at": "",
     "youtube_id": "",
     "error": ""
+  },
+  {
+    "id": "short-20261210-2101",
+    "date": "2026-12-10T21:01+09:00",
+    "topic": "비행기만 타면 과자 봉지가 빵빵?",
+    "series": "고양이 3D",
+    "title": "비행기에서 과자 봉지가 빵빵해지는 이유",
+    "description": "높이 올라가면 바깥 공기가 봉지를 누르는 힘이 약해져서, 안쪽 공기가 쭉 밀고 나와요. 산꼭대기에서도 똑같아요!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#기압 #비행기 #생활과학 #쇼츠",
+    "hashtags": [
+      "기압",
+      "비행기",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "과자 봉지",
+      "기압",
+      "비행기",
+      "산 정상",
+      "생활 과학",
+      "과학 상식",
+      "알쓸신잡",
+      "기압",
+      "비행기",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "비행기에서 과자 봉지가 터질 듯이 빵빵해지는 거 봤나요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 과자가 부풀어 오른 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "아니요! 과자는 그대로고, 봉지 속 공기가 범인이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "땅에선 바깥 공기가 봉지를 꾹꾹 눌러주고 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그런데 높이 올라가면 바깥 공기가 훨씬 적어져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "누르는 힘이 약해지니까, 안쪽 공기가 쭉 밀고 나오는 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 봉지가 풍선처럼 빵빵해져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "비행기가 다시 내려오면 봉지도 쪼그라들어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "산꼭대기에 올라가도 똑같은 일이 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "빵빵한 과자 봉지는, 하늘 높이 왔다는 증거입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "여객기 객실 기압은 해발 약 1800~2400m 수준",
+      "외부 기압 감소로 밀봉 봉지 팽창",
+      "하강하면 다시 수축"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2102",
+    "date": "2026-12-10T21:02+09:00",
+    "topic": "다리가 저리면 왜 찌릿찌릿할까?",
+    "series": "고양이 3D",
+    "title": "다리가 저리면 왜 찌릿찌릿할까?",
+    "description": "오래 앉으면 다리 신경이 눌리고 피도 덜 통해요. 풀리는 순간 신경이 다시 깨어나면서 찌릿찌릿!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#다리저림 #신경 #인체 #쇼츠",
+    "hashtags": [
+      "다리저림",
+      "신경",
+      "인체",
+      "쇼츠"
+    ],
+    "tags": [
+      "다리 저림",
+      "신경 압박",
+      "찌릿찌릿",
+      "혈액순환",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "다리저림",
+      "신경",
+      "인체",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "오래 쪼그려 앉았다 일어나면 다리가 찌릿찌릿하죠?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "다리엔 뇌랑 연결된 신경이 전선처럼 지나가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "오래 앉아 있으면 이 신경이 꾹 눌려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "피도 잘 안 통해서 신경이 신호를 제대로 못 보내요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그래서 다리가 내 다리가 아닌 것처럼 멍해지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "헐, 그럼 찌릿찌릿한 건 뭐야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "눌린 게 풀리면서 신경이 다시 깨어나는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "한꺼번에 신호가 쏟아져서 찌릿찌릿 따끔따끔!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "다리를 천천히 움직이면 금방 괜찮아져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "찌릿찌릿은, 신경이 다시 켜지는 소리입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "신경 압박·혈류 감소로 일시적 감각 이상(착감각)",
+      "압박 해소 시 신경 재활성화로 저릿한 느낌",
+      "대부분 수 분 내 회복"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2103",
+    "date": "2026-12-10T21:03+09:00",
+    "topic": "왜 사람마다 지문이 다를까?",
+    "series": "고양이 3D",
+    "title": "왜 사람마다 지문이 다를까?",
+    "description": "지문은 엄마 배 속에서 생겨요. 아기의 움직임, 닿는 위치가 다 달라서 일란성 쌍둥이도 지문은 달라요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#지문 #인체 #유전 #쇼츠",
+    "hashtags": [
+      "지문",
+      "인체",
+      "유전",
+      "쇼츠"
+    ],
+    "tags": [
+      "지문",
+      "쌍둥이 지문",
+      "태아",
+      "인체 상식",
+      "과학 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "지문",
+      "인체",
+      "유전",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "세상 사람 모두 지문이 다르대요. 쌍둥이까지도요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 똑같이 생긴 쌍둥이도 달라?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "지문은 엄마 배 속에 있을 때 만들어져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "손가락 피부가 자라면서 살짝살짝 접히거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그런데 배 속에서 아기가 움직이고, 손가락이 어디 닿는지가 다 달라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이 작은 차이 때문에 무늬가 제각각 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 유전자가 같은 쌍둥이도 지문은 달라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "지문 덕분에 물건을 더 잘 잡을 수도 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "한번 생긴 지문은 평생 거의 안 바뀌어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "지문은, 배 속에서 받은 나만의 도장입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "지문은 임신 약 10~17주에 형성",
+      "태내 환경(압력·위치 등) 차이로 개인마다 다름",
+      "일란성 쌍둥이도 지문 상이"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2104",
+    "date": "2026-12-10T21:04+09:00",
+    "topic": "겨울에 문고리 만지면 왜 찌릿할까?",
+    "series": "고양이 3D",
+    "title": "겨울에 문고리 만지면 찌릿한 이유",
+    "description": "몸에 쌓인 정전기가 쇠 문고리로 파박! 겨울엔 공기가 말라서 전기가 잘 안 빠져나가요. 열쇠로 먼저 톡!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#정전기 #겨울 #생활과학 #쇼츠",
+    "hashtags": [
+      "정전기",
+      "겨울",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "정전기",
+      "문고리",
+      "겨울",
+      "건조",
+      "생활 팁",
+      "과학 상식",
+      "알쓸신잡",
+      "정전기",
+      "겨울",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "겨울에 문고리 잡다가 찌릿! 깜짝 놀란 적 있죠?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "범인은 몸에 쌓인 정전기예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "옷이나 신발이 바닥이랑 비벼지면 전기가 조금씩 쌓여요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "여름엔 공기 속 물기가 이 전기를 슬쩍 빼가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그런데 겨울엔 공기가 바싹 말라서 전기가 못 빠져나가요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "몸에 전기를 잔뜩 모은 채로 쇠 문고리를 만지면?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "한 번에 파박! 전기가 튀어나가는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 어떻게 피해?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "문고리 잡기 전에 손바닥으로 벽을 먼저 짚거나, 열쇠로 톡 대보세요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "겨울 찌릿은, 몸에 모인 전기가 탈출하는 순간입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "마찰대전으로 전하 축적",
+      "습도 높으면 전하가 쉽게 방전되어 덜 쌓임",
+      "금속 물체(열쇠)로 먼저 접촉하면 통증 감소"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-2105",
+    "date": "2026-12-10T21:05+09:00",
+    "topic": "탄산음료를 흔들면 왜 폭발할까?",
+    "series": "고양이 3D",
+    "title": "탄산음료를 흔들고 따면 폭발하는 이유",
+    "description": "흔들면 작은 공기 방울이 섞여서 거품의 씨앗이 돼요. 따는 순간 씨앗마다 거품이 와르르! 잠깐 기다리는 게 답.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#탄산 #실험 #생활과학 #쇼츠",
+    "hashtags": [
+      "탄산",
+      "실험",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "탄산음료",
+      "콜라 흔들기",
+      "거품",
+      "이산화탄소",
+      "생활 과학",
+      "과학 상식",
+      "알쓸신잡",
+      "탄산",
+      "실험",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "탄산음료를 흔들고 따면 왜 펑 하고 쏟아질까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "탄산음료 속엔 이산화탄소가 녹아서 숨어 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "뚜껑을 따면 이 가스가 거품이 되어 나오려고 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "그런데 거품이 생기려면 시작할 자리가 필요해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "병을 흔들면 작은 공기 방울이 음료 속에 잔뜩 섞여요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이 방울들이 거품의 씨앗이 돼요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "뚜껑을 따는 순간, 씨앗마다 거품이 와르르 커져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 톡톡 두드리면 괜찮아?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "두드리는 건 효과가 별로 없고, 잠깐 기다리는 게 제일 좋아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "흔든 콜라는 바로 따지 말고, 거품 씨앗이 떠오를 때까지 기다리세요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "용존 CO2는 기포 핵이 있으면 빠르게 빠져나옴",
+      "흔들기로 미세 기포(핵) 생성",
+      "캔 두드리기 효과는 미미하다는 실험 결과(2012 등)",
+      "잠시 두면 기포가 떠올라 사라짐"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
   }
 ]
