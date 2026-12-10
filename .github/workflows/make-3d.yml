@@ -1,0 +1,111 @@
+name: 고양이 3D 쇼츠 만들기 (음성 넣어 완성)
+
+# shorts-3d/queue.json 에 있는 편 중 아직 Releases에 없는 것만 만든다.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "03-자동화/shorts-3d/queue.json"
+      - "03-자동화/shorts-3d/eps/**"
+  workflow_dispatch:
+    inputs:
+      redo:
+        description: "다시 만들 영상 id (쉼표로 여러 개, 비우면 새 편만)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      todo: ${{ steps.p.outputs.todo }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REDO: ${{ github.event.inputs.redo }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, subprocess
+          q = json.load(open("03-자동화/shorts-3d/queue.json", encoding="utf-8"))
+          redo = {x.strip() for x in (os.environ.get("REDO") or "").split(",") if x.strip()}
+          todo = []
+          for e in q:
+              have = subprocess.run(["gh", "release", "view", e["id"]], capture_output=True).returncode == 0
+              if e["id"] in redo or not have:
+                  todo.append(e)
+          print("todo=" + json.dumps(todo, ensure_ascii=False))
+          PY
+
+  make:
+    needs: plan
+    if: needs.plan.outputs.todo != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.todo) }}
+    defaults:
+      run:
+        working-directory: 03-자동화/shorts-3d
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: 프로그램 설치
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r ../shorts-studio/requirements.txt
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: 음성 넣어 영상 만들기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_VOICE: ${{ vars.TTS_VOICE || 'Kore' }}
+        run: python build.py "${{ matrix.item.ep }}" "${{ matrix.item.id }}"
+      - name: Releases에 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ matrix.item.id }}
+          TITLE: ${{ matrix.item.title }}
+        run: |
+          D="out_$TAG"
+          FILES="$D/final.mp4 $D/thumbnail.jpg $(ls $D/scene*.jpg)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $FILES --clobber
+          else
+            gh release create "$TAG" $FILES --title "$TITLE" --notes "고양이 3D 영상" --latest=false
+          fi
+      - name: 영상 길이 기록
+        env:
+          TAG: ${{ matrix.item.id }}
+        run: |
+          DUR=$(cat out_$TAG/duration.txt)
+          cd ../..
+          for i in 1 2 3; do
+            git pull -q --rebase origin main || true
+            python3 - "$TAG" "$DUR" <<'PY'
+          import json, sys
+          p = "03-자동화/shorts-studio/auto/videos.json"
+          v = json.load(open(p, encoding="utf-8"))
+          for x in v:
+              if x["id"] == sys.argv[1]:
+                  x["duration"] = float(sys.argv[2])
+          json.dump(v, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          PY
+            git config user.name "github-actions[bot]"
+            git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+            git add 03-자동화/shorts-studio/auto/videos.json
+            git diff --cached --quiet && break
+            git commit -qm "3D 쇼츠 길이 기록: $TAG" && git push -q && break
+            sleep 5
+          done

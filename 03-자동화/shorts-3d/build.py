@@ -1,0 +1,83 @@
+"""고양이 3D 쇼츠 한 편을 음성까지 넣어 완성한다.
+사용: python build.py <편 이름(ep1)> <영상 id(short-YYYYMMDD-HHMM)>
+결과: out_<id>/final.mp4, thumbnail.jpg, scene1.jpg …
+음성은 shorts-studio의 Gemini TTS(GEMINI_API_KEY, TTS_VOICE)를 그대로 쓴다.
+"""
+import json, subprocess, sys, time, wave
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "shorts-studio"))
+from studio import gemini  # noqa: E402
+
+GAP = 0.6  # 문장 사이 쉼 (편집 가이드)
+LEAD = 0.15  # 장면 시작 후 말 시작까지
+
+
+def wav_len(p: Path) -> float:
+    with wave.open(str(p)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def main(ep: str, vid: str):
+    out = HERE / f"out_{vid}"
+    out.mkdir(exist_ok=True)
+    d = json.loads((HERE / "eps" / f"{ep}.json").read_text(encoding="utf-8"))
+    nars = [s[0] for s in d["scenes"]]
+
+    # 1) 음성
+    wavs = [out / f"voice{i+1}.wav" for i in range(len(nars))]
+    gemini.speak_all(nars, wavs)
+    durs = [wav_len(w) for w in wavs]
+
+    # 2) 장면 길이 = 말 길이 + 쉼
+    t, scenes = 0.0, []
+    for (n, k, l), vd in zip(d["scenes"], durs):
+        du = round(max(2.2, LEAD + vd + GAP), 2)
+        scenes.append(dict(narration=n, keyword=k, label=l, start=round(t, 2), dur=du, voice=vd))
+        t += du
+    total = round(t, 2)
+    timed = dict(d, scenes=scenes, total=total)
+    (HERE / "eps" / f"{ep}.timed.json").write_text(json.dumps(timed, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{ep}: {total}초, 장면 {len(scenes)}개")
+
+    # 3) 프레임 렌더링
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", "8765"], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(1.5)
+    try:
+        subprocess.run(["node", "render.js", ep, "full", f"out_{ep}_full"], cwd=HERE, check=True)
+    finally:
+        srv.terminate()
+    frames = HERE / f"out_{ep}_full"
+
+    # 4) 소리: 내레이션 + 아주 작은 배경음 + 전환 효과음
+    inputs, fc, labels = [], [], []
+    for i, (w, s) in enumerate(zip(wavs, scenes)):
+        inputs += ["-i", str(w)]
+        ms = int((s["start"] + LEAD) * 1000)
+        fc.append(f"[{i+1}:a]aresample=48000,adelay={ms}:all=1[v{i}]")
+        labels.append(f"[v{i}]")
+    T = total
+    fc.append(f"sine=f=261.6:d={T},volume=0.012[a];sine=f=329.6:d={T},volume=0.01[b];sine=f=392:d={T},volume=0.01[c];sine=f=130.8:d={T},volume=0.012[e];"
+              f"[a][b][c][e]amix=4,tremolo=f=2:d=0.25,afade=t=out:st={max(T-1,0)}:d=1[pad]")
+    for i, s in enumerate(scenes[1:]):
+        fc.append(f"anoisesrc=d=0.3:c=pink:a=0.05,highpass=f=700,lowpass=f=4000,afade=t=in:d=0.12,afade=t=out:st=0.12:d=0.18,adelay={int(s['start']*1000)}:all=1[w{i}]")
+        labels.append(f"[w{i}]")
+    fc.append(f"[pad]{''.join(labels)}amix={len(labels)+1}:normalize=0,apad,atrim=0:{T},loudnorm=I=-14:TP=-1[out]")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-i", str(frames / "%05d.jpg"), *inputs,
+                    "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[out]", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                    "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out / "final.mp4")], check=True)
+
+    # 5) 장면 사진, 썸네일
+    for i, s in enumerate(scenes):
+        f = round((s["start"] + s["dur"] * 0.55) * 30)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{f:05d}.jpg"), "-vf", "crop=1080:1080:0:495",
+                        "-q:v", "4", str(out / f"scene{i+1}.jpg")], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{45:05d}.jpg"), "-q:v", "3", str(out / "thumbnail.jpg")], check=True)
+    (out / "duration.txt").write_text(str(total))
+    for w in wavs:
+        w.unlink()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
