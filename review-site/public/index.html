@@ -95,6 +95,28 @@
   ul.topics li + li { border-top: 1px solid var(--line); }
   .row { width: 100%; background: none; border: 0; color: inherit; text-align: left; padding: 12px 0; min-height: 52px; }
   .row .rt { display: block; font-weight: 700; font-size: 15px; }
+  /* 주제 후보 */
+  .seg { display: flex; gap: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px; overflow-x: auto; margin: 4px 0 14px; scrollbar-width: none; }
+  .seg button { flex: none; border: 0; background: none; color: var(--sub); border-radius: 999px; padding: 6px 14px; min-height: 38px; font-size: 14px; font-weight: 700; }
+  .seg button[aria-pressed="true"] { background: var(--text); color: #111; }
+  .tp { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .tp.approved { border-color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
+  .tp-top { display: flex; gap: 12px; align-items: flex-start; }
+  .rk { font-size: 30px; font-weight: 900; color: var(--accent); line-height: 1; min-width: 30px; font-variant-numeric: tabular-nums; }
+  .tp .tt { font-weight: 800; font-size: 17px; line-height: 1.4; }
+  .score { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--sub); font-weight: 700; }
+  .score .bar { flex: 1; height: 7px; border-radius: 99px; background: var(--card2); overflow: hidden; }
+  .score .bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+  .why { font-size: 14.5px; background: var(--card2); border-radius: 12px; padding: 9px 12px; color: #dde1e8; }
+  .pk { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pk button { min-height: 46px; border-radius: 12px; border: 1px solid var(--line); background: var(--card2); color: var(--text); font-weight: 800; font-size: 15px; }
+  .pk .yes { background: var(--accent); color: #111; border-color: transparent; }
+  .pk button:disabled { opacity: .5; }
+  .st-chip { font-size: 12px; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: var(--card2); color: var(--sub); }
+  .st-chip.ok { background: #1f5130; color: #d3f9d8; }
+  .row2 { display: flex; gap: 8px; margin-top: 8px; }
+  .row2 .txt { flex: 1; }
+  .row2 button { flex: none; width: auto; margin: 0; padding: 0 16px; min-height: 50px; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -120,12 +142,13 @@ const STATUS = {
 };
 const TABS = [
   { key: "todo", label: "검토 대기", match: (s) => s === "ready" || s === "failed" },
+  { key: "ideas", label: "💡 주제 고르기", special: true, match: () => false },
   { key: "sched", label: "예약·업로드", match: (s) => s === "scheduled" || s === "uploading" || s === "published" },
   { key: "rej", label: "보류", match: (s) => s === "rejected" },
   { key: "all", label: "전체", match: () => true },
-  { key: "topics", label: "➕ 새 영상·주제", special: true, match: () => false },
+  { key: "topics", label: "➕ 바로 만들기", special: true, match: () => false },
 ];
-let items = [], tab = "todo", repo = "", pollTimer = null;
+let items = [], tab = "todo", repo = "", pollTimer = null, ideas = [], ideaFilter = "proposed", suggesting = false;
 const $ = (s) => document.querySelector(s);
 const app = $("#app");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -179,7 +202,8 @@ function showLogin(err = "") {
 
 function renderTabs() {
   $("#tabs").innerHTML = TABS.map((t) => {
-    const n = t.special ? "" : `<span class="n">${items.filter((x) => t.match(x.status)).length}</span>`;
+    const cnt = t.key === "ideas" ? ideas.filter((x) => x.status === "proposed").length : t.special ? null : items.filter((x) => t.match(x.status)).length;
+    const n = cnt == null || (t.special && !cnt) ? "" : `<span class="n">${cnt}</span>`;
     return `<button class="tab" data-k="${t.key}" aria-pressed="${t.key === tab}">${t.label}${n}</button>`;
   }).join("");
   $("#tabs").querySelectorAll(".tab").forEach((b) => (b.onclick = () => { tab = b.dataset.k; location.hash = ""; renderList(); }));
@@ -206,6 +230,7 @@ function badge(it) { const s = STATUS[it.status] || { label: it.status, cls: "s-
 function renderList() {
   $("#hdr").hidden = false; renderTabs();
   if (tab === "topics") return renderTopics();
+  if (tab === "ideas") return renderIdeas();
   const t = TABS.find((x) => x.key === tab);
   const list = items.filter((x) => t.match(x.status));
   if (!list.length) {
@@ -356,6 +381,73 @@ async function renderTopics() {
   };
 }
 
+
+// ---------------- 주제 고르기 (AI 후보 → 확정/빼기)
+const IDEA_F = [["proposed", "후보"], ["approved", "제작 확정"], ["made", "제작됨"], ["rejected", "뺀 것"]];
+async function loadIdeas() { try { const d = await api("topics"); ideas = d.items || []; suggesting = !!d.suggesting; } catch (e) {} }
+
+function ideaCard(t, rank) {
+  const sc = t.score == null ? null : Math.max(0, Math.min(100, +t.score));
+  const btns = t.status === "proposed"
+    ? `<div class="pk"><button class="yes" data-a="approve" data-id="${esc(t.id)}">👍 이걸로 만들자</button><button data-a="reject" data-id="${esc(t.id)}">👎 빼기</button></div>`
+    : t.status === "approved"
+    ? `<div class="pk"><button data-a="reset" data-id="${esc(t.id)}">↩ 확정 취소</button><button data-a="reject" data-id="${esc(t.id)}">👎 빼기</button></div>`
+    : t.status === "rejected" ? `<div class="pk"><button data-a="reset" data-id="${esc(t.id)}">↩ 후보로 되살리기</button></div>` : "";
+  const chip = t.status === "approved" ? `<span class="st-chip ok">제작 확정 · 순서 ${rank}</span>` : t.status === "made" ? `<span class="st-chip ok">영상 만듦</span>` : t.by === "me" ? `<span class="st-chip">직접 추가</span>` : "";
+  return `<article class="tp ${esc(t.status)}">
+    <div class="tp-top"><span class="rk">${t.status === "proposed" ? rank : "•"}</span><div style="flex:1"><div class="tt">${esc(t.title)}</div>${chip ? `<div style="margin-top:6px">${chip}</div>` : ""}</div></div>
+    ${sc != null ? `<div class="score">터질 확률 ${sc}<span class="bar"><i style="width:${sc}%"></i></span></div>` : ""}
+    ${t.why ? `<div class="why">${esc(t.why)}</div>` : ""}
+    ${btns}</article>`;
+}
+
+async function renderIdeas() {
+  if (!renderIdeas.loaded) { app.innerHTML = `<div class="msg">주제 후보 불러오는 중…</div>`; await loadIdeas(); renderIdeas.loaded = true; renderTabs(); }
+  const by = (st) => ideas.filter((t) => t.status === st);
+  let list = by(ideaFilter);
+  list = ideaFilter === "proposed" ? list.sort((a, b) => (b.score ?? -1) - (a.score ?? -1))
+    : ideaFilter === "approved" ? list.sort((a, b) => String(a.decided_at).localeCompare(String(b.decided_at)))
+    : list.sort((a, b) => String(b.decided_at || b.created_at).localeCompare(String(a.decided_at || a.created_at)));
+  const empty = {
+    proposed: suggesting ? "⏳ 새 후보를 고르는 중이에요. 1~2분 뒤 새로고침해 주세요." : "후보가 비었어요. 아래 '후보 더 받기'를 누르거나, 내일 아침 8시에 새로 채워져요.",
+    approved: "아직 확정한 주제가 없어요. '후보'에서 👍를 눌러 주세요. 확정한 순서대로 만들어요.",
+    made: "아직 이 화면에서 확정해서 만든 영상이 없어요.",
+    rejected: "뺀 주제가 없어요.",
+  }[ideaFilter];
+  app.innerHTML = `
+    <p class="meta" style="margin:0 0 10px">매일 아침 8시에 AI가 후보를 채워요. 👍 확정한 주제만 영상으로 만들고, 👎 뺀 주제는 다음 후보 고를 때 참고해요.</p>
+    <nav class="seg" aria-label="주제 거르기">${IDEA_F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${ideaFilter === k}">${l} ${by(k).length}</button>`).join("")}</nav>
+    ${list.length ? list.map((t, i) => ideaCard(t, i + 1)).join("") : `<div class="empty"><span class="big">💡</span>${empty}</div>`}
+    <section class="box"><h3>🔄 후보 더 받기</h3>
+      <label class="f" for="ih">원하는 방향 (선택)</label>
+      <div class="row2"><input class="txt" id="ih" maxlength="200" placeholder="예: 겨울, 바다, 우주"><button class="primary" id="more" ${suggesting ? "disabled" : ""}>${suggesting ? "고르는 중…" : "받기"}</button></div>
+      <p class="hint">후보가 10개가 될 때까지 채워요. 1~2분 걸려요.</p></section>
+    <section class="box"><h3>✍️ 내 주제 직접 넣기</h3>
+      <div class="row2"><input class="txt" id="mine" maxlength="80" placeholder="예: 번개 맞은 사람 몸에 생기는 무늬"><button class="primary" id="add">넣기</button></div>
+      <p class="hint">직접 넣은 주제는 바로 '제작 확정'으로 들어가요.</p></section>`;
+  app.querySelectorAll(".seg button").forEach((b) => (b.onclick = () => { ideaFilter = b.dataset.f; renderIdeas(); }));
+  app.querySelectorAll("[data-a]").forEach((b) => (b.onclick = async () => {
+    b.disabled = true;
+    try {
+      const d = await api("topic", { id: b.dataset.id, action: b.dataset.a });
+      const i = ideas.findIndex((x) => x.id === d.item.id); if (i >= 0) ideas[i] = d.item;
+      toast({ approve: "확정했어요! 확정한 순서대로 만들어요.", reject: "뺐어요. 다음 후보 고를 때 참고할게요.", reset: "되돌렸어요." }[b.dataset.a]);
+      renderTabs(); renderIdeas();
+    } catch (e) { toast(e.message); b.disabled = false; }
+  }));
+  $("#more").onclick = async () => {
+    $("#more").disabled = true;
+    try { await api("topics-more", { hint: $("#ih").value.trim() }); suggesting = true; toast("후보를 고르기 시작했어요. 1~2분 뒤 새로고침해 주세요."); renderIdeas(); }
+    catch (e) { toast(e.message); $("#more").disabled = false; }
+  };
+  $("#add").onclick = async () => {
+    const title = $("#mine").value.trim(); if (!title) return;
+    $("#add").disabled = true;
+    try { const d = await api("topic-add", { title }); ideas.push(d.item); ideaFilter = "approved"; toast("넣었어요. 제작 확정 목록에 들어갔어요."); renderTabs(); renderIdeas(); }
+    catch (e) { toast(e.message); $("#add").disabled = false; }
+  };
+}
+
 function route() {
   const m = /#v=(short-\d{8}-\d{4})/.exec(location.hash);
   if (m) renderDetail(m[1]); else renderList();
@@ -386,8 +478,8 @@ function startPoll(force) {
 }
 
 window.addEventListener("hashchange", route);
-$("#refresh").onclick = async () => { $("#refresh").textContent = "…"; if (await load()) route(); $("#refresh").textContent = "새로고침"; };
-(async () => { if (await load()) route(); })();
+$("#refresh").onclick = async () => { $("#refresh").textContent = "…"; await loadIdeas(); if (await load()) route(); $("#refresh").textContent = "새로고침"; };
+(async () => { if (await load()) { route(); await loadIdeas(); renderIdeas.loaded = true; if (!location.hash) renderTabs(); if (tab === "ideas" && !location.hash) renderIdeas(); } })();
 </script>
 </body>
 </html>

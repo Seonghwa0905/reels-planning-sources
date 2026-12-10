@@ -8,6 +8,9 @@
 const CATALOG = "03-자동화/shorts-studio/auto/videos.json";
 const WORKFLOW = "upload.yml";
 const MAKE_WORKFLOW = "daily-short.yml";
+const TOPICS = "03-자동화/shorts-studio/auto/topics.json";
+const TOPIC_WORKFLOW = "topics.yml";
+const TOPIC_RE = /^t-\d{8}-\d{4,6}-\d{1,2}$/;
 const SESSION_DAYS = 30;
 const TAG_RE = /^short-\d{8}-\d{4}$/;
 
@@ -158,6 +161,80 @@ async function deleteRelease(env, tag) {
   await gh(env, `/repos/${repo(env)}/git/refs/tags/${encodeURIComponent(tag)}`, { method: "DELETE" });
 }
 
+// ---------------------------------------------------------------- 주제 후보 (topics.json)
+
+const topicsUrl = (env) =>
+  `https://api.github.com/repos/${repo(env)}/contents/${TOPICS.split("/").map(encodeURIComponent).join("/")}`;
+
+async function readTopics(env) {
+  const r = await gh(env, `${topicsUrl(env)}?ref=${encodeURIComponent(branch(env))}`);
+  if (r.status === 404) return { items: [], sha: null };
+  if (!r.ok) throw new Error(`GitHub 읽기 실패 ${r.status}`);
+  const d = await r.json();
+  return { items: JSON.parse(b64decode(d.content) || "[]"), sha: d.sha };
+}
+
+// topics.json 을 고쳐서 저장. change(items)가 결과를 돌려줌. 동시 저장이면 최대 3번 다시 시도.
+async function editTopics(env, change, message) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { items, sha } = await readTopics(env);
+    const result = change(items);
+    const body = { message, branch: branch(env), content: b64encode(JSON.stringify(items, null, 1)),
+      committer: { name: "shorts-review-site", email: "41898282+github-actions[bot]@users.noreply.github.com" } };
+    if (sha) body.sha = sha;
+    const r = await gh(env, topicsUrl(env), { method: "PUT", body: JSON.stringify(body) });
+    if (r.ok) return result;
+    if (r.status !== 409 && r.status !== 422) throw new Error(`GitHub 저장 실패 ${r.status}`);
+  }
+  throw new Error("저장이 겹쳤어요. 잠시 뒤 다시 눌러 주세요.");
+}
+
+const nowKst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16) + "+09:00";
+
+async function topicApi(env, path, request) {
+  if (path === "topics") {
+    const { items } = await readTopics(env);
+    const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${TOPIC_WORKFLOW}/runs?per_page=3`);
+    const runs = r.ok ? (await r.json()).workflow_runs || [] : [];
+    return json({ items, suggesting: runs.some((x) => x.status !== "completed") });
+  }
+  const body = await request.json().catch(() => ({}));
+  if (path === "topic") {
+    const { id, action } = body;
+    const to = { approve: "approved", reject: "rejected", reset: "proposed" }[action];
+    if (!TOPIC_RE.test(id || "") || !to) return json({ error: "요청이 이상해요." }, 400);
+    const it = await editTopics(env, (items) => {
+      const t = items.find((x) => x.id === id);
+      if (!t) throw new Error("목록에 없는 주제예요.");
+      if (t.status === "made") throw new Error("이미 영상으로 만든 주제예요.");
+      t.status = to; t.decided_at = nowKst();
+      return t;
+    }, `주제 ${{ approved: "확정", rejected: "빼기", proposed: "되돌리기" }[to]}: ${id}`);
+    return json({ item: it });
+  }
+  if (path === "topic-add") {
+    const title = String(body.title || "").trim().slice(0, 80);
+    if (title.length < 4) return json({ error: "주제를 조금 더 길게 적어 주세요." }, 400);
+    const it = await editTopics(env, (items) => {
+      if (items.some((x) => x.title === title)) throw new Error("이미 있는 주제예요.");
+      const k = nowKst(), id = `t-${k.slice(0, 10).replace(/-/g, "")}-${k.slice(11, 16).replace(":", "")}${String(Date.now() % 100).padStart(2, "0")}-0`;
+      const t = { id, title, why: "직접 추가한 주제", score: null, status: "approved", by: "me", created_at: k, decided_at: k };
+      items.push(t);
+      return t;
+    }, `주제 직접 추가: ${title}`);
+    return json({ item: it });
+  }
+  if (path === "topics-more") {
+    const r = await gh(env, `/repos/${repo(env)}/actions/workflows/${TOPIC_WORKFLOW}/dispatches`, {
+      method: "POST",
+      body: JSON.stringify({ ref: branch(env), inputs: { hint: String(body.hint || "").slice(0, 200) } }),
+    });
+    if (!r.ok) return json({ error: `후보를 부르지 못했어요 (${r.status}).` }, 502);
+    return json({ ok: true });
+  }
+  return null;
+}
+
 // ---------------------------------------------------------------- 영상 파일 (Releases)
 
 async function fileRedirect(env, request, tag, name) {
@@ -270,6 +347,11 @@ export async function onRequest({ request, env, params }) {
       });
       if (!r.ok) return json({ error: `제작을 시작하지 못했어요 (${r.status}). 토큰의 Actions 권한을 확인해 주세요.` }, 502);
       return json({ ok: true });
+    }
+
+    if ((path === "topics" && method === "GET") || (["topic", "topic-add", "topics-more"].includes(path) && method === "POST")) {
+      const res = await topicApi(env, path, request);
+      if (res) return res;
     }
 
     if (path === "schedule" && method === "POST") return await schedule(env, await request.json());

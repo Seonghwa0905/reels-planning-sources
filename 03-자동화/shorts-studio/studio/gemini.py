@@ -358,3 +358,42 @@ def review_script(script: dict) -> dict:
     except Exception as e:
         print(f"[검토] 실패, 원래 대본 사용: {e}")
     return script
+
+
+def score_topics(topics: list[str], liked: list[str], disliked: list[str]) -> list[dict]:
+    """후보 주제마다 점수(0~100)와 '왜 터질지' 한 줄을 붙여 좋은 순서로 돌려줌. 틀린 전제·사소한 건 빠짐."""
+    if not topics:
+        return []
+    prompt = (
+        "당신은 유튜브 쇼츠 채널 '너무 궁금해'의 편집장입니다. 아래 후보 주제를 하나씩 평가하세요.\n"
+        "좋은 주제: 누구나 아는 소재인데 답에 목숨·돈·충격·극한·반전이 걸려 있어 '헐' 하고 친구한테 말하고 싶은 것. "
+        "제목은 '극한 상황 + 말이 안 되는 행동'처럼 자극적이되 사실이어야 함.\n"
+        "버릴 주제(결과에서 빼기): 사소한 생활 공감, 낯선 시설·업계 속사정, '~하면 안 되는 이유' 잔소리형, 전제가 사실이 아닌 것, 확실한 답이 없는 것, 다 아는 얘기.\n"
+        + ("채널 주인이 좋다고 확정한 주제(이런 결을 높게):\n" + "\n".join(f"  - {t}" for t in liked[-20:]) + "\n" if liked else "")
+        + ("채널 주인이 뺀 주제(이런 결은 낮게):\n" + "\n".join(f"  - {t}" for t in disliked[-20:]) + "\n" if disliked else "")
+        + "각 주제에 대해 title(필요하면 자연스럽게 다듬은 제목), score(0~100, 조회수 터질 가능성), why(왜 터질지 쉬운 말 한 문장, 40자 안팎)를 주세요.\n\n"
+        + "\n".join(f"- {t}" for t in topics)
+    )
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseSchema": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {"title": {"type": "STRING"}, "score": {"type": "INTEGER"}, "why": {"type": "STRING"}},
+                    "required": ["title", "score", "why"],
+                },
+            },
+            "temperature": 0.3,
+        },
+    }
+    _, data = _call_with_retry(config.text_models(), body)
+    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+    out = []
+    for x in json.loads(text):
+        t = str(x.get("title", "")).strip()
+        if t:
+            out.append({"title": t, "score": max(0, min(100, int(x.get("score") or 0))), "why": str(x.get("why", "")).strip()})
+    return sorted(out, key=lambda x: -x["score"])

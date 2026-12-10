@@ -1,0 +1,45 @@
+name: 주제 후보 올리기 (사이트에서 확정)
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 매일 오전 8시 (한국 시간)
+  workflow_dispatch:
+    inputs:
+      hint:
+        description: "원하는 방향 (선택)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: topics-write
+  cancel-in-progress: false
+
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: 03-자동화/shorts-studio
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: 후보 채우기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOPIC_TARGET: ${{ vars.TOPIC_TARGET || '10' }}
+          TOPIC_HINT: ${{ github.event.inputs.hint }}
+        run: python -m studio.topics propose
+      - name: 저장
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add auto/topics.json
+          git commit -m "주제 후보 추가" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
