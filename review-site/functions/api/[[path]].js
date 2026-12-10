@@ -280,8 +280,9 @@ export async function onRequest({ request, env, params }) {
       const { items } = await readCatalog(env);
       const it = items.find((x) => x.id === id);
       const stuck = it && it.status === "uploading" && Date.now() - new Date(it.requested_at || 0) > 30 * 60e3;
-      if (it && (it.status === "scheduled" || it.status === "published" || (it.status === "uploading" && !stuck))) {
-        return json({ error: "예약됐거나 올리는 중인 영상은 지울 수 없어요. 유튜브 스튜디오에서 먼저 지워 주세요." }, 400);
+      // 예약·공개된 영상도 지울 수 있음 (사이트 목록과 보관 파일만 지움, 유튜브 영상은 그대로)
+      if (it && it.status === "uploading" && !stuck) {
+        return json({ error: "지금 유튜브에 올리는 중이라 잠깐만 기다렸다가 지워 주세요." }, 400);
       }
       await deleteRelease(env, id);
       await removeEntry(env, id);

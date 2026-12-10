@@ -186,13 +186,16 @@ function renderTabs() {
 }
 
 function canDelete(it) {
-  if (it.status === "scheduled" || it.status === "published") return false;
   if (it.status === "uploading") return Date.now() - new Date(it.requested_at || 0) > 30 * 60e3; // 30분 넘게 멈춘 업로드
   return true;
 }
 
 async function deleteItem(it, btn) {
-  if (!confirm(`"${it.title || it.topic}"\n\n이 영상을 완전히 지울까요? 영상 파일도 함께 지워지고 되돌릴 수 없어요.`)) return false;
+  const onYt = it.youtube_id && (it.status === "scheduled" || it.status === "published");
+  const msg = onYt
+    ? `"${it.title || it.topic}"\n\n사이트 목록에서 지울까요? 유튜브에 올라간 영상은 여기서 지워지지 않아요. 유튜브 스튜디오에서 이미 지웠다면 그대로 지우면 돼요.`
+    : `"${it.title || it.topic}"\n\n이 영상을 완전히 지울까요? 영상 파일도 함께 지워지고 되돌릴 수 없어요.`;
+  if (!confirm(msg)) return false;
   if (btn) btn.disabled = true;
   try { await api("delete", { id: it.id }); items = items.filter((x) => x.id !== it.id); toast("삭제했어요."); return true; }
   catch (e) { toast(e.message); if (btn) btn.disabled = false; return false; }
