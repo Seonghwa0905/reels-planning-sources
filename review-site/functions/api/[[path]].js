@@ -160,7 +160,7 @@ async function deleteRelease(env, tag) {
 
 // ---------------------------------------------------------------- 영상 파일 (Releases)
 
-async function fileRedirect(env, tag, name) {
+async function fileRedirect(env, request, tag, name) {
   const r = await gh(env, `/repos/${repo(env)}/releases/tags/${encodeURIComponent(tag)}`);
   if (!r.ok) return new Response("영상 파일을 찾지 못했어요.", { status: 404 });
   const asset = (await r.json()).assets.find((a) => a.name === name);
@@ -168,9 +168,25 @@ async function fileRedirect(env, tag, name) {
   const a = await gh(env, asset.url, { headers: { accept: "application/octet-stream" }, redirect: "manual" });
   const loc = a.headers.get("location");
   if (!loc) return new Response(`파일 주소를 받지 못했어요 (${a.status})`, { status: 502 });
-  // GitHub가 주는 임시 주소(몇 분짜리)로 보냄. 비밀 토큰은 노출되지 않음.
-  return new Response(null, { status: 302, headers: { location: loc, "cache-control": "private, max-age=120" } });
+  // GitHub 임시 주소는 "다운로드 파일(application/octet-stream)"로 내려줘서 아이폰 사파리가 재생을 못 함.
+  // → 사이트가 대신 받아서 올바른 형식(video/mp4)과 구간 요청(Range)을 그대로 넘겨줌.
+  const range = request.headers.get("range");
+  const up = await fetch(loc, { headers: range ? { range } : {} });
+  if (!up.ok && up.status !== 206) return new Response(`파일을 받지 못했어요 (${up.status})`, { status: 502 });
+  const h = new Headers({
+    "content-type": TYPES[name.split(".").pop()] || "application/octet-stream",
+    "accept-ranges": "bytes",
+    "cache-control": "private, max-age=300",
+    "content-disposition": "inline",
+  });
+  for (const k of ["content-length", "content-range", "etag", "last-modified"]) {
+    const v = up.headers.get(k);
+    if (v) h.set(k, v);
+  }
+  return new Response(up.body, { status: up.status, headers: h });
 }
+
+const TYPES = { mp4: "video/mp4", jpg: "image/jpeg", png: "image/png" };
 
 // ---------------------------------------------------------------- 예약
 
@@ -225,7 +241,7 @@ export async function onRequest({ request, env, params }) {
     }
 
     let m = path.match(/^file\/(short-\d{8}-\d{4})\/(final\.mp4|thumbnail\.jpg|scene\d{1,2}\.jpg)$/);
-    if (m && method === "GET") return await fileRedirect(env, m[1], m[2]);
+    if (m && method === "GET") return await fileRedirect(env, request, m[1], m[2]);
 
     // 지금 제작 중인 영상이 있는지 (자동 제작 작업 상태)
     if (path === "making" && method === "GET") {
