@@ -171,6 +171,44 @@ const KST = 9 * 3600e3;
 function kstParts(d) { const k = new Date(d.getTime() + KST); return { y: k.getUTCFullYear(), m: k.getUTCMonth(), d: k.getUTCDate(), h: k.getUTCHours(), mi: k.getUTCMinutes() }; }
 function kstInput(d) { const p = kstParts(d), z = (n) => String(n).padStart(2, "0"); return `${p.y}-${z(p.m + 1)}-${z(p.d)}T${z(p.h)}:${z(p.mi)}`; }
 function kstAt(dayOffset, hour) { const p = kstParts(new Date()); return new Date(Date.UTC(p.y, p.m, p.d + dayOffset, hour) - KST); }
+// 유튜브 하루 업로드 한도 (업로드 1번 1,600 유닛 / 하루 10,000)
+const DAILY_LIMIT = 5;
+function requestedToday() {
+  const day = (d) => new Date(new Date(d).getTime() + KST).toISOString().slice(0, 10);
+  const today = day(Date.now());
+  return items.filter((x) => x.requested_at && day(x.requested_at) === today).length;
+}
+async function bulkSchedule(list) {
+  if (!list.length) return;
+  const plan = [];
+  for (const it of list) { const t = nextSlot(it.id); plan.push([it, t, it.publish_at]); Object.assign(it, { status: "uploading", publish_at: t.toISOString() }); }
+  plan.forEach(([it, , was]) => { it.status = "ready"; it.publish_at = was; });
+  const txt = plan.map(([it, t]) => `· ${fmtKst(t.toISOString())}  ${it.title}`).join("\n");
+  if (!confirm(`이렇게 예약할까요?\n\n${txt}`)) return;
+  const b = $("#bulk"); if (b) { b.disabled = true; b.textContent = "예약 요청 중…"; }
+  let ok = 0;
+  for (const [it, t] of plan) {
+    try {
+      const iso = kstInput(t) + "+09:00";
+      await api("schedule", { id: it.id, publish_at: iso });
+      Object.assign(it, { status: "uploading", publish_at: iso, error: "", requested_at: new Date().toISOString() }); ok++;
+    } catch (e) { toast(`"${it.title}" 예약 실패: ${e.message}`); break; }
+  }
+  toast(`${ok}개 예약을 요청했어요. 하나씩 올라가서 다 끝나려면 10~20분 걸려요.`);
+  startPoll(true); renderList();
+}
+
+// 하루 두 번(낮 12시·저녁 7시) 중 아직 예약 안 된 가장 가까운 시간
+const SLOT_HOURS = [12, 19];
+function nextSlot(selfId) {
+  const taken = items.filter((x) => x.id !== selfId && (x.status === "scheduled" || x.status === "uploading") && x.publish_at).map((x) => new Date(x.publish_at).getTime());
+  for (let d = 0; d < 120; d++) for (const h of SLOT_HOURS) {
+    const t = kstAt(d, h);
+    if (t - Date.now() < 20 * 60e3) continue;
+    if (!taken.some((x) => Math.abs(x - t) < 30 * 60e3)) return t;
+  }
+  return kstAt(1, 12);
+}
 function inputToIso(v) { return v ? v.slice(0, 16) + "+09:00" : ""; }
 function fmtKst(iso) {
   if (!iso) return "";
@@ -237,7 +275,14 @@ function renderList() {
     app.innerHTML = `<div class="empty"><span class="big">${tab === "todo" ? "🎉" : "📭"}</span>${tab === "todo" ? "검토할 영상이 없어요.<br>매일 오전 9시에 새 영상이 자동으로 만들어져요.<br>지금 더 만들려면 '➕ 새 영상' 탭을 눌러요." : "여기엔 아직 영상이 없어요."}</div>`;
     return;
   }
-  app.innerHTML = `<div class="grid">${list.map((it) => `
+  const ready = items.filter((x) => x.status === "ready").sort((a, b) => a.id.localeCompare(b.id));
+  const left = Math.max(0, DAILY_LIMIT - requestedToday());
+  const bulk = tab === "todo" && ready.length ? `<section class="box" style="margin:0 0 14px">
+      <h3>📅 예약 한 번에 채우기</h3>
+      <p class="meta" style="margin:0">검토 대기 영상을 오래된 것부터 다음 빈 시간(낮 12시·저녁 7시)에 차례로 예약해요. 유튜브 한도 때문에 하루에 ${DAILY_LIMIT}개까지 돼요. ${left ? `오늘은 ${left}개 더 할 수 있어요.` : "오늘 한도를 다 썼어요. 내일 다시 눌러 주세요."}</p>
+      <button class="primary" id="bulk" ${left ? "" : "disabled"}>${Math.min(left, ready.length)}개 자동 예약하기</button>
+    </section>` : "";
+  app.innerHTML = bulk + `<div class="grid">${list.map((it) => `
     <div class="card">
       <button class="open" data-id="${esc(it.id)}" aria-label="${esc(it.title || it.topic)} 열기">
         <div class="thumb" style="background-image:url('/api/file/${esc(it.id)}/thumbnail.jpg')">${badge(it)}${it.duration ? `<span class="dur">${Math.round(it.duration)}초</span>` : ""}</div>
@@ -248,6 +293,7 @@ function renderList() {
       </button>
       ${canDelete(it) ? `<button class="del" data-del="${esc(it.id)}" aria-label="삭제">🗑</button>` : ""}
     </div>`).join("")}</div>`;
+  if ($("#bulk")) $("#bulk").onclick = () => bulkSchedule(ready.slice(0, Math.min(left, ready.length)));
   app.querySelectorAll(".open").forEach((c) => (c.onclick = () => (location.hash = "#v=" + c.dataset.id)));
   app.querySelectorAll(".del").forEach((b) => (b.onclick = async (e) => {
     e.stopPropagation();
@@ -270,7 +316,8 @@ function renderDetail(id) {
     </li>`;
   }).join("");
   const tags = (it.hashtags || []).map((h) => (h.startsWith("#") ? h : "#" + h)).join(" ");
-  const def = it.publish_at && new Date(it.publish_at) > new Date(Date.now() + 20 * 60e3) ? new Date(it.publish_at) : (new Date() < kstAt(0, 15) ? kstAt(0, 18) : kstAt(1, 18));
+  const slot = nextSlot(it.id);
+  const def = it.publish_at && new Date(it.publish_at) > new Date(Date.now() + 20 * 60e3) && it.status !== "ready" ? new Date(it.publish_at) : slot;
 
   let state = "";
   if (it.status === "scheduled") state = `<div class="notice ok">✅ ${esc(fmtKst(it.publish_at))}에 공개되도록 예약돼 있어요.${it.youtube_id ? ` <a href="https://studio.youtube.com/video/${esc(it.youtube_id)}/edit" target="_blank" rel="noopener">유튜브 스튜디오에서 보기</a>` : ""}</div>`;
@@ -290,11 +337,13 @@ function renderDetail(id) {
 
     ${canSchedule ? `<section class="box" aria-labelledby="sh">
       <h3 id="sh">📅 유튜브에 올리기</h3>
+      <p class="meta" style="margin:-4px 0 8px">유튜브 하루 업로드 한도 때문에 하루에 5개까지만 예약해 주세요. 넘치면 다음 날 다시 눌러요.</p>
       <div class="chips">
-        <button class="chip" data-d="0" data-h="18">오늘 오후 6시</button>
+        <button class="chip" data-t="${slot.getTime()}" style="border-color:var(--accent)">⏭ 다음 빈 시간 · ${esc(fmtKst(slot.toISOString()))}</button>
+        <button class="chip" data-d="0" data-h="12">오늘 낮 12시</button>
+        <button class="chip" data-d="0" data-h="19">오늘 저녁 7시</button>
         <button class="chip" data-d="1" data-h="12">내일 낮 12시</button>
-        <button class="chip" data-d="1" data-h="18">내일 오후 6시</button>
-        <button class="chip" data-d="2" data-h="18">모레 오후 6시</button>
+        <button class="chip" data-d="1" data-h="19">내일 저녁 7시</button>
       </div>
       <label class="f" for="when">공개 시각 (한국 시간)</label>
       <input type="datetime-local" id="when" value="${kstInput(def)}" step="300">
@@ -319,10 +368,11 @@ function renderDetail(id) {
     const t = new Date(inputToIso(when.value));
     if (!when.value || isNaN(t)) { hint.textContent = "날짜와 시간을 골라 주세요."; hint.className = "hint err"; go.disabled = true; return false; }
     if (t - Date.now() < 15 * 60e3) { hint.textContent = "지금부터 15분 뒤 이후로 골라 주세요."; hint.className = "hint err"; go.disabled = true; return false; }
-    hint.textContent = fmtKst(t.toISOString()) + "에 공개돼요."; hint.className = "hint"; go.disabled = false; return true;
+    const clash = items.find((x) => x.id !== it.id && (x.status === "scheduled" || x.status === "uploading") && Math.abs(new Date(x.publish_at) - t) < 30 * 60e3);
+    hint.textContent = fmtKst(t.toISOString()) + "에 공개돼요." + (clash ? ` ⚠️ 이 시간엔 "${clash.title}"도 예약돼 있어요.` : ""); hint.className = "hint"; go.disabled = false; return true;
   };
   when.oninput = check; check();
-  app.querySelectorAll(".chip").forEach((c) => (c.onclick = () => { when.value = kstInput(kstAt(+c.dataset.d, +c.dataset.h)); check(); }));
+  app.querySelectorAll(".chip").forEach((c) => (c.onclick = () => { when.value = kstInput(c.dataset.t ? new Date(+c.dataset.t) : kstAt(+c.dataset.d, +c.dataset.h)); check(); }));
 
   go.onclick = async () => {
     if (!check()) return;

@@ -11,7 +11,13 @@ from . import youtube
 from .auto import HISTORY
 
 
+RESULT = Path("/tmp/upload_result.json")  # 바뀐 내용만 따로 적어 둠 → 저장할 때 최신 목록에 다시 적용
+
+
 def set_entry(vid: str, **fields) -> dict:
+    done = json.loads(RESULT.read_text(encoding="utf-8")) if RESULT.exists() else {}
+    done.setdefault(vid, {}).update(fields)
+    RESULT.write_text(json.dumps(done, ensure_ascii=False), encoding="utf-8")
     items = json.loads(HISTORY.read_text(encoding="utf-8"))
     for it in items:
         if it["id"] == vid:
@@ -21,7 +27,22 @@ def set_entry(vid: str, **fields) -> dict:
     raise SystemExit(f"목록에 없는 영상: {vid}")
 
 
+def apply_result() -> int:
+    """최신 videos.json 에 이번 업로드 결과만 덮어씀 (여러 업로드가 동시에 끝나도 서로 안 지움)."""
+    if not RESULT.exists():
+        return 0
+    items = json.loads(HISTORY.read_text(encoding="utf-8"))
+    for vid, fields in json.loads(RESULT.read_text(encoding="utf-8")).items():
+        for it in items:
+            if it["id"] == vid:
+                it.update(fields)
+    HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
 def main() -> int:
+    if sys.argv[1] == "apply":
+        return apply_result()
     vid, when, path = sys.argv[1], sys.argv[2], Path(sys.argv[3])
     items = json.loads(HISTORY.read_text(encoding="utf-8"))
     it = next((x for x in items if x["id"] == vid), None)
