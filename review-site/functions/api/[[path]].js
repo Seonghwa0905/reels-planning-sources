@@ -279,7 +279,8 @@ export async function onRequest({ request, env, params }) {
       if (!TAG_RE.test(id || "")) return json({ error: "영상 ID가 이상해요." }, 400);
       const { items } = await readCatalog(env);
       const it = items.find((x) => x.id === id);
-      if (it && (it.status === "scheduled" || it.status === "uploading")) {
+      const stuck = it && it.status === "uploading" && Date.now() - new Date(it.requested_at || 0) > 30 * 60e3;
+      if (it && (it.status === "scheduled" || it.status === "published" || (it.status === "uploading" && !stuck))) {
         return json({ error: "예약됐거나 올리는 중인 영상은 지울 수 없어요. 유튜브 스튜디오에서 먼저 지워 주세요." }, 400);
       }
       await deleteRelease(env, id);
