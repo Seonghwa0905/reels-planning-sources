@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# 한 번에 하나만 돌게 줄 세우기 (앞 작업이 끝난 뒤 남은 편만 다시 계산)
+concurrency:
+  group: make-3d
+  cancel-in-progress: false
+
 jobs:
   plan:
     runs-on: ubuntu-latest
