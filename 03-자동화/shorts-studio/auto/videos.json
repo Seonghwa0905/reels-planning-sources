@@ -2567,5 +2567,1006 @@
     "publish_at": "",
     "youtube_id": "",
     "error": ""
+  },
+  {
+    "id": "short-20261210-1801",
+    "date": "2026-12-10T18:01+09:00",
+    "topic": "쥐는 정말 치즈를 좋아할까?",
+    "series": "고양이 3D",
+    "title": "쥐는 정말 치즈를 좋아할까?",
+    "description": "만화 속 쥐는 늘 치즈! 그런데 진짜 쥐는 곡식, 과일, 땅콩버터를 훨씬 좋아해요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#쥐 #동물 #상식 #쇼츠",
+    "hashtags": [
+      "쥐",
+      "동물",
+      "상식",
+      "쇼츠"
+    ],
+    "tags": [
+      "쥐 치즈",
+      "쥐 좋아하는 음식",
+      "쥐덫 미끼",
+      "동물 상식",
+      "만화 속 오해",
+      "과학 상식",
+      "알쓸신잡",
+      "쥐",
+      "동물",
+      "상식",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "만화 속 쥐는 늘 치즈를 들고 있죠. 진짜 쥐도 치즈를 좋아할까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "정답은, 별로 안 좋아해요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "헐, 그럼 그동안 만화가 거짓말한 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "쥐가 진짜 좋아하는 건 곡식이랑 달콤한 과일이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "특히 땅콩버터 같은 고소하고 단 음식에 환장하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "치즈처럼 냄새 강한 음식은 오히려 피하는 쥐도 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그럼 치즈 이야기는 어디서 왔을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "옛날엔 곡식은 꽁꽁 숨겨도, 치즈는 선반에 두고 숙성시켰거든요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "그래서 쥐가 치즈 근처에서 자주 들킨 거라는 설이 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "쥐덫엔 치즈 말고, 땅콩버터가 정답입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "2006 맨체스터 메트로폴리탄대 연구: 쥐는 곡물·단 음식 선호",
+      "치즈 연관은 과거 저장 방식 때문이라는 설(가설)",
+      "쥐덫 미끼로 땅콩버터 흔히 권장"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1802",
+    "date": "2026-12-10T18:02+09:00",
+    "topic": "콜라에 멘토스 넣으면 왜 분수가 솟을까?",
+    "series": "고양이 3D",
+    "title": "콜라에 멘토스를 넣으면 분수가 솟는 이유",
+    "description": "멘토스 표면의 작은 구멍마다 거품이 한꺼번에! 바닥까지 가라앉은 멘토스가 콜라를 통째로 밀어 올려요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#멘토스 #실험 #과학 #쇼츠",
+    "hashtags": [
+      "멘토스",
+      "실험",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "콜라 멘토스",
+      "멘토스 분수",
+      "이산화탄소",
+      "핵생성",
+      "과학 실험",
+      "과학 상식",
+      "알쓸신잡",
+      "멘토스",
+      "실험",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "콜라에 멘토스를 넣으면, 왜 분수처럼 펑 솟을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "몇 초 만에 몇 미터까지 치솟기도 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "콜라 속엔 이산화탄소가 녹아서 숨어 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "이 가스는 나올 구멍만 기다리고 있죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "멘토스 표면은 매끈해 보여도, 사실 울퉁불퉁 구멍투성이예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이 작은 구멍마다 거품이 한꺼번에 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "게다가 멘토스는 무거워서 바닥까지 쑥 가라앉죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 아래에서부터 거품이 밀어 올리는 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "맞아요, 바닥에서 생긴 거품이 콜라를 통째로 밀어내요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "그러니까 이 실험은 꼭 밖에서, 멀찍이 떨어져서!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "2008 연구: 멘토스 표면 미세 요철이 기포 핵생성 자리",
+      "멘토스 밀도 높아 빠르게 가라앉음",
+      "다이어트 콜라에서 더 크게 솟는 경향"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1803",
+    "date": "2026-12-10T18:03+09:00",
+    "topic": "자고 일어나면 키가 1cm 커진다?",
+    "series": "고양이 3D",
+    "title": "자고 일어나면 키가 1cm 커지는 이유",
+    "description": "척추뼈 사이 말랑한 디스크가 낮엔 눌리고 밤엔 다시 빵빵! 우주비행사는 최대 5cm까지 늘기도 해요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#키 #인체 #척추 #쇼츠",
+    "hashtags": [
+      "키",
+      "인체",
+      "척추",
+      "쇼츠"
+    ],
+    "tags": [
+      "아침 키",
+      "디스크",
+      "척추",
+      "우주비행사 키",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "키",
+      "인체",
+      "척추",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "아침에 키를 재면, 저녁보다 1센티미터쯤 더 커요.",
+        "on_screen_text": "+1cm",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "헐, 자는 동안 키가 크는 거야?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "비밀은 척추뼈 사이에 있는 말랑한 쿠션, 디스크예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "낮에 서 있으면 몸무게가 이 쿠션을 꾹꾹 눌러요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그래서 저녁이 되면 키가 살짝 줄어들죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "밤에 누워 있으면 누르는 힘이 사라져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그러면 쿠션이 물을 머금고 다시 빵빵해지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "우주비행사는 무중력 때문에 키가 5센티미터까지 늘기도 해요.",
+        "on_screen_text": "최대 +5cm",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "하지만 지구로 돌아오면 다시 원래대로 돌아와요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "그러니까 키는 꼭, 아침에 재세요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "하루 중 키 변화 약 1~2cm",
+      "추간판(디스크) 수분 변화가 원인",
+      "NASA: 무중력에서 키 최대 약 3% 증가"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1804",
+    "date": "2026-12-10T18:04+09:00",
+    "topic": "아이스크림 먹으면 왜 머리가 띵할까?",
+    "series": "고양이 3D",
+    "title": "아이스크림 먹으면 머리가 띵한 이유",
+    "description": "브레인 프리즈의 범인은 입천장 위 혈관! 띵할 땐 혀를 입천장에 꾹 대면 빨리 풀려요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#아이스크림 #뇌 #생활과학 #쇼츠",
+    "hashtags": [
+      "아이스크림",
+      "뇌",
+      "생활과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "브레인 프리즈",
+      "아이스크림 두통",
+      "혈관",
+      "생활 과학",
+      "여름 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "아이스크림",
+      "뇌",
+      "생활과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "아이스크림을 급하게 먹으면, 왜 머리가 띵할까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "이걸 '브레인 프리즈'라고 불러요.",
+        "on_screen_text": "브레인 프리즈",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "그런데 뇌가 진짜로 어는 건 아니에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "범인은 입천장 바로 위에 있는 혈관이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "찬 게 닿으면 혈관이 깜짝 놀라 확 좁아졌다가,",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "다시 확 넓어지면서 피가 몰려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "이 신호를 뇌가 '머리 아프다'로 착각하는 거죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 어떻게 해야 빨리 풀려?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "혀를 입천장에 꾹 대서 따뜻하게 데워 주면 돼요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "아이스크림은 천천히, 띵하면 혀로 꾹!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "접형구개신경절 관련 냉각 두통",
+      "혈관 급격 수축·확장 가설",
+      "혀로 입천장 데우기 권장 팁"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1805",
+    "date": "2026-12-10T18:05+09:00",
+    "topic": "문어는 심장이 3개, 피는 파란색?",
+    "series": "고양이 3D",
+    "title": "문어는 심장이 3개, 피는 파란색?",
+    "description": "둘 다 진짜! 아가미 전용 심장 2개, 온몸용 심장 1개. 피가 파란 건 구리(헤모시아닌) 때문이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#문어 #동물 #바다 #쇼츠",
+    "hashtags": [
+      "문어",
+      "동물",
+      "바다",
+      "쇼츠"
+    ],
+    "tags": [
+      "문어 심장",
+      "파란 피",
+      "헤모시아닌",
+      "바다 동물",
+      "동물 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "문어",
+      "동물",
+      "바다",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "문어는 심장이 세 개, 피는 파란색이라는데 진짜일까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "정답은, 둘 다 진짜예요!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "헐, 심장이 왜 세 개나 필요해?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "두 개는 아가미 전용 심장이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "아가미로 피를 보내서 산소를 듬뿍 싣게 하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "나머지 하나가 온몸으로 피를 보내는 메인 심장이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "피가 파란 건 구리가 들어 있어서예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "사람 피는 철이 들어 있어서 빨갛고요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "구리 피는 차갑고 산소가 적은 바다에서 산소를 잘 실어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "문어는 진짜로, 파란 피가 흐르는 심장 셋 부자입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "문어: 아가미 심장 2 + 체심장 1",
+      "혈색소 헤모시아닌(구리 기반) → 파란색",
+      "저온·저산소 환경에서 유리하다는 연구"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1806",
+    "date": "2026-12-10T18:06+09:00",
+    "topic": "나무늘보는 왜 그렇게 느릴까?",
+    "series": "고양이 3D",
+    "title": "나무늘보가 그렇게 느린 진짜 이유",
+    "description": "게으른 게 아니라 절약! 영양가 낮은 나뭇잎을 몇 주씩 소화하느라 에너지를 아끼는 거예요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#나무늘보 #동물 #절약 #쇼츠",
+    "hashtags": [
+      "나무늘보",
+      "동물",
+      "절약",
+      "쇼츠"
+    ],
+    "tags": [
+      "나무늘보",
+      "느린 동물",
+      "소화",
+      "대사율",
+      "동물 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "나무늘보",
+      "동물",
+      "절약",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "나무늘보는 왜 그렇게 느릴까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "1분에 고작 몇 미터밖에 못 가요.",
+        "on_screen_text": "느릿느릿",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "비밀은 먹는 음식에 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "나무늘보는 거의 나뭇잎만 먹어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "나뭇잎은 영양가가 낮고 소화도 엄청 느려요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "한 끼 소화하는 데 몇 주씩 걸리기도 하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 에너지를 아끼려고 최대한 천천히 움직이는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 게으른 게 아니라 절약하는 거였어?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "맞아요, 느린 덕분에 천적 눈에도 잘 안 띄어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "나무늘보는 게으른 게 아니라, 절약왕입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "나무늘보 주식은 나뭇잎",
+      "소화에 수일~수주 소요",
+      "포유류 중 매우 낮은 대사율",
+      "털에 조류가 자라 위장 효과"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1807",
+    "date": "2026-12-10T18:07+09:00",
+    "topic": "거울은 왜 좌우만 바꿔 보일까?",
+    "series": "고양이 3D",
+    "title": "거울은 왜 좌우만 바꿔 보일까?",
+    "description": "사실 거울이 바꾸는 건 앞과 뒤! 좌우가 바뀐 것 같은 건 우리 뇌의 착각이에요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#거울 #착시 #과학 #쇼츠",
+    "hashtags": [
+      "거울",
+      "착시",
+      "과학",
+      "쇼츠"
+    ],
+    "tags": [
+      "거울 좌우",
+      "거울 반전",
+      "빛 반사",
+      "착각",
+      "과학 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "거울",
+      "착시",
+      "과학",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "거울은 왜 좌우만 바꾸고, 위아래는 안 바꿀까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "오른손을 들면, 거울 속 나는 왼손을 든 것 같죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "그런데 사실 거울은 좌우를 바꾸지 않아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "헐, 그럼 뭘 바꾸는 건데?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "거울이 바꾸는 건 앞과 뒤예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "내 코가 앞을 보면, 거울 속 코는 나를 향하죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "우리가 거울 속 나를 뒤로 돈 사람처럼 생각해서 헷갈리는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "거울을 바닥에 놓고 보면, 이번엔 위아래가 뒤집혀 보이죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "결국 바뀐 건 앞뒤 하나, 나머지는 우리의 착각이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "거울은 거짓말을 안 해요. 헷갈린 건 우리 뇌입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "평면거울은 거울면에 수직인 축(앞뒤)을 반전",
+      "좌우 반전은 '돌아선 사람'으로 해석해서 생기는 인식",
+      "바닥 거울은 위아래 반전으로 보임"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1808",
+    "date": "2026-12-10T18:08+09:00",
+    "topic": "간지럼은 왜 스스로 못 태울까?",
+    "series": "고양이 3D",
+    "title": "간지럼을 스스로 못 태우는 이유",
+    "description": "뇌가 내 손의 움직임을 미리 예측해서 느낌을 줄여요. 간지럼의 핵심은 깜짝 놀람!\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#간지럼 #뇌과학 #인체 #쇼츠",
+    "hashtags": [
+      "간지럼",
+      "뇌과학",
+      "인체",
+      "쇼츠"
+    ],
+    "tags": [
+      "간지럼",
+      "예측",
+      "소뇌",
+      "뇌과학",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "간지럼",
+      "뇌과학",
+      "인체",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "간지럼은 왜 내가 나한테는 못 태울까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "남이 하면 꺅 소리가 나는데, 내가 하면 아무렇지 않죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "비밀은 뇌의 예측 능력이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "내가 움직이면 뇌가 미리 '곧 이런 느낌 올 거야' 하고 알아요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "예상한 느낌은 뇌가 볼륨을 확 줄여 버리죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "남이 간지럽히면 언제 어디로 올지 몰라서 깜짝 놀라요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "이 놀람이 간지러움을 키우는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 기계로 간지럽히면?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "기계가 살짝 늦게 움직이게 하면, 내가 조종해도 더 간지러웠대요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "간지럼의 핵심은 손이 아니라, 깜짝 놀람입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "1998~2000 블레이크모어 연구: 자기 간지럼 약화",
+      "로봇으로 지연을 주면 간지러움 증가",
+      "소뇌의 감각 예측 관여"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1809",
+    "date": "2026-12-10T18:09+09:00",
+    "topic": "손가락 꺾으면 왜 뚝 소리가 날까?",
+    "series": "고양이 3D",
+    "title": "손가락 꺾으면 뚝 소리가 나는 이유",
+    "description": "뼈가 아니라 거품! 관절액 속 기포가 생기는 소리예요. 60년 동안 한 손만 꺾어본 의사도 있었대요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#관절 #인체 #소리 #쇼츠",
+    "hashtags": [
+      "관절",
+      "인체",
+      "소리",
+      "쇼츠"
+    ],
+    "tags": [
+      "손가락 꺾기",
+      "관절 소리",
+      "공동화",
+      "관절염 속설",
+      "인체 상식",
+      "과학 상식",
+      "알쓸신잡",
+      "관절",
+      "인체",
+      "소리",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "손가락을 꺾으면 왜 '뚝' 소리가 날까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "뼈가 부딪히는 소리 같지만, 아니에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "관절 사이엔 미끌미끌한 액체가 차 있어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "손가락을 당기면 관절 사이 공간이 갑자기 넓어지죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "그 순간 액체 속에 기포가 '퐁' 하고 생겨요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "이 기포가 생기는 소리가 바로 '뚝'이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "그래서 바로 다시 꺾으면 소리가 안 나요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "헐, 그럼 꺾으면 관절 두꺼워진다는 말은?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "60년 동안 한쪽 손만 꺾은 의사가 있었는데, 양손이 똑같았대요.",
+        "on_screen_text": "60년 실험",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "뚝 소리의 정체는 뼈가 아니라, 거품입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "2015 MRI 연구: 관절 내 공동(기포) 형성 순간 소리",
+      "재충전 약 20분 필요",
+      "Unger 60년 자가실험(2009 이그노벨) 관절염 차이 없음"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
+  },
+  {
+    "id": "short-20261210-1810",
+    "date": "2026-12-10T18:10+09:00",
+    "topic": "재채기할 때 왜 눈이 감길까?",
+    "series": "고양이 3D",
+    "title": "재채기할 때 눈이 감기는 이유",
+    "description": "재채기는 뇌가 자동으로 하는 반사! 얼굴 근육이 한꺼번에 움직이면서 눈도 감겨요. 눈알은 안 빠져요.\n\n※ 3D 애니메이션으로 만든 과학 시각화입니다.\n\n#재채기 #인체 #반사 #쇼츠",
+    "hashtags": [
+      "재채기",
+      "인체",
+      "반사",
+      "쇼츠"
+    ],
+    "tags": [
+      "재채기",
+      "눈 감기",
+      "반사 작용",
+      "인체 상식",
+      "생활 과학",
+      "과학 상식",
+      "알쓸신잡",
+      "재채기",
+      "인체",
+      "반사",
+      "쇼츠"
+    ],
+    "duration": 0,
+    "scenes": [
+      {
+        "narration": "재채기할 때 왜 눈을 뜰 수가 없을까요?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene1.jpg"
+      },
+      {
+        "narration": "아무리 버텨도 눈이 저절로 꼭 감기죠.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene2.jpg"
+      },
+      {
+        "narration": "재채기는 뇌가 자동으로 하는 반사 작용이에요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene3.jpg"
+      },
+      {
+        "narration": "코 속 먼지를 쫓아내려고 순식간에 공기를 확 뿜어요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene4.jpg"
+      },
+      {
+        "narration": "이때 얼굴 근육도 한꺼번에 꽉 쥐어져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene5.jpg"
+      },
+      {
+        "narration": "눈 감는 근육도 같이 움직이는 거예요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene6.jpg"
+      },
+      {
+        "narration": "헐, 눈 뜨고 재채기하면 눈알 튀어나와?",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene7.jpg"
+      },
+      {
+        "narration": "그건 아니에요! 눈은 그렇게 쉽게 안 빠져요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene8.jpg"
+      },
+      {
+        "narration": "감은 눈은 튀는 침과 먼지를 막는 방패가 되기도 해요.",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene9.jpg"
+      },
+      {
+        "narration": "재채기할 때 감기는 눈, 몸이 자동으로 닫는 셔터입니다!",
+        "on_screen_text": "",
+        "image_prompt": "3D 장면(코드로 렌더링)",
+        "image": "scene10.jpg"
+      }
+    ],
+    "hint": "",
+    "fact_check": [
+      "재채기 시 눈 감김은 반사의 일부",
+      "눈 뜨고 재채기해도 안구 돌출은 속설",
+      "눈 감기가 이물질 차단 역할을 한다는 설명"
+    ],
+    "status": "ready",
+    "publish_at": "",
+    "youtube_id": "",
+    "error": ""
   }
 ]
