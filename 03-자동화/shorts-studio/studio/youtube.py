@@ -100,6 +100,31 @@ def upload(video: Path, title: str, description: str, tags: list[str], publish_a
     return r2.json()["id"]
 
 
+def set_thumbnail(video_id: str, image: Path) -> str:
+    """썸네일 올리기. 성공하면 "", 실패하면 이유(영상 업로드는 그대로 둠).
+    채널 전화 인증이 안 돼 있으면 유튜브가 거절함. 쇼츠 피드는 썸네일 대신 영상 장면을 보여줄 수 있음."""
+    if not image.exists():
+        return "썸네일 파일 없음"
+    data = image.read_bytes()
+    if len(data) > 2_000_000:
+        from io import BytesIO
+        from PIL import Image
+
+        buf = BytesIO()
+        Image.open(image).convert("RGB").save(buf, "JPEG", quality=82)
+        data = buf.getvalue()
+    r = requests.post(
+        "https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+        params={"videoId": video_id, "uploadType": "media"},
+        headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "image/jpeg"},
+        data=data,
+        timeout=60,
+    )
+    if r.status_code == 200:
+        return ""
+    return f"썸네일 {r.status_code}: {r.text[:200]}"
+
+
 # ------------------------------------------------------------ 처음 한 번: 토큰 받기
 
 def device_login() -> None:
