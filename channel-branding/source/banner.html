@@ -1,0 +1,35 @@
+<html><head><link rel=stylesheet href=common.css><style>
+body{width:2560px;height:1440px;position:relative;background:#000}
+.bg{position:absolute;inset:0;font-weight:800;color:#111;font-size:46px;line-height:1}
+.bg i{position:absolute;font-style:normal;white-space:nowrap}
+.safe{position:absolute;left:507px;top:508px;width:1546px;height:424px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.left .t{font-weight:900;font-size:168px;letter-spacing:-7px;line-height:1}
+.left .s{margin-top:26px;font-weight:700;font-size:46px;color:#cfcfcf;letter-spacing:-1px}
+.left .s b{color:#FD519D;font-weight:800}
+.right{display:flex;flex-direction:column;gap:22px;align-items:flex-end}
+.chip{background:#141414;border:3px solid #2a2a2a;border-radius:22px;padding:18px 30px;font-weight:700;font-size:40px;letter-spacing:-1px;white-space:nowrap}
+.chip b{color:#FD519D}
+.bar{position:absolute;left:547px;top:470px;width:120px;height:12px;background:#FD519D;border-radius:6px}
+</style></head><body>
+<div class=bg id=bg></div>
+<div class=safe>
+ <div class=left>
+  <div class=t>너무 <span class=pink>궁금해</span><span class=pink>?</span></div>
+  <div class=s>일상 속 <b>소소한 궁금증</b>, 1분 만에 풀어드려요</div>
+ </div>
+ <div class=right>
+  <div class=chip>비행기 창문은 <b>왜 동그랄까?</b></div>
+  <div class=chip>고양이는 <b>왜 상자를 좋아할까?</b></div>
+  <div class=chip>추우면 폰 배터리가 <b>왜 빨리 닳지?</b></div>
+ </div>
+</div>
+<script>
+const w=["왜?","진짜?","어떻게?","?","궁금해","왜 그럴까?","?","정말?","왜?","혹시?","?","그래서?","왜?","?","뭐지?","어쩌다?"];
+const bg=document.getElementById('bg');let k=0;
+for(let y=40;y<1440;y+=120){for(let x=(y/120%2)*130-60;x<2560;x+=300){
+ // keep the area around the safe zone clear
+ if(y>440&&y<990&&x>150&&x<2140) {k++;continue}
+ const e=document.createElement('i');e.textContent=w[k++%w.length];e.style.left=x+'px';e.style.top=y+'px';
+ if(k%7==0)e.style.color='#2a0f1c';bg.appendChild(e);}}
+</script>
+</body></html>
