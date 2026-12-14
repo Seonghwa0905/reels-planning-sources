@@ -2867,10 +2867,11 @@
    "추간판(디스크) 수분 변화가 원인",
    "NASA: 무중력에서 키 최대 약 3% 증가"
   ],
-  "status": "ready",
-  "publish_at": "",
+  "status": "uploading",
+  "publish_at": "2026-12-23T19:00+09:00",
   "youtube_id": "",
-  "error": ""
+  "error": "",
+  "requested_at": "2026-12-14T05:49:21.925Z"
  },
  {
   "id": "short-20261210-1804",
