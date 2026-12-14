@@ -2463,10 +2463,11 @@
    "대부분 질소·수소·CO₂·메탄 등 무취",
    "냄새는 황화수소 등 미량 황 화합물"
   ],
-  "status": "ready",
-  "publish_at": "",
+  "status": "uploading",
+  "publish_at": "2026-12-21T19:00+09:00",
   "youtube_id": "",
-  "error": ""
+  "error": "",
+  "requested_at": "2026-12-14T05:49:07.320Z"
  },
  {
   "id": "short-20261210-1710",
