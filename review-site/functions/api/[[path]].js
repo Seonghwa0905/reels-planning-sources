@@ -237,7 +237,7 @@ async function topicApi(env, path, request) {
 
 // ---------------------------------------------------------------- 영상 파일 (Releases)
 
-async function fileRedirect(env, request, tag, name) {
+async function fileRedirect(env, request, tag, name, download = false) {
   const r = await gh(env, `/repos/${repo(env)}/releases/tags/${encodeURIComponent(tag)}`);
   if (!r.ok) return new Response("영상 파일을 찾지 못했어요.", { status: 404 });
   const asset = (await r.json()).assets.find((a) => a.name === name);
@@ -254,7 +254,8 @@ async function fileRedirect(env, request, tag, name) {
     "content-type": TYPES[name.split(".").pop()] || "application/octet-stream",
     "accept-ranges": "bytes",
     "cache-control": "private, max-age=300",
-    "content-disposition": "inline",
+    // ?dl=1 이면 파일로 저장 (네이버 클립에 올릴 영상 내려받기)
+    "content-disposition": download ? `attachment; filename="${tag}.mp4"; filename*=UTF-8''${encodeURIComponent(name === "final.mp4" ? tag + ".mp4" : name)}` : "inline",
   });
   for (const k of ["content-length", "content-range", "etag", "last-modified"]) {
     const v = up.headers.get(k);
@@ -319,7 +320,7 @@ export async function onRequest({ request, env, params }) {
     }
 
     let m = path.match(/^file\/(short-\d{8}-\d{4})\/(final\.mp4|thumbnail\.jpg|scene\d{1,2}\.jpg)$/);
-    if (m && method === "GET") return await fileRedirect(env, request, m[1], m[2]);
+    if (m && method === "GET") return await fileRedirect(env, request, m[1], m[2], new URL(request.url).searchParams.has("dl"));
 
     // 지금 제작 중인 영상이 있는지 (자동 제작 작업 상태)
     if (path === "making" && method === "GET") {
@@ -370,6 +371,15 @@ export async function onRequest({ request, env, params }) {
       await deleteRelease(env, id);
       await removeEntry(env, id);
       return json({ ok: true });
+    }
+
+    // 네이버 클립에 올렸다고 표시 / 되돌리기 (클립은 공식 업로드 API가 없어 직접 올림)
+    if (path === "naver" && method === "POST") {
+      const { id, done } = await request.json();
+      if (!TAG_RE.test(id || "")) return json({ error: "영상 ID가 이상해요." }, 400);
+      const it = await updateEntry(env, id, { naver_clip_at: done ? new Date().toISOString() : "" },
+        `${done ? "네이버 클립 올림" : "네이버 클립 표시 취소"}: ${id}`);
+      return json({ ok: true, item: it });
     }
 
     if ((path === "reject" || path === "restore") && method === "POST") {
