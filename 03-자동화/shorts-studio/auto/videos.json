@@ -2766,9 +2766,9 @@
    "멘토스 밀도 높아 빠르게 가라앉음",
    "다이어트 콜라에서 더 크게 솟는 경향"
   ],
-  "status": "uploading",
-  "publish_at": "2026-12-23T12:00+09:00",
-  "youtube_id": "",
+  "status": "scheduled",
+  "publish_at": "2026-12-23T12:00:00+09:00",
+  "youtube_id": "LPoGWXlAtl0",
   "error": "",
   "requested_at": "2026-12-14T05:49:18.070Z"
  },
