@@ -2564,9 +2564,9 @@
    "발 온도는 어는점보다 약간 높게 유지",
    "발꿈치·꼬리로 서서 발 접촉 줄이기도 함"
   ],
-  "status": "uploading",
-  "publish_at": "2026-12-22T12:00+09:00",
-  "youtube_id": "",
+  "status": "scheduled",
+  "publish_at": "2026-12-22T12:00:00+09:00",
+  "youtube_id": "YbkLqACH0m4",
   "error": "",
   "requested_at": "2026-12-14T05:49:11.314Z"
  },
