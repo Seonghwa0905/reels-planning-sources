@@ -83,6 +83,16 @@
   .notice { border-left: 4px solid var(--warn); padding: 10px 14px; background: #2a2116; border-radius: 12px; font-size: 15px; margin-top: 14px; }
   .notice.bad { border-color: var(--bad); background: #2a1616; }
   .notice.ok { border-color: var(--ok); background: #14261a; }
+  /* 네이버 클립 */
+  .nv { border-color: #1f5c38; }
+  .nv h3 { color: #6ee08f; }
+  .nv ol.steps { margin: 0; padding-left: 20px; }
+  .nv ol.steps > li { margin: 0 0 14px; }
+  .nv ol.steps > li b { display: block; margin-bottom: 6px; }
+  .nv .ghost + .ghost { margin-top: 8px; }
+  .nv textarea { width: 100%; min-height: 150px; background: var(--card2); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px; font-family: inherit; font-size: 14px; line-height: 1.5; resize: vertical; }
+  .nv .done { background: #1f5c38; color: #e6ffed; border: 0; font-weight: 800; }
+  .thumb .nvb { position: absolute; left: 8px; bottom: 8px; background: #03c75a; color: #fff; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 8px; }
   a { color: var(--blue); }
   /* 로그인 */
   .login { max-width: 340px; margin: 18vh auto 0; text-align: center; }
@@ -144,6 +154,7 @@ const TABS = [
   { key: "todo", label: "검토 대기", match: (s) => s === "ready" || s === "failed" },
   { key: "ideas", label: "💡 주제 고르기", special: true, match: () => false },
   { key: "sched", label: "예약·업로드", match: (s) => s === "scheduled" || s === "uploading" || s === "published" },
+  { key: "clip", label: "🟢 네이버 클립", special: true, match: () => false },
   { key: "rej", label: "보류", match: (s) => s === "rejected" },
   { key: "all", label: "전체", match: () => true },
   { key: "topics", label: "➕ 바로 만들기", special: true, match: () => false },
@@ -240,7 +251,7 @@ function showLogin(err = "") {
 
 function renderTabs() {
   $("#tabs").innerHTML = TABS.map((t) => {
-    const cnt = t.key === "ideas" ? ideas.filter((x) => x.status === "proposed").length : t.special ? null : items.filter((x) => t.match(x.status)).length;
+    const cnt = t.key === "ideas" ? ideas.filter((x) => x.status === "proposed").length : t.key === "clip" ? clipQueue().length : t.special ? null : items.filter((x) => t.match(x.status)).length;
     const n = cnt == null || (t.special && !cnt) ? "" : `<span class="n">${cnt}</span>`;
     return `<button class="tab" data-k="${t.key}" aria-pressed="${t.key === tab}">${t.label}${n}</button>`;
   }).join("");
@@ -270,8 +281,13 @@ function renderList() {
   if (tab === "topics") return renderTopics();
   if (tab === "ideas") return renderIdeas();
   const t = TABS.find((x) => x.key === tab);
-  const list = items.filter((x) => t.match(x.status));
+  const list = tab === "clip" ? clipQueue() : items.filter((x) => t.match(x.status));
+  const clipIntro = tab === "clip" ? `<section class="box nv" style="margin:0 0 14px">
+      <h3>🟢 네이버 클립에 아직 안 올린 영상 (${list.length})</h3>
+      <p class="meta" style="margin:0">유튜브 공개가 빠른 순서예요. 영상을 눌러 <b>저장 → 설명 복사 → 네이버 앱에서 올리기 → ✅ 올렸어요</b> 순서로 하면 목록에서 빠져요.</p>
+    </section>` : "";
   if (!list.length) {
+    if (tab === "clip") { app.innerHTML = `<div class="empty"><span class="big">🎉</span>네이버 클립에 올릴 영상이 없어요.<br>전부 올렸거나 아직 검토할 영상만 남았어요.</div>`; return; }
     app.innerHTML = `<div class="empty"><span class="big">${tab === "todo" ? "🎉" : "📭"}</span>${tab === "todo" ? "검토할 영상이 없어요.<br>매일 오전 9시에 새 영상이 자동으로 만들어져요.<br>지금 더 만들려면 '➕ 새 영상' 탭을 눌러요." : "여기엔 아직 영상이 없어요."}</div>`;
     return;
   }
@@ -282,10 +298,10 @@ function renderList() {
       <p class="meta" style="margin:0">검토 대기 영상을 오래된 것부터 다음 빈 시간(낮 12시·저녁 7시)에 차례로 예약해요. 유튜브 한도 때문에 하루에 ${DAILY_LIMIT}개까지 돼요. ${left ? `오늘은 ${left}개 더 할 수 있어요.` : "오늘 한도를 다 썼어요. 내일 다시 눌러 주세요."}</p>
       <button class="primary" id="bulk" ${left ? "" : "disabled"}>${Math.min(left, ready.length)}개 자동 예약하기</button>
     </section>` : "";
-  app.innerHTML = bulk + `<div class="grid">${list.map((it) => `
+  app.innerHTML = clipIntro + bulk + `<div class="grid">${list.map((it) => `
     <div class="card">
       <button class="open" data-id="${esc(it.id)}" aria-label="${esc(it.title || it.topic)} 열기">
-        <div class="thumb" style="background-image:url('/api/file/${esc(it.id)}/thumbnail.jpg')">${badge(it)}${it.duration ? `<span class="dur">${Math.round(it.duration)}초</span>` : ""}</div>
+        <div class="thumb" style="background-image:url('/api/file/${esc(it.id)}/thumbnail.jpg')">${badge(it)}${it.naver_clip_at ? `<span class="nvb">N 클립 ✓</span>` : ""}${it.duration ? `<span class="dur">${Math.round(it.duration)}초</span>` : ""}</div>
         <div class="body">
           <div class="t">${esc(it.title || it.topic)}</div>
           <div class="meta">${it.status === "uploading" && Date.now() - new Date(it.requested_at || 0) > 30 * 60e3 ? "업로드가 멈췄어요 · 다시 예약하거나 삭제" : it.status === "scheduled" || it.status === "uploading" ? esc(fmtKst(it.publish_at)) + " 공개 예정" : it.status === "published" ? esc(fmtKst(it.publish_at)) + " 공개됨" : esc(fmtMade(it.id))}</div>
@@ -300,6 +316,107 @@ function renderList() {
     const it = items.find((x) => x.id === b.dataset.del);
     if (it && await deleteItem(it, b)) renderList();
   }));
+}
+
+// ---------------- 네이버 클립 (공식 업로드 API가 없어서: 영상·설명을 준비해 주고, 올리기 버튼만 직접 누름)
+const NV_DESC_MAX = 2000;      // 설명란 넉넉히 안전한 길이
+const NV_TAG_MAX = 30;         // 해시태그 개수 (너무 많으면 잘릴 수 있어 30개까지)
+const NV_DROP = new Set(["쇼츠", "숏츠", "shorts", "유튜브", "유튜브쇼츠", "youtube", "fyp", "reels", "릴스"]);
+const NV_COMMON = ["네이버클립", "클립", "클립추천", "숏폼", "궁금증", "신기한사실", "알쓸신잡", "상식", "잡학", "몰랐던사실", "왜그럴까", "진짜이유", "반전", "헐", "재밌는영상"];
+const NV_CAT = "재미·유머 (없으면 이슈·화제)";
+
+function clipQueue() {
+  const ok = (x) => !x.naver_clip_at && ["scheduled", "published", "uploading", "ready"].includes(x.status);
+  const when = (x) => (x.status === "ready" ? "9" : "") + (x.publish_at || x.id);
+  return items.filter(ok).sort((a, b) => when(a).localeCompare(when(b)));
+}
+
+function naverPack(it) {
+  const seen = new Set(), tags = [];
+  const add = (t) => {
+    t = String(t || "").replace(/^#+/, "").replace(/[\s#.,·!?'"()]/g, "");
+    if (!t || t.length > 20 || NV_DROP.has(t.toLowerCase()) || seen.has(t.toLowerCase())) return;
+    seen.add(t.toLowerCase()); tags.push("#" + t);
+  };
+  (it.hashtags || []).forEach(add);
+  (it.tags || []).forEach(add);
+  if (/고양이/.test(it.series || "")) ["고양이", "밤티고양이", "3D애니메이션"].forEach(add);
+  NV_COMMON.forEach(add);
+  // 유튜브 설명에서 해시태그만 있는 줄은 빼고 본문만
+  const body = String(it.description || "").split("\n").filter((l) => !/^\s*(#\S+\s*)+$/.test(l)).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  const title = it.title || it.topic || "";
+  let use = tags.slice(0, NV_TAG_MAX), text;
+  for (;;) {
+    text = [title, body, use.join(" ")].filter(Boolean).join("\n\n");
+    if (text.length <= NV_DESC_MAX || !use.length) break;
+    use = use.slice(0, -1);
+  }
+  return { title, body, tags: use, text: text.slice(0, NV_DESC_MAX) };
+}
+
+function naverFile(it) {
+  const safe = (it.title || it.id).replace(/[\\/:*?"<>|#%&{}$!'@+`=~^\[\]]/g, "").replace(/\s+/g, "_").slice(0, 40);
+  return `${safe || it.id}.mp4`;
+}
+
+function naverBox(it) {
+  if (!["scheduled", "published", "uploading", "ready"].includes(it.status) && !it.naver_clip_at) return "";
+  const p = naverPack(it);
+  const yt = it.publish_at && (it.status === "scheduled" || it.status === "uploading") ? fmtKst(it.publish_at) : "";
+  const done = it.naver_clip_at;
+  return `<details class="box nv" ${done ? "" : "open"}><summary>🟢 네이버 클립에 올리기${done ? " · ✅ 올림" : ""}</summary>
+    ${done ? `<div class="notice ok" style="margin-top:0">✅ ${esc(fmtKst(done))}에 클립에 올렸다고 표시했어요.</div>` : ""}
+    <ol class="steps">
+      <li><b>영상 저장</b>
+        <button class="ghost" id="nvSave">📲 폰에 영상 저장</button>
+        <a class="ghost" style="display:block;text-align:center;text-decoration:none;margin-top:8px" href="/api/file/${esc(it.id)}/final.mp4?dl=1" download="${esc(naverFile(it))}">💾 파일로 내려받기 (PC)</a>
+        <p class="meta">세로 1080×1920 · ${it.duration ? Math.round(it.duration) + "초" : "길이 확인"} · MP4라 그대로 올리면 돼요.${it.duration > 90 ? " ⚠️ 폰 앱은 1분 30초까지라 PC에서 올려 주세요." : ""}</p></li>
+      <li><b>설명·해시태그 복사</b>
+        <textarea id="nvText" aria-label="클립 설명">${esc(p.text)}</textarea>
+        <button class="ghost" id="nvCopy">📋 설명+해시태그 한 번에 복사 (${p.tags.length}개 태그)</button>
+        <button class="ghost" id="nvCopyTags">#️⃣ 해시태그만 복사</button></li>
+      <li><b>네이버에서 올리기</b>
+        <p class="meta" style="margin:0">폰: 네이버 앱 → 아래 <b>클립</b> → <b>＋</b> → 저장한 영상 고르기 → 설명칸에 붙여넣기<br>
+        PC: <a href="https://clipcreators.naver.com/web" target="_blank" rel="noopener">클립 크리에이터 웹</a>에서 업로드<br>
+        카테고리: <b>${esc(NV_CAT)}</b>${yt ? `<br>유튜브는 <b>${esc(yt)}</b> 공개 예정이라, 클립도 같은 시간으로 예약하면 좋아요.` : ""}</p></li>
+      <li><b>다 올렸으면 표시</b>
+        <button class="ghost ${done ? "" : "done"}" id="nvDone">${done ? "↩ 아직 안 올린 걸로 되돌리기" : "✅ 클립에 올렸어요"}</button></li>
+    </ol>
+  </details>`;
+}
+
+async function copyText(text, okMsg) {
+  try { await navigator.clipboard.writeText(text); toast(okMsg); }
+  catch { const t = $("#nvText"); t.focus(); t.select(); document.execCommand("copy"); toast(okMsg); }
+}
+
+function wireNaver(it) {
+  if (!$("#nvDone")) return;
+  const p = naverPack(it);
+  $("#nvCopy").onclick = () => copyText($("#nvText").value, "복사했어요. 네이버 클립 설명칸에 붙여넣어요.");
+  $("#nvCopyTags").onclick = () => copyText(p.tags.join(" "), `해시태그 ${p.tags.length}개를 복사했어요.`);
+  $("#nvSave").onclick = async () => {
+    const b = $("#nvSave"); b.disabled = true; b.textContent = "영상 받는 중…";
+    try {
+      const r = await fetch(`/api/file/${it.id}/final.mp4`);
+      if (!r.ok) throw new Error("영상을 받지 못했어요 (" + r.status + ")");
+      const file = new File([await r.blob()], naverFile(it), { type: "video/mp4" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file] }).catch((e) => { if (e.name !== "AbortError") throw e; });
+        toast("공유 창에서 '동영상 저장'을 누르면 사진첩에 들어가요.");
+      } else {
+        const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = file.name;
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60e3);
+        toast("내려받았어요.");
+      }
+    } catch (e) { toast(e.message); }
+    b.disabled = false; b.textContent = "📲 폰에 영상 저장";
+  };
+  $("#nvDone").onclick = async () => {
+    const b = $("#nvDone"); b.disabled = true;
+    try { const d = await api("naver", { id: it.id, done: !it.naver_clip_at }); Object.assign(it, d.item); toast(it.naver_clip_at ? "클립에 올린 걸로 표시했어요." : "되돌렸어요."); renderDetail(it.id); }
+    catch (e) { toast(e.message); b.disabled = false; }
+  };
 }
 
 function renderDetail(id) {
@@ -356,11 +473,13 @@ function renderDetail(id) {
       </div>
     </section>` : ""}
 
+    ${naverBox(it)}
     <details class="box"><summary>📝 유튜브 설명</summary><div class="pre">${esc(it.description)}</div><div class="tags">${esc(tags)}</div></details>
     ${scenes ? `<details class="box"><summary>🎞️ 장면별 대본·그림 (${(it.scenes || []).length})</summary><ol class="scenes">${scenes}</ol></details>` : ""}
     ${it.fact_check && it.fact_check.length ? `<details class="box"><summary>🔎 사실 확인 메모</summary>${Array.isArray(it.fact_check) ? `<ul class="pre">${it.fact_check.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : `<div class="pre">${esc(it.fact_check)}</div>`}</details>` : ""}
   `;
   $("#back").onclick = () => (location.hash = "");
+  wireNaver(it);
   if (!canSchedule) return;
 
   const when = $("#when"), hint = $("#whenHint"), go = $("#go");
