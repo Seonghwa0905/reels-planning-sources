@@ -2463,10 +2463,11 @@
    "대부분 질소·수소·CO₂·메탄 등 무취",
    "냄새는 황화수소 등 미량 황 화합물"
   ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
+  "status": "scheduled",
+  "publish_at": "2026-12-21T19:00:00+09:00",
+  "youtube_id": "v4CqjMPDbiQ",
+  "error": "",
+  "requested_at": "2026-12-14T05:49:07.320Z"
  },
  {
   "id": "short-20261210-1710",
@@ -2563,10 +2564,11 @@
    "발 온도는 어는점보다 약간 높게 유지",
    "발꿈치·꼬리로 서서 발 접촉 줄이기도 함"
   ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
+  "status": "scheduled",
+  "publish_at": "2026-12-22T12:00:00+09:00",
+  "youtube_id": "YbkLqACH0m4",
+  "error": "",
+  "requested_at": "2026-12-14T05:49:11.314Z"
  },
  {
   "id": "short-20261210-1801",
@@ -2663,10 +2665,11 @@
    "치즈 연관은 과거 저장 방식 때문이라는 설(가설)",
    "쥐덫 미끼로 땅콩버터 흔히 권장"
   ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
+  "status": "scheduled",
+  "publish_at": "2026-12-22T19:00:00+09:00",
+  "youtube_id": "CywNQ2m_2pg",
+  "error": "",
+  "requested_at": "2026-12-14T05:49:14.624Z"
  },
  {
   "id": "short-20261210-1802",
@@ -2763,10 +2766,11 @@
    "멘토스 밀도 높아 빠르게 가라앉음",
    "다이어트 콜라에서 더 크게 솟는 경향"
   ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
+  "status": "scheduled",
+  "publish_at": "2026-12-23T12:00:00+09:00",
+  "youtube_id": "LPoGWXlAtl0",
+  "error": "",
+  "requested_at": "2026-12-14T05:49:18.070Z"
  },
  {
   "id": "short-20261210-1803",
@@ -2863,10 +2867,11 @@
    "추간판(디스크) 수분 변화가 원인",
    "NASA: 무중력에서 키 최대 약 3% 증가"
   ],
-  "status": "ready",
-  "publish_at": "",
-  "youtube_id": "",
-  "error": ""
+  "status": "scheduled",
+  "publish_at": "2026-12-23T19:00:00+09:00",
+  "youtube_id": "DIfxga8eLO4",
+  "error": "",
+  "requested_at": "2026-12-14T05:49:21.925Z"
  },
  {
   "id": "short-20261210-1804",
