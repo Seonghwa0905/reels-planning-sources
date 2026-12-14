@@ -320,9 +320,8 @@ function renderList() {
 
 // ---------------- 네이버 클립 (공식 업로드 API가 없어서: 영상·설명을 준비해 주고, 올리기 버튼만 직접 누름)
 const NV_DESC_MAX = 2000;      // 설명란 넉넉히 안전한 길이
-const NV_TAG_MAX = 30;         // 해시태그 개수 (너무 많으면 잘릴 수 있어 30개까지)
-const NV_DROP = new Set(["쇼츠", "숏츠", "shorts", "유튜브", "유튜브쇼츠", "youtube", "fyp", "reels", "릴스"]);
-const NV_COMMON = ["네이버클립", "클립", "클립추천", "숏폼", "궁금증", "신기한사실", "알쓸신잡", "상식", "잡학", "몰랐던사실", "왜그럴까", "진짜이유", "반전", "헐", "재밌는영상"];
+const NV_TAG_MAX = 5;          // 네이버 클립은 해시태그 5개까지
+const NV_DROP = new Set(["쇼츠", "숏츠", "shorts", "유튜브", "유튜브쇼츠", "youtube", "fyp", "reels", "릴스", "과학", "만약에"]);
 const NV_CAT = "재미·유머 (없으면 이슈·화제)";
 
 function clipQueue() {
@@ -331,27 +330,30 @@ function clipQueue() {
   return items.filter(ok).sort((a, b) => when(a).localeCompare(when(b)));
 }
 
+// 해시태그 5개: 사람들이 실제로 검색할 주제어 2개 + 네이버에서 많이 쓰는 넓은 태그 3개
+function naverTags(it) {
+  const seen = new Set(), out = [];
+  const clean = (t) => String(t || "").replace(/^#+/, "").replace(/[\s#.,·!?'"()]/g, "");
+  const add = (t) => { t = clean(t); const k = t.toLowerCase(); if (t && t.length <= 10 && !NV_DROP.has(k) && !seen.has(k)) { seen.add(k); out.push("#" + t); return true; } return false; };
+  const topic = [...(it.hashtags || []), ...(it.tags || [])];
+  // 1) 가장 큰 주제어 (예: 비행기)  2) 그 주제를 좁힌 검색어 (예: 비행기창문)
+  for (const t of topic) if (add(t)) break;
+  const main = out[0] ? out[0].slice(1) : "";
+  for (const t of topic) if (clean(t) !== main && clean(t).length >= 3 && (!main || clean(t).includes(main)) && add(t)) break;
+  for (const t of topic) { if (out.length >= 2) break; add(t); }
+  // 3) 넓은 태그: 잡학·상식 계열 검색량이 큼, 고양이 시리즈면 #고양이 (네이버 동물 피드에 잘 걸림)
+  const wide = ["알쓸신잡", "신기한사실", /고양이/.test(it.series || "") ? "고양이" : "상식", "상식", "궁금증"];
+  for (const t of wide) { if (out.length >= NV_TAG_MAX) break; add(t); }
+  return out.slice(0, NV_TAG_MAX);
+}
+
 function naverPack(it) {
-  const seen = new Set(), tags = [];
-  const add = (t) => {
-    t = String(t || "").replace(/^#+/, "").replace(/[\s#.,·!?'"()]/g, "");
-    if (!t || t.length > 20 || NV_DROP.has(t.toLowerCase()) || seen.has(t.toLowerCase())) return;
-    seen.add(t.toLowerCase()); tags.push("#" + t);
-  };
-  (it.hashtags || []).forEach(add);
-  (it.tags || []).forEach(add);
-  if (/고양이/.test(it.series || "")) ["고양이", "밤티고양이", "3D애니메이션"].forEach(add);
-  NV_COMMON.forEach(add);
+  const tags = naverTags(it);
   // 유튜브 설명에서 해시태그만 있는 줄은 빼고 본문만
   const body = String(it.description || "").split("\n").filter((l) => !/^\s*(#\S+\s*)+$/.test(l)).join("\n").replace(/\n{3,}/g, "\n\n").trim();
   const title = it.title || it.topic || "";
-  let use = tags.slice(0, NV_TAG_MAX), text;
-  for (;;) {
-    text = [title, body, use.join(" ")].filter(Boolean).join("\n\n");
-    if (text.length <= NV_DESC_MAX || !use.length) break;
-    use = use.slice(0, -1);
-  }
-  return { title, body, tags: use, text: text.slice(0, NV_DESC_MAX) };
+  const text = [title, body, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, NV_DESC_MAX);
+  return { title, body, tags, text };
 }
 
 function naverFile(it) {
@@ -373,7 +375,7 @@ function naverBox(it) {
         <p class="meta">세로 1080×1920 · ${it.duration ? Math.round(it.duration) + "초" : "길이 확인"} · MP4라 그대로 올리면 돼요.${it.duration > 90 ? " ⚠️ 폰 앱은 1분 30초까지라 PC에서 올려 주세요." : ""}</p></li>
       <li><b>설명·해시태그 복사</b>
         <textarea id="nvText" aria-label="클립 설명">${esc(p.text)}</textarea>
-        <button class="ghost" id="nvCopy">📋 설명+해시태그 한 번에 복사 (${p.tags.length}개 태그)</button>
+        <button class="ghost" id="nvCopy">📋 설명+해시태그 한 번에 복사 (태그 ${p.tags.length}개)</button>
         <button class="ghost" id="nvCopyTags">#️⃣ 해시태그만 복사</button></li>
       <li><b>네이버에서 올리기</b>
         <p class="meta" style="margin:0">폰: 네이버 앱 → 아래 <b>클립</b> → <b>＋</b> → 저장한 영상 고르기 → 설명칸에 붙여넣기<br>
