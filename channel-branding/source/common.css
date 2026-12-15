@@ -1,0 +1,8 @@
+@font-face{font-family:P;src:url(Pretendard-Medium.otf);font-weight:500}
+@font-face{font-family:P;src:url(Pretendard-SemiBold.otf);font-weight:600}
+@font-face{font-family:P;src:url(Pretendard-Bold.otf);font-weight:700}
+@font-face{font-family:P;src:url(Pretendard-ExtraBold.otf);font-weight:800}
+@font-face{font-family:P;src:url(Pretendard-Black.otf);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:P;background:#000;color:#fff;overflow:hidden}
+.pink{color:#FD519D}
