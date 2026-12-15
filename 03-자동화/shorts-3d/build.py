@@ -19,6 +19,33 @@ def wav_len(p: Path) -> float:
         return w.getnframes() / w.getframerate()
 
 
+OUTRO_SEC = 3.0
+
+
+def add_outro(mp4: Path, lines: list, total: float) -> float:
+    """영상 끝에 검은 화면 + 안내 문구(예: 구독하면 더 많은 이야기를 볼 수 있어요)를 붙인다.
+    eps/<편>.json 의 "outro": ["줄1", "줄2", ...] 가 있을 때만. 마지막 줄은 핑크."""
+    font = HERE / "Pretendard-ExtraBold.otf"
+    n = len(lines)
+    dt = []
+    for i, ln in enumerate(lines):
+        y = 960 + (i - (n - 1) / 2) * 130
+        col = "0xFD519D" if i == n - 1 else "0xFDFCFC"
+        txt = ln.replace("\\", "\\\\").replace("'", "\u2019").replace(":", "\\:").replace("%", "\\%")
+        dt.append(f"drawtext=fontfile='{font}':text='{txt}':fontsize=96:fontcolor={col}:x=(w-text_w)/2:y={y:.0f}-text_h/2"
+                  f":alpha='min(1,t/0.4)'")
+    tmp = mp4.with_name("body.mp4")
+    mp4.rename(tmp)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp),
+                    "-f", "lavfi", "-i", f"color=c=black:s=1080x1920:r=30:d={OUTRO_SEC}",
+                    "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={OUTRO_SEC}",
+                    "-filter_complex", f"[1:v]{','.join(dt)},format=yuv420p[ov];[0:v][0:a][ov][2:a]concat=n=2:v=1:a=1[v][a]",
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
+                    "-c:a", "aac", "-b:a", "160k", str(mp4)], check=True)
+    tmp.unlink()
+    return round(total + OUTRO_SEC, 2)
+
+
 def main(ep: str, vid: str):
     out = HERE / f"out_{vid}"
     out.mkdir(exist_ok=True)
@@ -67,6 +94,8 @@ def main(ep: str, vid: str):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-i", str(frames / "%05d.jpg"), *inputs,
                     "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[out]", "-c:v", "libx264", "-pix_fmt", "yuv420p",
                     "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out / "final.mp4")], check=True)
+    if d.get("outro"):
+        total = add_outro(out / "final.mp4", d["outro"], total)
 
     # 5) 장면 사진, 썸네일
     for i, s in enumerate(scenes):
