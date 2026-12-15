@@ -1561,9 +1561,9 @@
    "남극 월동대 고립 기간 감기 감소, 보급 후 유행 보고",
    "고립 후 면역 반응 변화 연구 있음"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-17T12:00:00+09:00",
-  "youtube_id": "4UHc7ylqRng",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -1661,9 +1661,9 @@
    "고양이 열중립 온도 약 30~36℃로 사람보다 높음",
    "2021 '착시 사각형(Kanizsa)' 고양이 시민과학 연구"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-17T19:00:00+09:00",
-  "youtube_id": "rshtmxHcq5Y",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -1862,9 +1862,9 @@
    "단맛은 도파민 보상 회로 자극",
    "위가 따로 있는 것은 아님"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-18T19:00:00+09:00",
-  "youtube_id": "Kzpkw-dqEAc",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -1962,9 +1962,9 @@
    "회전에 최소 높이 필요(약 30cm 전후)",
    "높은 곳 낙상(고층 증후군)은 부상 위험 큼"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-19T12:00:00+09:00",
-  "youtube_id": "Dd6vtIrq5wQ",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -2062,9 +2062,9 @@
    "교감신경에 의한 혈관 수축 반응",
    "2013 뉴캐슬대 연구: 주름진 손가락이 젖은 물체 잡기 유리"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-19T19:00:00+09:00",
-  "youtube_id": "sE5_3HDq9IQ",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -2564,11 +2564,10 @@
    "발 온도는 어는점보다 약간 높게 유지",
    "발꿈치·꼬리로 서서 발 접촉 줄이기도 함"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-22T12:00:00+09:00",
-  "youtube_id": "YbkLqACH0m4",
-  "error": "",
-  "requested_at": "2026-12-14T05:49:11.314Z"
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  },
  {
   "id": "short-20261210-1801",
@@ -2766,11 +2765,10 @@
    "멘토스 밀도 높아 빠르게 가라앉음",
    "다이어트 콜라에서 더 크게 솟는 경향"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-23T12:00:00+09:00",
-  "youtube_id": "LPoGWXlAtl0",
-  "error": "",
-  "requested_at": "2026-12-14T05:49:18.070Z"
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": ""
  },
  {
   "id": "short-20261210-1803",
@@ -3068,9 +3066,9 @@
    "혈색소 헤모시아닌(구리 기반) → 파란색",
    "저온·저산소 환경에서 유리하다는 연구"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-24T19:00:00+09:00",
-  "youtube_id": "nIl6XaEBGxU",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
@@ -3169,9 +3167,9 @@
    "포유류 중 매우 낮은 대사율",
    "털에 조류가 자라 위장 효과"
   ],
-  "status": "scheduled",
-  "publish_at": "2026-12-25T12:00:00+09:00",
-  "youtube_id": "wagJAFkWC-s",
+  "status": "ready",
+  "publish_at": "",
+  "youtube_id": "",
   "error": ""
  },
  {
