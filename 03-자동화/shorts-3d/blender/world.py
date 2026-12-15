@@ -80,8 +80,7 @@ def make_cat(name="cat"):
     for s in (-1, 1):
         e = cyl(.2, .36, (s * .36, .05, .5), mo, head, rot=(0, s * .35, 0), verts=24, r2=.02)
         cyl(.12, .24, (s * .35, -.03, .47), mat("pinkin", PINK, .6), head, rot=(0, s * .35, 0), verts=24, r2=.01)
-        sphere(.075, (s * .24, -.52, .07), (1, .6, 1.25), mi, head)      # 콩알 눈
-        sphere(.022, (s * .24 + .025, -.57, .11), (1, 1, 1), mat("hi", "#FFFFFF", .2, emit=2), head, seg=12)
+        sphere(.038, (s * .22, -.55, .06), (1, .7, 1.1), mi, head, seg=16)   # 점 눈 (아주 작게)
         sphere(.07, (s * .38, -.47, -.12), (1, .5, .7), mat("blush", "#FFB3C1", .7), head, seg=16)
     sphere(.2, (0, -.48, -.17), (1.2, .7, .75), mc, head)                 # 주둥이
     sphere(.045, (0, -.62, -.08), (1.3, 1, .8), mat("nose", PINK, .4), head, seg=16)
@@ -90,12 +89,12 @@ def make_cat(name="cat"):
     om = put(bpy.context.object, mi, head); om.name = name + "_O"; om.scale = (1, 1.25, 1)
     arms = []
     for s in (-1, 1):
-        sh = empty(f"{name}_arm{s}", (s * .48, -.05, .95), body)
-        a = sphere(.13, (0, 0, -.25), (1, 1, 2.1), mo, sh)
-        sphere(.13, (0, -.02, -.52), (1, 1, 1), mc, sh)
+        sh = empty(f"{name}_arm{s}", (s * .56, -.1, 1.0), body)
+        a = sphere(.21, (0, 0, -.3), (1, 1, 1.9), mat("armc", "#D9782E", .6), sh)
+        sphere(.19, (0, -.03, -.66), (1, 1, 1), mc, sh)
         arms.append(sh)
         lg = empty(f"{name}_leg{s}", (s * .25, 0, .25), body)
-        sphere(.16, (0, -.05, -.1), (1, 1.4, .8), mc, lg)
+        sphere(.2, (0, -.07, -.1), (1, 1.4, .8), mc, lg)
     # 꼬리
     cu = bpy.data.curves.new(name + "_tail", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = .07; cu.bevel_resolution = 4
     sp = cu.splines.new("BEZIER"); sp.bezier_points.add(2)
@@ -199,7 +198,7 @@ def pose_arms(cat, f, up=0.0, l=None, r=None):
     for s, a in zip((-1, 1), cat["arms"]):
         ang = (l if s < 0 else r)
         if ang is None: ang = up * 2.6
-        a.rotation_euler = (0, s * -ang * -1 if False else -s * -ang, 0) if False else (0, s * ang, 0)
+        a.rotation_euler = (0, -s * (ang + .5), 0)   # 기본으로 몸에서 살짝 벌려서 팔이 잘 보이게
         a.keyframe_insert("rotation_euler", frame=f)
 
 def town(ground=True):
@@ -385,7 +384,7 @@ elif SC == 9:  # 머리부터 땅에 박혔다가 쏙 빠져서 엄지척
             k = ease((t - tp) / .5)
             key(c["root"], f, loc=(0, 0, 2.1 * (1 - k) + math.sin(min(1, k) * math.pi) * 1.2), rot=(math.pi * (1 - k), 0, 0))
             face(c, False, f)
-            pose_arms(c, f, l=.4, r=(2.9 if t - tp > .7 else .4))
+            pose_arms(c, f, l=.2, r=(2.3 if t - tp > .7 else .2))
             for i, s in enumerate(stars):
                 a = t * 5 + i * 2.1; s.hide_render = False; s.keyframe_insert("hide_render", frame=f)
                 s.location = (math.cos(a) * .7, math.sin(a) * .7, 2.2); s.keyframe_insert("location", frame=f)

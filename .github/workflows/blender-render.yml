@@ -1,0 +1,32 @@
+name: 블렌더 시험편 렌더 (임시)
+on:
+  push:
+    branches: [claude/project-thread-o92509]
+    paths: ["03-자동화/shorts-3d/blender/world.py", "03-자동화/shorts-3d/blender/durs.json"]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        sc: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxkbcommon0 libsm6 libgl1 > /dev/null && pip install -q bpy==5.3.1
+      - name: 렌더
+        working-directory: 03-자동화/shorts-3d/blender
+        run: |
+          D=$(python -c "import json;print(json.load(open('durs.json'))[${{ matrix.sc }}-1])")
+          mkdir -p fr && python world.py -- ${{ matrix.sc }} $D fr > log.txt 2>&1 || (tail -50 log.txt; exit 1)
+          ffmpeg -loglevel error -y -framerate 24 -start_number 1 -i fr/s${{ matrix.sc }}_%04d.jpg -c:v libx264 -crf 12 -pix_fmt yuv420p s${{ matrix.sc }}.mp4
+      - name: 올리기
+        env: {GH_TOKEN: "${{ github.token }}"}
+        working-directory: 03-자동화/shorts-3d/blender
+        run: |
+          gh release view blender-test >/dev/null 2>&1 || gh release create blender-test --title "블렌더 시험 렌더 (임시)" --notes "임시" --latest=false --prerelease --target "${{ github.sha }}" || true
+          gh release upload blender-test s${{ matrix.sc }}.mp4 --clobber
