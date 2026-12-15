@@ -23,7 +23,7 @@ OUTRO_SEC = 3.0
 
 
 def add_outro(mp4: Path, lines: list, total: float) -> float:
-    """영상 끝에 검은 화면 + 안내 문구(예: 구독하면 더 많은 이야기를 볼 수 있어요)를 붙인다.
+    """영상 끝에 검은 화면 + 안내 문구(예: 구독하고 알림 켜면 새 이야기를 가장 먼저 볼 수 있어요)를 붙인다.
     eps/<편>.json 의 "outro": ["줄1", "줄2", ...] 가 있을 때만. 마지막 줄은 핑크."""
     font = HERE / "Pretendard-ExtraBold.otf"
     n = len(lines)

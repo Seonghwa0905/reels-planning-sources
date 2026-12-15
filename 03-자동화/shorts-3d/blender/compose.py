@@ -45,7 +45,7 @@ def overlay(i):
 
 def outro():
     im = Image.new("RGB", (1080, 1920), (0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(FONT, 96)
-    for j, (t, c) in enumerate((("구독하면", WHITE), ("더 많은 이야기를", WHITE), ("볼 수 있어요", PINK))):
+    for j, (t, c) in enumerate((("구독하고 알림 켜면", WHITE), ("새 이야기를", WHITE), ("가장 먼저 볼 수 있어요", PINK))):
         d.text((540, 830 + j * 130), t, font=f, fill=c, anchor="mm")
     p = work / "outro.png"; im.save(p); return p
 
@@ -53,7 +53,9 @@ def outro():
 parts = []
 for i, du in enumerate(durs):
     ov = overlay(i); pp = work / f"p{i}.mp4"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", str(FPS), "-start_number", "1", "-i", str(frames / f"s{i+1}_%04d.jpg"),
+    mp = frames / f"s{i+1}.mp4"
+    src = ["-i", str(mp)] if mp.exists() else ["-framerate", str(FPS), "-start_number", "1", "-i", str(frames / f"s{i+1}_%04d.jpg")]
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *src,
                     "-i", str(ov), "-filter_complex", "color=black:s=1080x1920:r=24[bg];[bg][0:v]overlay=0:495:shortest=1[a];[a][1:v]overlay=0:0,format=yuv420p",
                     "-c:v", "libx264", "-crf", "18", "-r", str(FPS), str(pp)], check=True)
     parts.append(pp)
