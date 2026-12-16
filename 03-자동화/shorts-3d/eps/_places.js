@@ -370,7 +370,7 @@ P.bosingak=()=>{const g=new THREE.Group();seedReset(71);
   for(let i=0;i<420;i++){const p=new THREE.Group();const bd=cyl(.26,.3,1.1,cols[i%cols.length],8);bd.position.y=.55;p.add(bd);const hd=ball(.2,'#f1c27d',8);hd.position.y=1.3;p.add(hd);
     let x,z;do{x=(rnd()-.5)*40;z=(rnd()-.2)*28;}while(Math.abs(x)<6&&Math.abs(z)<6);p.position.set(x,0,z);p.userData.o=rnd()*6;crowd.add(p);}
   crowd.userData.tick=(t,k=1)=>crowd.children.forEach(p=>{p.children[1].position.y=1.3+Math.max(0,Math.sin(t*6+p.userData.o))*.12*k;});
-  for(const x of[-6,6]){const pl=new THREE.PointLight('#ffd7a0',40,22,1.5);pl.position.set(x,7,6);g.add(pl);}const bl2=new THREE.PointLight('#ffe7c2',25,10,1.5);bl2.position.set(0,5.6,3);g.add(bl2);
+  for(const x of[-6,6]){const pl=new THREE.PointLight('#ffd7a0',40,22,1.5);pl.position.set(x,7,6);g.add(pl);}const bl2=new THREE.PointLight('#ffe7c2',8,10,1.5);bl2.position.set(0,5.6,3);g.add(bl2);
   g.userData={bell:BL,log,crowd,top:2.2};return g;};
 P.tongs=()=>{const g=new THREE.Group();for(const s of[-1,1]){const a=cyl(.025,.025,2,'#c9ccd2',6);a.position.set(s*.04,1,0);a.rotation.z=s*.03;g.add(a);}const h=box(.12,.25,.12,'#222',.03);h.position.y=2;g.add(h);return g;};
 P.subway=()=>{const g=new THREE.Group();seedReset(81);const PY=1.1;
