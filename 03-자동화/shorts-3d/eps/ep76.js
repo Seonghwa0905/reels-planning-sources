@@ -13,14 +13,14 @@ const wNo=PL.word('금지!','#ff4d4d',.6);SW.add(wNo);const w2m=PL.word('2m','#f
 const qs=[0,1,2].map(()=>{const q=PL.sprite('?','#ffd166',.5);SW.add(q);return q;});
 const shake=(t,a)=>[Math.sin(t*61)*a+Math.sin(t*37)*a*.6,Math.cos(t*53)*a,0];
 const D=U.doors[4];// 4-1 문 (x=2)
-function base(){only(SW);indoor('#0d1015');bloom.strength=.25;[st,tg,wNo,w2m,wLate,arrow,...qs].forEach(o=>o.visible=false);nav.visible=false;
- U.train.visible=true;U.train.position.x=0;U.doors.forEach(o=>{o.L.position.x=o.x-.45;o.R.position.x=o.x+.45;});ph.visible=true;ph.position.set(D.x-.1,.12,.35);ph.rotation.set(-Math.PI/2,0,.4);
+function base(){only(SW);U.map.material.color.set('#8a8a8a');indoor('#0d1015');bloom.strength=.25;[st,tg,wNo,w2m,wLate,arrow,...qs].forEach(o=>o.visible=false);nav.visible=false;
+ U.train.visible=true;U.train.position.x=0;U.doors.forEach(o=>{o.L.position.x=o.x-.45;o.R.position.x=o.x+.45;});ph.visible=true;ph.position.set(D.x-.1,.12,.9);ph.rotation.set(-Math.PI/2,0,.4);
  me.visible=true;me.position.set(D.x,PY,-1.2);me.rotation.set(0,Math.PI,0);pose(me,{});st.position.set(-3,PY,-3);st.rotation.set(0,Math.PI/2,0);pose(st,{});}
 const openD=(k)=>{D.L.position.x=D.x-.45-k*.85;D.R.position.x=D.x+.45+k*.85;};
 return [
  // 1 내리다가 폰이 틈으로 쏙: 열린 문에서 나오는 밤티, 손에서 폰이 미끄러져 선로로
  (t,d)=>{base();openD(1);const k=ease(clamp(t/(d*.4)));me.position.set(D.x,PY,lerp(.6,-.7,k));pose(me,{walk:t*10,armR:.9});
-   const f=clamp((t-d*.45)/(d*.35));ph.position.set(D.x+.25,lerp(PY+.9,.12,f*f),lerp(-.5,.35,f));ph.rotation.set(-f*Math.PI/2,f*3,f*2);if(f>=1)pose(me,{shock:1,armsUp:.6});
+   const f=clamp((t-d*.45)/(d*.35));ph.position.set(D.x+.25,lerp(PY+.9,.12,f*f),lerp(-.5,.9,f));ph.rotation.set(-f*Math.PI/2,f*3,f*2);if(f>=1)pose(me,{shock:1,armsUp:.6});
    U.train.position.x=0;camAt([D.x+3.4,PY+2.6,-6.6],[D.x,PY+.6,-.2],50);},
  // 2 절대 내려가면 안 돼요: 다음 열차가 불빛과 함께 들어옴
  (t,d)=>{base();openD(0);const k=clamp(t/d);U.train.position.x=lerp(-34,-6,ease(k));me.position.set(D.x,PY,-.9);pose(me,{shock:1,armL:-1.2,armR:1.2});wNo.visible=true;wNo.position.set(D.x,PY+3.3,-.8);
@@ -34,17 +34,17 @@ return [
  // 5 2미터 집게: 역무원이 긴 집게를 꺼내 들어 보임
  (t,d)=>{base();openD(0);U.train.visible=false;st.visible=true;st.position.set(D.x-1.1,PY,-1.6);st.rotation.set(0,Math.PI,0);tg.visible=true;const k=ease(clamp(t*1.5));
    tg.position.set(D.x-.6,PY+lerp(-1.6,.2,k),-2.2);tg.rotation.set(0,0,.05);pose(st,{armR:.3});me.position.set(D.x+.9,PY,-1.5);me.rotation.set(0,Math.PI-.5,0);pose(me,{shock:1});
-   w2m.visible=k>.8;w2m.position.set(D.x-.3,PY+2.3,-2.6);camAt([D.x,PY+2.1,-7.4],[D.x-.1,PY+1.1,-1.2],50);},
+   w2m.visible=k>.8;w2m.position.set(D.x-.1,PY+1.9,-3.2);camAt([D.x,PY+2.1,-7.4],[D.x-.1,PY+1.1,-1.2],50);},
  // 6 운행 끝난 밤늦게: 불이 어두워지고 역무원이 문을 열고 집게로 폰을 집음
  (t,d)=>{base();U.train.visible=false;bloom.strength=.15;indoor('#05070a');openD(1);me.visible=false;st.visible=true;st.position.set(D.x-.9,PY,-.6);st.rotation.set(0,0,0);pose(st,{armR:1.4});
-   const k=ease(clamp(t/(d*.6)));tg.visible=true;tg.position.set(D.x-.2,lerp(PY+.2,.0,k),lerp(-.3,.3,k));tg.rotation.set(lerp(0,-.35,k),0,0);
-   const up=clamp((t-d*.65)/(d*.3));ph.position.y=.12+up*1.2;ph.position.z=.35-up*.4;wLate.visible=true;wLate.position.set(D.x,PY+3.2,-.6);camAt([D.x+3.4,PY+1.7,-1.4],[D.x-.3,.5,.4],54);},
+   const k=ease(clamp(t/(d*.6)));tg.visible=true;tg.position.set(D.x-.2,lerp(PY+.2,.0,k),lerp(-.3,.85,k));tg.rotation.set(lerp(0,-.35,k),0,0);
+   const up=clamp((t-d*.65)/(d*.3));ph.position.y=.12+up*1.2;ph.position.z=.9-up*.9;wLate.visible=true;wLate.position.set(D.x,PY+3.2,-.6);camAt([D.x+3.4,PY+1.7,-1.4],[D.x-.3,.5,.4],54);},
  // 7 오늘은 폰 없이 집에: 텅 빈 손으로 벤치에 앉은 밤티
  (t,d)=>{base();U.train.visible=false;me.position.set(6,PY+.6,-6.4);me.rotation.set(0,0,0);pose(me,{});me.userData.eyes.forEach(e=>e.scale.set(1.3,.4,1));
    camAt([lerp(6.4,6.2,t/d),PY+1.8,lerp(-2.2,-2.8,t/d)],[6,PY+1.2,-6.4],42);},
  // 8 길 알려 줄 폰은 선로 위: 노선도 앞에서 헤매는 밤티 → 선로 위 폰이 길 안내 중
  (t,d)=>{base();U.train.visible=false;const half=t<d*.55;
-   if(half){me.position.set(-7,PY,-6.2);me.rotation.set(0,Math.PI,0);pose(me,{});qs.forEach((q,i)=>{q.visible=true;q.position.set(-7.8+i*.8,PY+2.4+Math.sin(t*5+i)*.1,-6.3);});
-     camAt([-6.4,PY+1.9,-2.6],[-7,PY+1.8,-7.4],46);}
-   else{nav.visible=true;arrow.visible=true;arrow.position.set(D.x,.55+Math.sin(t*6)*.04,.35);camAt([D.x+.5,.9,-.9],[D.x,.12,.35],36);}},
+   if(half){me.position.set(-6.3,PY,-5.9);me.rotation.set(0,Math.PI+.6,0);pose(me,{});qs.forEach((q,i)=>{q.visible=true;q.position.set(-7.8+i*.8,PY+2.4+Math.sin(t*5+i)*.1,-6.3);});
+     camAt([-4.4,PY+2.1,-2.2],[-7.2,PY+1.7,-7.6],48);}
+   else{nav.visible=true;arrow.visible=true;arrow.position.set(D.x-.1,.55+Math.sin(t*6)*.04,.9);camAt([D.x+.4,.9,-.4],[D.x-.1,.12,.9],36);}},
 ];}
