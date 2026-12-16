@@ -402,7 +402,7 @@ P.subway=()=>{const g=new THREE.Group();seedReset(81);const PY=1.1;
   for(const x of[-8,8]){const pl=new THREE.PointLight('#eef6ff',20,20,1.4);pl.position.set(x,PY+3.6,-2);g.add(pl);}
   g.userData={PY,train,doors,map};return g;};
 
-P.word=(txt,col='#ffffff',h=.5)=>{const W=512,H=160;const t=ctex(W,H,(x,w,hh)=>{x.clearRect(0,0,w,hh);x.font='900 112px P, sans-serif';x.textAlign='center';x.textBaseline='middle';x.lineWidth=18;x.strokeStyle='#1b1b1b';x.strokeText(txt,w/2,hh/2+6);x.fillStyle=col;x.fillText(txt,w/2,hh/2+6);});
+P.word=(txt,col='#ffffff',h=.5)=>{const W=512,H=160;const t=ctex(W,H,(x,w,hh)=>{x.clearRect(0,0,w,hh);let fs=112;x.font=`900 ${fs}px P, sans-serif`;while(fs>40&&x.measureText(txt).width>w-36){fs-=4;x.font=`900 ${fs}px P, sans-serif`;}x.textAlign='center';x.textBaseline='middle';x.lineWidth=18*fs/112;x.strokeStyle='#1b1b1b';x.strokeText(txt,w/2,hh/2+6);x.fillStyle=col;x.fillText(txt,w/2,hh/2+6);});
   const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthTest:false}));s.renderOrder=902;s.scale.set(h*W/H,h,1);return s;};
 
 // ---------- 2026-12-16 "일상 속의 만약에" 10편 장소들
