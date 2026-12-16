@@ -277,5 +277,47 @@ P.door=()=>{const g=new THREE.Group();seedReset(41);
   const lt=new THREE.PointLight('#ffd7a8',45,14,1.4);lt.position.set(.5,4,2.5);g.add(lt);
   g.userData={door:dr,peep:ph};return g;};
 
+
+// ---------- 바람 편 (2026-12-16): 색 바꾼 고양이, 카페(창 너머 안쪽이 보임), 벽시계
+P.tint=(o,col,k=.75)=>{o.traverse(m=>{if(m.isMesh&&m.material&&m.material.color){const c=m.material.color.getHexString();m.material=m.material.clone();
+  if(!['111111','1a1a1a','7a2e3a','ff7b9c','ffffff'].includes(c))m.material.color.lerp(new THREE.Color(col),k);}});return o;};
+P.clock=()=>{const g=new THREE.Group();const f=cyl(.45,.45,.08,M('#fbf7f0'),32);f.rotation.x=Math.PI/2;g.add(f);const r=new THREE.Mesh(new THREE.TorusGeometry(.45,.04,8,32),M('#3a3f47'));g.add(r);
+  for(let i=0;i<12;i++){const t=box(.03,.08,.02,'#333');const a=i/12*Math.PI*2;t.position.set(Math.sin(a)*.37,Math.cos(a)*.37,.05);t.rotation.z=-a;g.add(t);}
+  const hh=box(.04,.22,.02,'#222');hh.geometry.translate(0,.11,0);hh.position.z=.06;g.add(hh);const mh=box(.03,.33,.02,'#c0392b');mh.geometry.translate(0,.16,0);mh.position.z=.07;g.add(mh);
+  g.userData.set=(min)=>{mh.rotation.z=-min/60*Math.PI*2;hh.rotation.z=-(3+min/60)/12*Math.PI*2;};g.userData.set(0);return g;};
+P.cafe=()=>{const g=new THREE.Group();seedReset(51);
+  const road=new THREE.Mesh(new THREE.PlaneGeometry(90,16),tex(asphalt([9,1.6]),{roughness:.95}));road.rotation.x=-Math.PI/2;road.position.set(0,0,12);road.receiveShadow=true;g.add(road);
+  const walk=new THREE.Mesh(new THREE.PlaneGeometry(90,8),tex(tiles([30,3]),{roughness:.8}));walk.rotation.x=-Math.PI/2;walk.position.set(0,.01,3.6);walk.receiveShadow=true;g.add(walk);
+  // 앞벽(창 구멍) z=0
+  const WC='#5b4636';for(const[w,h,x,y]of[[14,.6,0,.3],[14,1.6,0,4],[4,3.4,-5,1.9],[4,3.4,5,1.9]]){const b=box(w,h,.3,M(WC,{roughness:.7}));b.position.set(x,y,0);g.add(b);}
+  const glass=new THREE.Mesh(new THREE.BoxGeometry(6,2.6,.04),new THREE.MeshStandardMaterial({color:'#dff0f7',transparent:true,opacity:.12,roughness:.02,metalness:.2}));glass.position.set(0,1.9,0);g.add(glass);
+  for(const x of[-3,3]){const m=box(.1,2.6,.12,'#2b211a');m.position.set(x,1.9,.05);g.add(m);}
+  const door=box(1.2,2.6,.08,M('#2b211a',{roughness:.5}),.03);door.position.set(4,1.3,.18);g.add(door);const dg=box(.8,1.8,.1,M('#dff0f7',{transparent:true,opacity:.3}));dg.position.set(4,1.5,.18);g.add(dg);
+  const handle=cyl(.03,.03,.5,M('#d4b36a',{metalness:.9,roughness:.2}),8);handle.position.set(3.6,1.3,.3);g.add(handle);
+  const awT=ctex(256,64,(x,w,h)=>{for(let i=0;i<8;i++){x.fillStyle=i%2?'#1f4d3a':'#f3ece0';x.fillRect(i*w/8,0,w/8,h);}});
+  const aw=new THREE.Mesh(new THREE.BoxGeometry(14,.1,1.6),tex(awT));aw.position.set(0,3.4,.8);aw.rotation.x=.3;g.add(aw);
+  // 안쪽
+  const fl=new THREE.Mesh(new THREE.PlaneGeometry(14,7),tex(wood([4,2],'#a77b56','#94693f'),{roughness:.6}));fl.rotation.x=-Math.PI/2;fl.position.set(0,.005,-3.5);g.add(fl);
+  const bw=new THREE.Mesh(new THREE.PlaneGeometry(14,5),M('#e9dcc6',{roughness:.95}));bw.position.set(0,2.5,-7);g.add(bw);
+  for(const x of[-7,7]){const sw=new THREE.Mesh(new THREE.PlaneGeometry(7,5),M('#e2d3bb'));sw.position.set(x,2.5,-3.5);sw.rotation.y=x<0?Math.PI/2:-Math.PI/2;g.add(sw);}
+  const ceil=new THREE.Mesh(new THREE.PlaneGeometry(14,7),M('#3a2e26'));ceil.rotation.x=Math.PI/2;ceil.position.set(0,4.6,-3.5);g.add(ceil);
+  const counter=box(4,1.1,1,'#6b4a33',.05);counter.position.set(-4,.55,-6);g.add(counter);for(let i=0;i<5;i++){const c=cyl(.1,.08,.2,['#fff','#e9c46a','#fff','#f4a261','#fff'][i],10);c.position.set(-5.4+i*.6,1.2,-6);g.add(c);}
+  const shelf=box(3,.08,.4,'#6b4a33');shelf.position.set(3,2.6,-6.8);g.add(shelf);for(let i=0;i<7;i++){const j=cyl(.12,.12,.35,['#7a5c3e','#3d5a80','#c0392b'][i%3],10);j.position.set(1.8+i*.4,2.82,-6.8);g.add(j);}
+  const clk=P.clock();clk.position.set(-1.5,3.2,-6.95);g.add(clk);
+  // 테이블 + 의자 (창가)
+  const tbl=new THREE.Group();tbl.position.set(0,0,-1.6);g.add(tbl);const top=cyl(.85,.85,.07,M('#f3ece0',{roughness:.3}),28);top.position.y=1.0;tbl.add(top);
+  const leg=cyl(.06,.06,1,'#2b2f36',10);leg.position.y=.5;tbl.add(leg);const ft=cyl(.4,.45,.05,'#2b2f36',16);ft.position.y=.03;tbl.add(ft);
+  for(const x of[-1.15,1.15]){const ch=new THREE.Group();ch.position.set(x,0,-1.6);g.add(ch);const sb=box(.7,.08,.7,'#7a5638',.03);sb.position.y=.62;ch.add(sb);const bk=box(.08,.8,.7,'#7a5638',.03);bk.position.set(x<0?-.33:.33,1.05,0);ch.add(bk);
+    for(const dx of[-.28,.28])for(const dz of[-.28,.28]){const l=cyl(.03,.03,.62,'#2b2f36',6);l.position.set(dx,.31,dz);ch.add(l);}}
+  const cup1=cyl(.1,.08,.18,'#ffffff',12);cup1.position.set(-.35,1.13,-1.5);g.add(cup1);const cup2=cyl(.1,.08,.18,'#ffffff',12);cup2.position.set(.35,1.13,-1.5);g.add(cup2);
+  const pend=new THREE.Group();pend.position.set(0,4.6,-1.6);g.add(pend);const cord=cyl(.01,.01,1.4,'#111',4);cord.position.y=-.7;pend.add(cord);
+  const shade=new THREE.Mesh(new THREE.ConeGeometry(.35,.35,20,1,true),M('#1f4d3a',{side:THREE.DoubleSide}));shade.position.y=-1.5;pend.add(shade);const bulb=new THREE.Mesh(new THREE.SphereGeometry(.09,10,8),glow('#ffd89a',3));bulb.position.y=-1.62;pend.add(bulb);
+  const pl=new THREE.PointLight('#ffcf8a',9,9,1.5);pl.position.set(0,3,-1.6);g.add(pl);const pl2=new THREE.PointLight('#ffe0b0',8,14,1.5);pl2.position.set(0,3.5,-5);g.add(pl2);
+  // 밖: 화분, 벤치, 가로등, 건물
+  add(g,P.planter('#3f7d4e'),-4.5,0,.9);const bn=P.bench(2.4);bn.position.set(-2.2,0,2.4);bn.rotation.y=Math.PI;g.add(bn);
+  const lp=P.lamp();lp.position.set(7.5,0,5.6);lp.rotation.y=Math.PI;g.add(lp);
+  const fl2=box(14,3,.3,'#d9cbb8');fl2.position.set(0,6.3,0);g.add(fl2);for(let i=0;i<5;i++){const w=new THREE.Mesh(new THREE.PlaneGeometry(1.4,1.4),glow('#ffe7b8',.3));w.position.set(-5.6+i*2.8,6.3,.16);g.add(w);}
+  g.userData={table:tbl,clock:clk,door,handle,bench:bn,glass};return g;};
+
 function seedReset(s){for(let i=0;i<s;i++)rnd();}
 return P;}
