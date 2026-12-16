@@ -8,7 +8,7 @@ const bowl=new THREE.Group();KT.add(bowl);{const b=new THREE.Mesh(new THREE.Sphe
 const salt=[];for(let i=0;i<60;i++){const s=new THREE.Mesh(new THREE.BoxGeometry(.06,.06,.06),M('#ffffff',{roughness:.3}));KT.add(s);salt.push(s);}
 const bar=new THREE.Group();KT.add(bar);const frm=box(.9,4,.1,M('#ffffff',{transparent:true,opacity:.35}));frm.position.y=2;bar.add(frm);const fill=new THREE.Mesh(new THREE.BoxGeometry(.8,1,.12),glow('#ff8a3d',.5));bar.add(fill);
 const W=(t,c,h)=>{const w=PL.word(t,c,h);KT.add(w);return w;};
-const w19=W('1,930mg','#ffd166',.7),wDay=W('하루 2,000mg','#ff6b6b',.45),wPuff=W('퉁퉁','#ffb3c7',.8),wOops=W('...','#ffffff',.9);
+const w19=W('1,930mg','#ffd166',.7),wDay=W('하루 2,000mg','#ff6b6b',.42),wPuff=W('퉁퉁','#ffb3c7',.8),wOops=W('...','#ffffff',.9);
 const drops=[0,1,2].map(()=>{const s=PL.sprite('!','#ffd166',.5);KT.add(s);return s;});
 const ALL=[bowl,...salt,bar,w19,wDay,wPuff,wOops,...drops];
 function base(){only(KT);setTime('day');indoor('#140f0c');bloom.strength=.1;ALL.forEach(o=>o.visible=false);pot.visible=true;pot.position.set(0,TY,.1);pot.rotation.set(0,0,0);pot.userData.soup.position.y=.42;pot.userData.nd.visible=true;
@@ -22,7 +22,7 @@ return [
  (t,d)=>{base();me.visible=false;salt.forEach((s,i)=>{s.visible=true;const q=(t*.6+i/60)%1;s.position.set(Math.sin(i*7)*.5,TY+2.4-q*2,.1+Math.cos(i*3)*.5);s.rotation.set(t+i,t*2,i);});
    w19.visible=true;w19.position.set(0,TY+2.8,.1);camAt([0,TY+2.2,3.4],[0,TY+.9,0],46);},
  // 3 하루 권장량 2,000mg 거의 다: 막대가 한 그릇만으로 거의 꽉
- (t,d)=>{base();bar.position.set(-1.9,TY,-.3);setBar(.965*ease(clamp(t/(d*.6))));wDay.visible=true;wDay.position.set(-.9,TY+4.0,-.2);const ln=box(1.3,.05,.14,'#ff4d4d');ln.position.set(0,3.6,0);bar.add(ln);
+ (t,d)=>{base();bar.position.set(-1.9,TY,-.3);setBar(.965*ease(clamp(t/(d*.6))));wDay.visible=true;wDay.position.set(-.3,TY+4.0,-.2);const ln=box(1.3,.05,.14,'#ff4d4d');ln.position.set(0,3.6,0);bar.add(ln);
    pose(me,{shock:1});camAt([.2,3.8,10.2],[.2,2.5,0],52);bar.remove(ln);},
  // 4 나트륨은 국물에 잔뜩: 국물 클로즈업, 소금 반짝
  (t,d)=>{base();me.visible=false;salt.forEach((s,i)=>{s.visible=i<30;s.position.set(Math.sin(i*7)*.55,TY+.45+Math.sin(t*3+i)*.02,.1+Math.cos(i*3)*.55);});const e=ease(t/d);camAt([0,lerp(TY+2.4,TY+1.6,e),lerp(2.6,1.6,e)],[0,TY+.4,.1],44);},

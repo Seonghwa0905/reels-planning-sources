@@ -9,7 +9,7 @@ const big=PL.cup();big.scale.setScalar(3.2);OF.add(big);
 const bar=new THREE.Group();OF.add(bar);const frame=box(.9,4.2,.1,M('#ffffff',{transparent:true,opacity:.35}));frame.position.y=2.1;bar.add(frame);
 const fill=new THREE.Mesh(new THREE.BoxGeometry(.8,1,.12),glow('#c98a4b',.5));bar.add(fill);const line=new THREE.Mesh(new THREE.BoxGeometry(1.3,.06,.14),glow('#ff4d4d',1.2));line.position.y=4.2/3.75*1;bar.add(line);
 const W=(t,c,h)=>{const w=PL.word(t,c,h);OF.add(w);return w;};
-const w10=W('10잔','#ffd166',.9),w400=W('400mg','#ff6b6b',.55),w150=W('150mg','#ffd166',.8),w25=W("2.5잔 = 하루치","#ffffff",.38),w4=W('x4','#ff4d4d',1.2),wDay=W('다음 날','#cfe8ff',.6);
+const w10=W('10잔','#ffd166',.9),w400=W('400mg','#ff6b6b',.55),w150=W('150mg','#ffd166',.65),w25=W("2.5잔 = 하루치","#ffffff",.38),w4=W('x4','#ff4d4d',1.2),wDay=W('다음 날','#cfe8ff',.6);
 const heart=PL.sprite('♥','#ff4d6d',1.0);OF.add(heart);const zz=PL.zzz();OF.add(zz);
 const ALL=[...cups,big,bar,w10,w400,w150,w25,w4,wDay,heart,zz];
 function base(){only(OF);setTime('day');indoor('#1e2228');bloom.strength=.15;ALL.forEach(o=>o.visible=false);
@@ -21,10 +21,10 @@ return [
  (t,d)=>{base();const k=clamp(t/(d*.6));lineCups(Math.ceil(k*10));pose(me,{shock:1,armsUp:.3});w10.visible=k>=1;w10.position.set(0,4.4,-.6);
    const e=ease(t/d);camAt([0,lerp(3.4,3.0,e),lerp(7.6,6.2,e)],[0,1.9,-.2],50);},
  // 2 하루 권장량 400mg: 빨간 선이 있는 막대
- (t,d)=>{base();lineCups(10);bar.position.set(-2.6,0,.6);setBar(0);line.position.y=4.2/3.75;w400.visible=true;w400.position.set(-2.6,1.75,.8);me.rotation.set(0,-.4,0);
+ (t,d)=>{base();lineCups(10);bar.position.set(-2.6,0,.6);setBar(0);line.position.y=4.2/3.75;w400.visible=true;w400.position.set(-1.9,1.85,.8);me.rotation.set(0,-.4,0);
    camAt([-1.5,3.0,7.4],[-1.5,2.0,0],50);},
  // 3 아메리카노 한 잔 150mg: 커다란 컵 클로즈업
- (t,d)=>{base();big.visible=true;big.position.set(0,0,0);big.rotation.y=t*.4;w150.visible=true;w150.position.set(0,2.9,.3);me.visible=false;OF.userData.chair.position.set(0,0,9);
+ (t,d)=>{base();big.visible=true;big.position.set(0,0,0);big.rotation.y=t*.4;w150.visible=true;w150.position.set(0,2.25,.6);me.visible=false;OF.userData.chair.position.set(0,0,9);
    camAt([0,2.2,4.6],[0,1.3,0],46);},
  // 4 두 잔 반이면 하루치: 막대가 400 선까지 차오름
  (t,d)=>{base();lineCups(10);cups.forEach((k,i)=>{if(i<3)k.position.y=DY+.6+Math.sin(t*3+i)*.03;});bar.position.set(-2.6,0,.6);const k=ease(clamp(t/(d*.6)));setBar(400*k);line.position.y=4.2/3.75;
