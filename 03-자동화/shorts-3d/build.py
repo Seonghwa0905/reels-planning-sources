@@ -72,7 +72,10 @@ def main(ep: str, vid: str):
     srv = subprocess.Popen([sys.executable, "-m", "http.server", "8765"], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.5)
     try:
-        subprocess.run(["node", "render.js", ep, "full", f"out_{ep}_full"], cwd=HERE, check=True)
+        # "engine": "v2" 이면 9:16 전체 화면 + 새 배경(engine2.html, eps/_places.js)으로 렌더링
+        v2 = d.get("engine") == "v2"
+        env = dict(__import__("os").environ, ENGINE="engine2.html") if v2 else None
+        subprocess.run(["node", "render2.js" if v2 else "render.js", ep, "full", f"out_{ep}_full"], cwd=HERE, check=True, env=env)
     finally:
         srv.terminate()
     frames = HERE / f"out_{ep}_full"
@@ -100,7 +103,7 @@ def main(ep: str, vid: str):
     # 5) 장면 사진, 썸네일
     for i, s in enumerate(scenes):
         f = round((s["start"] + s["dur"] * 0.55) * 30)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{f:05d}.jpg"), "-vf", "crop=1080:1080:0:495",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{f:05d}.jpg"), "-vf", "crop=1080:1080:0:" + ("300" if d.get("engine") == "v2" else "495"),
                         "-q:v", "4", str(out / f"scene{i+1}.jpg")], check=True)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{45:05d}.jpg"), "-q:v", "3", str(out / "thumbnail.jpg")], check=True)
     (out / "duration.txt").write_text(str(total))
