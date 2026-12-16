@@ -20,12 +20,14 @@ const reach=(L,from,to)=>{const d=new THREE.Vector3().subVectors(to,from);const 
  L.userData.a.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.clone().normalize());L.userData.p.position.copy(to);};
 const shake=(t,a)=>[Math.sin(t*61)*a+Math.sin(t*37)*a*.6,Math.cos(t*53)*a,0];
 const TZ=-1.6;
-function sit(){lv.position.set(-.72,.38,TZ);lv.rotation.set(0,Math.PI/2,0);fr.position.set(.72,.38,TZ);fr.rotation.set(0,-Math.PI/2,0);pose(lv,{});pose(fr,{});}
+function sit(){resetArms(lv);resetArms(fr);lv.position.set(-.72,.38,TZ);lv.rotation.set(0,Math.PI/2,0);fr.position.set(.72,.38,TZ);fr.rotation.set(0,-Math.PI/2,0);pose(lv,{});pose(fr,{});}
 function base(){only(CF);me.visible=true;setTime('day',[0,0,0]);bloom.strength=.12;sit();L1.visible=L2.visible=heart.visible=tclock.visible=gift.visible=false;blush.material.opacity=0;steam.visible=false;
  me.position.set(2.6,0,1.4);me.rotation.set(0,Math.PI+.25,0);pose(me,{});me.userData.eyes.forEach(e=>e.scale.set(1,1,1));}
-// 테이블 위 손잡기 (두 발이 가운데서 만남)
-const handsUp=(k=1)=>{reach(L1,new THREE.Vector3(-.5,1.1,TZ+.05),new THREE.Vector3(lerp(-.4,-.07,k),1.12,TZ+.08));reach(L2,new THREE.Vector3(.5,1.1,TZ+.05),new THREE.Vector3(lerp(.4,.07,k),1.12,TZ+.08));};
-const handsDown=(k=1)=>{reach(L1,new THREE.Vector3(-.5,.8,TZ+.1),new THREE.Vector3(lerp(-.45,-.07,k),.76,TZ+.75));reach(L2,new THREE.Vector3(.5,.8,TZ+.1),new THREE.Vector3(lerp(.45,.07,k),.76,TZ+.75));};
+// 진짜 팔을 뻗어 손잡기: 애인 왼팔(카메라 쪽) + 친구 오른팔(카메라 쪽)
+const resetArms=(o)=>{const u=o.userData;for(const a of[u.aL,u.aR]){a.rotation.x=0;a.scale.set(1,1,1);}};
+const armTo=(rx,sc)=>{for(const a of[lv.userData.aL,fr.userData.aR]){a.rotation.x=-rx;a.rotation.z=0;a.scale.set(1,sc,1);}};
+const handsUp=(k=1)=>armTo(lerp(.2,1.5,k),lerp(1,1.85,k));
+const handsDown=(k=1)=>armTo(lerp(.1,.95,k),lerp(1,2.05,k));
 return [
  // 1 창밖에서 본다: 밤티 등 너머로 창 안, 두 사람 손이 천천히 겹침 → 카메라 밀고 들어감
  (t,d)=>{base();const k=ease(clamp(t/(d*.55)));handsUp(k);
@@ -50,12 +52,12 @@ return [
  (t,d)=>{base();setTime('sunset',[0,0,0]);handsUp();
    camAt([lerp(1.3,.7,ease(t/d)),1.7,lerp(5.2,3.4,ease(t/d))],[0,1.2,TZ],lerp(44,36,ease(t/d)));},
  // 7 생일 선물! 두 사람이 선물 상자를 들어 보임, 밤티 안도 + 하트
- (t,d)=>{base();setTime('sunset',[0,0,0]);gift.visible=true;const k=ease(clamp(t*2));gift.position.set(0,1.25+k*.25,TZ+.1);gift.rotation.y=Math.sin(t*2)*.2;
-   reach(L1,new THREE.Vector3(-.5,1.1,TZ+.05),new THREE.Vector3(-.28,1.3+k*.25,TZ+.1));reach(L2,new THREE.Vector3(.5,1.1,TZ+.05),new THREE.Vector3(.28,1.3+k*.25,TZ+.1));
+ (t,d)=>{base();setTime('sunset',[0,0,0]);gift.visible=true;const k=ease(clamp(t*2));gift.position.set(0,1.25+k*.3,TZ+.37);gift.rotation.y=Math.sin(t*2)*.2;
+   armTo(lerp(.6,1.75,k),1.6);
    pose(me,{wave:t*6});heart.visible=t>.5;heart.position.set(2.6,2.4,1.4);heart.scale.setScalar(.4);
    camAt([1.0,1.8,4.4],[.6,1.3,TZ+.6],42);},
  // 8 아무도 모르죠: 안쪽 낮은 곳에서 탁자 밑 손잡기, 뒤로 창밖에 웃는 밤티
- (t,d)=>{base();setTime('sunset',[0,0,0]);gift.visible=true;gift.position.set(0,1.25,TZ+.1);gift.rotation.y=.2;const k=ease(clamp((t-.3)/(d*.5)));handsDown(k);
+ (t,d)=>{base();setTime('sunset',[0,0,0]);gift.visible=true;gift.position.set(0,1.25,TZ);gift.rotation.y=.2;const k=ease(clamp((t-.3)/(d*.5)));handsDown(k);
    me.visible=false;
    camAt([lerp(.5,.2,ease(t/d)),lerp(1.05,.88,ease(t/d)),lerp(3.6,2.2,ease(t/d))],[0,.8,TZ+.6],lerp(40,32,ease(t/d)));},
 ];}

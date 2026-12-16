@@ -12,7 +12,7 @@ html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden;fo
 #cv{position:absolute;left:0;top:0;width:1080px;height:1920px}
 #vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)}
 #label{position:absolute;top:170px;left:50%;transform:translateX(-50%);background:rgba(10,10,14,.78);color:#FF88C0;font-size:60px;padding:10px 32px;border-radius:18px;white-space:nowrap;display:none}
-#sub{position:absolute;left:50px;width:980px;top:1300px;transform:translateY(-50%);text-align:center;color:#fff;font-size:84px;line-height:1.22;
+#sub{position:absolute;left:60px;width:960px;top:1440px;transform:translateY(-50%);text-align:center;color:#fff;font-size:76px;line-height:1.2;
  -webkit-text-stroke:16px #000;paint-order:stroke fill;letter-spacing:-1px;text-shadow:0 6px 0 rgba(0,0,0,.35)}
 #sub b{color:#FD519D}
 </style></head><body>
@@ -140,15 +140,19 @@ const PL=(await import(`./eps/_places.js?v=${Date.now()}`)).default(ctx);ctx.PL=
 const mod=await import(`./eps/${EP}.js?v=${Date.now()}`);
 const SC=mod.default(ctx);
 const sub=document.getElementById('sub'),label=document.getElementById('label');
-function subHTML(n,k){const words=n.split(' ');const ls=[];let cur='';
- for(const w of words){if((cur+' '+w).trim().length>11&&cur){ls.push(cur);cur=w}else cur=(cur+' '+w).trim()}
- ls.push(cur);let html=ls.join('\n');
- if(k)html=html.replace(k,'\u0001'+k+'\u0002');
+// 자막: 한 번에 짧게(최대 2줄), 말하는 속도에 맞춰 조각이 차례로 바뀜 (2026-12-16)
+function chunks(n){const parts=n.split(/(?<=[.,?!…])\s+/).map(x=>x.trim()).filter(Boolean);const out=[];
+ for(const p of parts){const ws=p.split(' ');let cur='';for(const w of ws){if((cur+' '+w).trim().replace(/ /g,'').length>14&&cur){out.push(cur);cur=w}else cur=(cur+' '+w).trim()}if(cur)out.push(cur);}
+ return out;}
+function lines(c){const ws=c.split(' ');const ls=[];let cur='';for(const w of ws){if((cur+' '+w).trim().length>9&&cur){ls.push(cur);cur=w}else cur=(cur+' '+w).trim()}ls.push(cur);return ls.join('\n');}
+function subHTML(c,k){let html=lines(c);if(k&&html.replace(/\n/g,' ').includes(k)){const kk=html.includes(k)?k:null;if(kk)html=html.replace(kk,'\u0001'+kk+'\u0002');}
  return html.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\u0001/,'<b>').replace(/\u0002/,'</b>').replace(/\n/g,'<br>');}
+function subAt(s,t){const cs=chunks(s.narration);const L=cs.map(c=>c.replace(/ /g,'').length);const tot=L.reduce((a,b)=>a+b,0);
+ const v=s.voice||Math.max(.5,s.dur-.75);const x=Math.max(0,t-.15)/v*tot;let acc=0;for(let i=0;i<cs.length;i++){acc+=L[i];if(x<acc)return cs[i];}return cs[cs.length-1];}
 window.renderAt=(T)=>{
  let i=S.scenes.findIndex(s=>T>=s.start&&T<s.start+s.dur);if(i<0)i=S.scenes.length-1;
  const s=S.scenes[i];SC[i](T-s.start,s.dur);composer.render();
- sub.innerHTML=subHTML(s.narration,s.keyword);
+ sub.innerHTML=subHTML(subAt(s,T-s.start),s.keyword);
  if(s.label){label.style.display='block';label.textContent=s.label;}else label.style.display='none';
 };
 window.ready=true;
