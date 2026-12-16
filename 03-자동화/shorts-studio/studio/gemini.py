@@ -212,9 +212,44 @@ def pick_cuts(sil: list[tuple[float, float]], narrations: list[str], total: floa
     return picks[::-1]
 
 
+CHOP_DB = -42.0  # 장면 경계 앞뒤 20ms 소리가 이보다 크면 말 중간에서 잘린 것으로 본다
+
+
+def chopped_edges(pcm: bytes, rate: int, cuts: list[float]) -> list[tuple[int, float]]:
+    """장면 경계(cuts)마다 앞뒤 20ms 소리 크기를 재서, 말소리가 남아 있는 경계를 돌려준다.
+    돌려주는 값: (경계 번호 1부터, 더 큰 쪽 dB). 비어 있으면 끊김 없음."""
+    import array, math
+    x = array.array("h"); x.frombytes(pcm)
+    n = int(rate * 0.02)
+    def db(a, b):
+        seg = x[max(a, 0):max(b, 0)]
+        if not seg:
+            return -120.0
+        return 10 * math.log10(sum(v * v for v in seg) / len(seg) / 32768.0 ** 2 + 1e-12)
+    bad = []
+    for i, c in enumerate(cuts):
+        k = int(c * rate)
+        lv = max(db(k - n, k), db(k, k + n))
+        if lv > CHOP_DB:
+            bad.append((i + 1, round(lv, 1)))
+    return bad
+
+
 def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = None) -> list[float]:
     """영상 한 편의 내레이션을 한 번의 요청으로 읽고 장면별로 나눕니다.
-    (무료 등급은 음성 요청 횟수가 하루 몇 번으로 제한돼서, 장면마다 따로 요청하지 않습니다.)"""
+    (무료 등급은 음성 요청 횟수가 하루 몇 번으로 제한돼서, 장면마다 따로 요청하지 않습니다.)
+    나눈 자리에 말소리가 남아 있으면(음성 끊김) 한 번 다시 읽히고, 그래도 끊기면 오류를 내서
+    그 영상이 만들어지거나 업로드 대기열에 들어가지 않게 합니다."""
+    for attempt in range(2):
+        durs, bad = _speak_split(narrations, out_wavs, voice)
+        if not bad:
+            return durs
+        print(f"[음성 끊김 의심] 경계 {bad} (시도 {attempt + 1}/2)")
+    where = ", ".join(f"{i}↔{i + 1}번 장면({lv}dB)" for i, lv in bad)
+    raise RuntimeError(f"음성 끊김 의심: {where} 경계에서 말이 잘립니다. 대본 문장을 다듬고 다시 만들어 주세요.")
+
+
+def _speak_split(narrations: list[str], out_wavs: list[Path], voice: str | None = None):
     import subprocess
 
     prompt = "또렷하고 경쾌한 한국어 과학 해설자 톤으로, 조금 빠르게(초당 일곱 글자 정도) 읽어 주세요. 문단 사이에는 0.6초씩 쉬어 주세요.\n\n" + "\n\n".join(
@@ -249,7 +284,7 @@ def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = N
         a = int(bounds[i] * rate) * 2
         b = int(bounds[i + 1] * rate) * 2
         durs.append(_write_wav(wav, pcm[a:b], rate))
-    return durs
+    return durs, chopped_edges(pcm, rate, cuts)
 
 
 # ---------------------------------------------------------------- 주제 추천
