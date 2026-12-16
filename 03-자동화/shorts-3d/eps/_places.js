@@ -385,7 +385,7 @@ P.subway=()=>{const g=new THREE.Group();seedReset(81);const PY=1.1;
   for(let i=0;i<8;i++){const x=-14+i*4;const fr=box(.15,2.3,.15,'#8a9099');fr.position.set(x-1.9,PY+1.15,-.1);g.add(fr);
     const top=box(4,.5,.25,'#3a4048');top.position.set(x,PY+2.55,-.1);g.add(top);
     const nt=ctex(128,64,(c,w,h)=>{c.fillStyle='#ffd400';c.fillRect(0,0,w,h);c.fillStyle='#111';c.font='bold 44px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(`${3+Math.floor(i/4)}-${i%4+1}`,64,34);});
-    const num=new THREE.Mesh(new THREE.PlaneGeometry(.6,.3),new THREE.MeshBasicMaterial({map:nt}));num.position.set(x,PY+2.55,.03);g.add(num);
+    const num=new THREE.Mesh(new THREE.PlaneGeometry(.9,.45),new THREE.MeshBasicMaterial({map:nt}));num.position.set(x,PY+2.55,-.24);num.rotation.y=Math.PI;g.add(num);
     const L=new THREE.Mesh(new THREE.BoxGeometry(.9,2.2,.04),glassM);L.position.set(x-.45,PY+1.1,-.1);const R=L.clone();R.position.x=x+.45;g.add(L,R);doors.push({L,R,x});
     for(const dx of[-1.4,1.4]){const fx=new THREE.Mesh(new THREE.BoxGeometry(.9,2.2,.04),glassM);fx.position.set(x+dx,PY+1.1,-.1);g.add(fx);}}
   // 기둥, 천장, 조명, 벤치, 노선도
