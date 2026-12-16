@@ -46,6 +46,22 @@ def add_outro(mp4: Path, lines: list, total: float) -> float:
     return round(total + OUTRO_SEC, 2)
 
 
+def find_pauses(w):
+    """음성 속 짧은 쉼(말 끊기는 곳)의 [시작, 끝] 목록. 자막을 실제 말에 맞춰 넘기는 데 쓴다 (2026-12-16)."""
+    r = subprocess.run(["ffmpeg", "-i", str(w), "-af", "silencedetect=n=-38dB:d=0.12", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    st, out = None, []
+    for line in r.stderr.splitlines():
+        if "silence_start:" in line:
+            st = float(line.split("silence_start:")[1].split()[0])
+        elif "silence_end:" in line and st is not None:
+            en = float(line.split("silence_end:")[1].split()[0])
+            if st > 0.05:
+                out.append([round(st, 3), round(en, 3)])
+            st = None
+    return out
+
+
 def main(ep: str, vid: str):
     out = HERE / f"out_{vid}"
     out.mkdir(exist_ok=True)
@@ -63,12 +79,13 @@ def main(ep: str, vid: str):
                         str(tmp)], check=True)
         tmp.replace(w)
     durs = [wav_len(w) for w in wavs]
+    pauses = [find_pauses(w) for w in wavs]
 
     # 2) 장면 길이 = 말 길이 + 쉼
     t, scenes = 0.0, []
     for (n, k, l), vd in zip(d["scenes"], durs):
         du = round(max(2.2, LEAD + vd + GAP), 2)
-        scenes.append(dict(narration=n, keyword=k, label=l, start=round(t, 2), dur=du, voice=vd))
+        scenes.append(dict(narration=n, keyword=k, label=l, start=round(t, 2), dur=du, voice=vd, pauses=pauses[len(scenes)]))
         t += du
     total = round(t, 2)
     timed = dict(d, scenes=scenes, total=total)
