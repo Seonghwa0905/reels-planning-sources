@@ -6073,5 +6073,82 @@
   "publish_at": "",
   "youtube_id": "",
   "error": ""
+ },
+ {
+  "id": "short-20261216-0905",
+  "date": "2026-12-16T18:10+09:00",
+  "topic": "언 한강을 걸어서 건널 수 있을까?",
+  "series": "일상 속의 만약에",
+  "title": "꽁꽁 언 한강, 걸어서 건널 수 있을까?",
+  "description": "한강이 꽁꽁 얼었다는 뉴스, 진짜 걸어서 건너도 될까요?\n사람이 걸으려면 얼음이 최소 10cm는 돼야 하지만, 강 얼음은 자리마다 두께가 제각각이에요. 겨울 물 사고 사망자는 여름보다 2배 가까이 많아요(소방청 2021~2024).\n오리는 1kg, 우리는 60kg. 한강은 다리로 건너세요 🦆\n\n#한강 #겨울 #만약에",
+  "hashtags": [
+   "한강",
+   "겨울",
+   "만약에"
+  ],
+  "tags": [
+   "한강",
+   "언 한강",
+   "한강 결빙",
+   "얼음 두께",
+   "겨울 안전",
+   "빙판 사고",
+   "만약에",
+   "일상 속의 만약에",
+   "생활 안전",
+   "겨울"
+  ],
+  "duration": 47.77,
+  "status": "uploading",
+  "scenes": [
+   {
+    "narration": "한강이 꽁꽁 얼었다는 뉴스. 그럼 얼음 위로 걸어서 건널 수 있을까요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "사람이 얼음 위를 걸으려면, 두께가 최소 10센티는 돼야 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 강 얼음은 자리마다 두께가 제각각이에요. 물이 흐르는 곳은 훨씬 얇죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "날이 조금만 풀려도, 15센티짜리 얼음이 쩍 갈라진 사고도 있었어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 겨울 물 사고로 숨지는 사람이, 여름보다 두 배나 많아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "만약 빠졌다면, 얼음 가장자리를 붙잡고 버티면서 구조를 기다려야 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "어? 근데 오리는 얼음 위에서 잘만 걷던데요?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "오리는 1킬로, 우리는 60킬로. 한강은 다리로 건너세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
  }
 ]
