@@ -1,7 +1,8 @@
-// 시안 A (v3): 내가 100미터가 된다면 — '당신' 시점, 캐릭터 없음
+// 시안 A (v6, engine v2): 키가 100m가 되면 최강일까? 7장면
 import kit from './_kit.js';
 export default function(c){
-const {THREE,box,ball,cyl,basic,ease,lerp,clamp,camAt,makeCat,pose,reg,only,sky,hemi,M,SMat}=c;const K=kit(c);
+const {THREE,box,ball,cyl,basic,ease,lerp,clamp,camAt,makeCat,pose,reg,only,hemi,M,SMat,setTime,indoor,scene,bloom}=c;
+const sky=(col,fn,ff)=>{if(col==='day'){setTime('day',[0,0,0]);scene.fog=new THREE.Fog('#cfe0f2',fn||120,ff||420);}else{indoor(col);}bloom.strength=.15;};const K=kit(c);
 // 거인(당신): 단순한 사람 모양. 키 20 (= 100m)
 function giant(){const g=makeCat();g.scale.setScalar(12);return g;}
 // 도시
@@ -42,35 +43,33 @@ const ant=new THREE.Group();{const b='#3b2a20';const a1=ball(.45,b);a1.scale.set
  const arm1=cyl(.05,.05,1.1,b,6);arm1.position.set(-.25,1.5,.6);arm1.rotation.z=.25;const arm2=arm1.clone();arm2.position.x=.25;arm2.rotation.z=-.25;ant.add(a1,a2,a3,arm1,arm2);ant.userData.legs=legs;}
 const cracker=box(2.6,.45,2.6,'#e9c46a');for(let i=0;i<9;i++){const h=basic(new THREE.CylinderGeometry(.08,.08,.05,8),'#b5838d');h.position.set((i%3-1)*.7,.24,(Math.floor(i/3)-1)*.7);cracker.add(h);}
 ANT.add(ant,cracker);
-function city(){only(CITY);G.visible=true;sky('#9fd3f7',120,420);hemi.intensity=1.5;G.position.set(0,0,0);G.rotation.set(0,0,0);G.scale.setScalar(12);pose(G,{});dust.forEach(d=>d.visible=false);}
+function city(){only(CITY);G.visible=true;sky('day',120,420);hemi.intensity=1.5;G.position.set(0,0,0);G.rotation.set(0,0,0);G.scale.setScalar(12);pose(G,{});dust.forEach(d=>d.visible=false);}
 function drive(t){cars.forEach(o=>{o.position.z+=0;o.position.z=((o.userData.v*t+o.userData.z0)%360+360)%360-180;});}
 cars.forEach(o=>o.userData.z0=o.position.z+180);
 const sh=(t,a)=>Math.sin(t*45)*a;
 return [
- // 1 1인칭: 발밑에 장난감 같은 차들
- (t,d)=>{city();drive(t);G.position.set(0,0,-10);pose(G,{armsUp:.3+.2*Math.sin(t*3)});camAt([lerp(10,8,t/d),2,lerp(26,22,t/d)],[0,lerp(12,14,t/d),-10]);},
- // 2 롯데타워 옆에 선 거대 고양이
- (t,d)=>{city();drive(t);G.position.set(-12,0,-26);G.rotation.y=.4;pose(G,{armsUp:.35+.25*Math.abs(Math.sin(t*4))});camAt([30,lerp(14,22,t/d),60],[-18,lerp(16,28,t/d),-28]);},
- // 3 무릎이 후들
- (t,d)=>{city();drive(t);const k=clamp(t/1.2);const u=G.userData;u.lL.rotation.x=sh(t,.25*k);u.lR.rotation.x=sh(t+1,.25*k);u.lL.rotation.z=sh(t*1.3,.12*k);
-  G.position.y=Math.abs(sh(t*.8,.4*k));pose(G,{shock:k>.5?1:0,squat:.3*k});u.lL.rotation.x=sh(t,.25*k);camAt([14,5,30],[0,5,0]);},
- // 4 키·너비·두께가 다 60배 (세 방향으로 부풀기)
- (t,d)=>{city();G.position.set(0,0,0);const a=ease(t/(d*.3)),b=ease((t-d*.3)/(d*.3)),c2=ease((t-d*.6)/(d*.3));G.scale.set(lerp(4,12,b),lerp(4,12,a),lerp(4,12,c2));pose(G,{armsUp:.4});
-  camAt([22,14,38],[0,9,0]);},
- // 5 몸무게 1만 5천 톤: 화물선 옆
- (t,d)=>{only(SEA);sky('#9fd3f7',120,420);G2.position.set(-14,-2,6);G2.rotation.y=.3;pose(G2,{wave:t*6});camAt([lerp(46,40,t/d),16,60],[2,8,-6]);},
- // 6 무게 21만 배 vs 뼈 3,600배: 저울이 쾅
+ // 1 키가 100미터가 되면, 세상에서 제일 센 사람이 될까요? (발밑에 장난감 같은 차들)
+ (t,d)=>{city();drive(t);G.position.set(0,0,-10);pose(G,{armsUp:.3+.2*Math.sin(t*3)});camAt([lerp(10,8,t/d),2,lerp(30,26,t/d)],[0,lerp(12,14,t/d),-10]);},
+ // 2 롯데타워도 겨우 다섯 배. 그런데 무릎이 후들거려요. (타워 옆 → 무릎 덜덜)
+ (t,d)=>{city();drive(t);const h=d*.5;
+  if(t<h){G.position.set(-12,0,-26);G.rotation.y=.4;pose(G,{armsUp:.35+.25*Math.abs(Math.sin(t*4))});camAt([30,lerp(14,22,t/h),70],[-18,lerp(16,28,t/h),-28]);}
+  else{const tt=t-h;const k=clamp(tt/.6);const u=G.userData;G.position.set(0,Math.abs(sh(tt*.8,.4*k)),0);pose(G,{shock:k>.5?1:0,squat:.3*k});u.lL.rotation.x=sh(tt,.25*k);u.lR.rotation.x=sh(tt+1,.25*k);u.lL.rotation.z=sh(tt*1.3,.12*k);camAt([14,5,34],[0,5,0]);}},
+ // 3 어깨도, 배 두께도 60배씩 커져서 몸무게는 21만 배거든요. (세 방향으로 부풀기 → 화물선 옆)
+ (t,d)=>{const h=d*.55;
+  if(t<h){city();G.position.set(0,0,0);const q=h/3;const a=ease(t/q),b=ease((t-q)/q),c2=ease((t-2*q)/q);G.scale.set(lerp(4,12,b),lerp(4,12,a),lerp(4,12,c2));pose(G,{armsUp:.4});camAt([22,14,44],[0,9,0]);}
+  else{const tt=t-h;only(SEA);sky('day',120,420);G2.position.set(-6,-2,8);G2.rotation.y=.3;pose(G2,{wave:tt*6});camAt([lerp(30,26,tt/(d-h)),14,72],[4,8,-6]);}},
+ // 4 그런데 뼈 굵기는 3,600배밖에 안 늘어요. (저울이 쾅)
  (t,d)=>{only(BAL);sky('#f4f1de');hemi.intensity=1.6;const k=ease(t/.7);const ang=lerp(0,-.42,k);beam.rotation.z=ang;
   wBlock.position.set(-3.5*Math.cos(ang),3+.95-3.5*Math.sin(-ang)*1,0);bBone.position.set(3.5*Math.cos(ang),3.45+3.5*Math.sin(-ang),0);bBone.rotation.z=Math.sin(t*4)*.1;
-  camAt([0,3.6,11],[0,3,0]);},
- // 7 어른 60명을 업은 셈: 사람이 하나씩 쌓이고 금이 감
+  camAt([0,3.6,16],[0,3,0]);},
+ // 5 뼈 입장에선 어른 60명을 업고 선 셈이에요. (사람이 쌓이고 금이 감)
  (t,d)=>{only(BONE);sky('#1d3557');hemi.intensity=1.4;const n=Math.floor(clamp(t/(d*.7))*60);ppl.forEach((p,i)=>{p.visible=i<n;p.position.y=p.userData.y-.4;});
-  cracks.forEach((c,i)=>c.visible=n>30+i*6);const s2=n>40?sh(t,.05):0;camAt([6+s2,6.5,11],[0,6,0]);},
- // 8 우지끈! 한강 둔치에 털썩
+  cracks.forEach((c,i)=>c.visible=n>30+i*6);const s2=n>40?sh(t,.05):0;camAt([7+s2,8,19],[0,7.5,0]);},
+ // 6 우지끈! 최강은커녕, 서 있지도 못합니다. (한강 둔치에 털썩)
  (t,d)=>{city();drive(t);const k=ease(t/.8);G.position.set(0,lerp(0,-4,k),-96);G.rotation.x=lerp(0,-.25,k);pose(G,{shock:1,squat:k,armsUp:.6});
   dust.forEach((p,i)=>{p.visible=t>.7;const a=i/dust.length*Math.PI*2,q=Math.max(0,t-.7);p.position.set(Math.cos(a)*(6+q*14),1+q*2,-96+Math.sin(a)*(6+q*14));p.scale.setScalar(1+q);});
-  const s2=t>.7&&t<1.6?sh(t,.6):0;camAt([30+s2,14+s2,-50],[0,6,-96]);},
- // 9 뿅! 원래 크기로 돌아와 인도에 선 고양이
+  const s2=t>.7&&t<1.6?sh(t,.6):0;camAt([20+s2,20+s2,-66],[0,6,-96]);},
+ // 7 "…그냥 원래 키로 돌려주세요." 뿅! 원래 크기로 돌아와 인도에 선 고양이
  (t,d)=>{city();drive(t);const k=ease(t/.35);G.position.set(9,0,2);G.rotation.set(0,.78,0);G.scale.setScalar(lerp(12,1.2,k));pose(G,{shock:t<.9?1:0,armR:t>1.1?2.5:null});
-  camAt([lerp(40,13.5,k),lerp(20,1.8,k),lerp(50,6.5,k)],[9,lerp(10,1.2,k),2]);},
+  camAt([lerp(40,13.5,k),lerp(20,2.2,k),lerp(50,8,k)],[9,lerp(10,1.2,k),2]);},
 ];}
