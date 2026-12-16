@@ -74,6 +74,7 @@ scene.add(skyMesh);
 const TIMES={
  day:{top:'#3e7fd2',mid:'#7eaae0',hor:'#cfe0f2',sun:'#fff3dc',si:2.6,hs:'#dfeeff',hg:'#b49f80',hi:1.1,fog:'#cfe0f2',fn:40,ff:220,disc:0,sp:[14,30,18]},
  sunset:{top:'#4b5fa8',mid:'#e58a7a',hor:'#ffb36b',sun:'#ffc08a',si:3.0,hs:'#ffe1cf',hg:'#8a6a63',hi:1.15,fog:'#f2a07c',fn:45,ff:220,disc:1,sp:[-18,12,26],sky:[-.6,.1,-1]},
+ storm:{top:'#2b3038',mid:'#4a5260',hor:'#6c7480',sun:'#c9d2e0',si:.9,hs:'#9aa6b8',hg:'#3a3f36',hi:.8,fog:'#5a616c',fn:25,ff:140,disc:0,sp:[-10,30,10]},
  night:{top:'#070d24',mid:'#16214a',hor:'#2c3a6a',sun:'#9fb4ff',si:.5,hs:'#5a6cb0',hg:'#232536',hi:.6,fog:'#1c2547',fn:25,ff:150,disc:0,sp:[-10,30,10]},
 };
 function setTime(k,at=[0,0,0]){const T=TIMES[k];skyU.top.value.set(T.top);skyU.mid.value.set(T.mid);skyU.hor.value.set(T.hor);skyU.disc.value=T.disc;
