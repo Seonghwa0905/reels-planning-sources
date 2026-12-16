@@ -55,6 +55,13 @@ def main(ep: str, vid: str):
     # 1) 음성
     wavs = [out / f"voice{i+1}.wav" for i in range(len(nars))]
     gemini.speak_all(nars, wavs)
+    # 음성 속 긴 쉼(0.35초 넘는 것)을 0.2초로 줄인다. TTS가 가끔 문장 중간에 2초씩 쉬어서 영상이 늘어지는 것 방지 (2026-12-16)
+    for w in wavs:
+        tmp = w.with_name(w.stem + "_t.wav")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(w), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.35:stop_threshold=-42dB:stop_silence=0.2",
+                        str(tmp)], check=True)
+        tmp.replace(w)
     durs = [wav_len(w) for w in wavs]
 
     # 2) 장면 길이 = 말 길이 + 쉼
