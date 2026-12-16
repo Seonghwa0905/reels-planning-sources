@@ -176,6 +176,42 @@ def speak(text: str, out_wav: Path, voice: str | None = None) -> float:
     return _write_wav(out_wav, pcm, rate)
 
 
+def pick_cuts(sil: list[tuple[float, float]], narrations: list[str], total: float) -> list[float]:
+    """쉬는 구간(길이, 가운데 시각) 중에서 문장 경계 n-1개를 고른다.
+    글자 수 비율로 예상한 경계와 가깝고, 길게 쉰 곳일수록 좋다. 순서는 지킨다.
+    (예전처럼 '가장 긴 쉼 n-1개'만 고르면 쉼표·문장 중간에서 잘려 말이 끊겼다.)
+    쉬는 곳이 모자라면 남는 경계는 글자 수 비율 위치를 쓴다."""
+    n = len(narrations)
+    w = [max(len(x.replace(" ", "")), 1) for x in narrations]
+    exp, acc = [], 0
+    for x in w[:-1]:
+        acc += x; exp.append(total * acc / sum(w))
+    cand = sorted(sil, key=lambda t: t[1])
+    m = len(cand)
+    if m < n - 1:
+        return exp
+    INF = float("inf")
+    def cost(j, k):  # 경계 j 에 후보 k
+        d, mid = cand[k]
+        return abs(mid - exp[j]) - 0.8 * min(d, 0.6)
+    # dp[j][k]: 경계 j 를 후보 k 로 했을 때 최소 비용
+    dp = [[INF] * m for _ in range(n - 1)]; back = [[-1] * m for _ in range(n - 1)]
+    for k in range(m):
+        dp[0][k] = cost(0, k)
+    for j in range(1, n - 1):
+        best, bk = INF, -1
+        for k in range(m):
+            if k - 1 >= 0 and dp[j - 1][k - 1] < best:
+                best, bk = dp[j - 1][k - 1], k - 1
+            if best < INF:
+                dp[j][k] = best + cost(j, k); back[j][k] = bk
+    k = min(range(m), key=lambda k: dp[n - 2][k])
+    picks = []
+    for j in range(n - 2, -1, -1):
+        picks.append(cand[k][1]); k = back[j][k]
+    return picks[::-1]
+
+
 def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = None) -> list[float]:
     """영상 한 편의 내레이션을 한 번의 요청으로 읽고 장면별로 나눕니다.
     (무료 등급은 음성 요청 횟수가 하루 몇 번으로 제한돼서, 장면마다 따로 요청하지 않습니다.)"""
@@ -192,7 +228,7 @@ def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = N
         full = out_wavs[0].parent / "narration_full.wav"
         _write_wav(full, pcm, rate)
         p = subprocess.run(
-            ["ffmpeg", "-hide_banner", "-i", str(full), "-af", "silencedetect=noise=-35dB:d=0.35", "-f", "null", "-"],
+            ["ffmpeg", "-hide_banner", "-i", str(full), "-af", "silencedetect=noise=-35dB:d=0.1", "-f", "null", "-"],
             capture_output=True, text=True, encoding="utf-8", errors="replace",
         )
         sil, start = [], None
@@ -206,14 +242,7 @@ def speak_all(narrations: list[str], out_wavs: list[Path], voice: str | None = N
                 if 0.3 < start and end < total - 0.3:
                     sil.append((dur, (start + end) / 2))
                 start = None
-        if len(sil) >= n - 1:
-            cuts = sorted(mid for _, mid in sorted(sil, reverse=True)[: n - 1])
-        else:  # 쉬는 구간을 못 찾으면 글자 수 비율로 나눔
-            weights = [max(len(x), 1) for x in narrations]
-            acc, cuts = 0.0, []
-            for w in weights[:-1]:
-                acc += total * w / sum(weights)
-                cuts.append(acc)
+        cuts = pick_cuts(sil, narrations, total)
     bounds = [0.0] + cuts + [total]
     durs = []
     for i, wav in enumerate(out_wavs):
