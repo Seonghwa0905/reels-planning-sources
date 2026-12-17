@@ -6151,5 +6151,852 @@
    }
   ],
   "youtube_id": "30xR_ivae80"
+ },
+ {
+  "id": "short-20261216-0907",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "지하철 선로에 폰을 떨어뜨리면?",
+  "series": "일상 속의 만약에",
+  "title": "지하철 선로에 폰을 떨어뜨리면?",
+  "description": "절대 직접 내려가면 안 돼요. 스크린도어 번호를 기억하고 역무원에게 알리세요.\n\n#지하철 #생활꿀팁 #만약에",
+  "hashtags": [
+   "지하철",
+   "생활꿀팁",
+   "만약에"
+  ],
+  "tags": [
+   "지하철",
+   "선로",
+   "폰 떨어뜨림",
+   "스크린도어",
+   "역무원",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 42.2,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "지하철에서 내리다가 폰이 틈 사이로 쏙, 선로로 떨어졌다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "절대 직접 내려가면 안 돼요. 다음 열차는 몇 분 만에 들어오거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "먼저 떨어진 자리를 기억하세요. 스크린도어마다 적힌 번호요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그리고 바로 역무원에게 알리면 돼요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "역무원은 2미터짜리 긴 집게로 꺼내 줘요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그런데 바로는 안 돼요. 보통 열차 운행이 다 끝난 밤늦게 꺼내거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그러니 오늘은 폰 없이 집에 가야 하죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "문제는, 집에 가는 길을 알려 줄 폰이 지금 선로 위에 있다는 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0908",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "엘리베이터에 갇힌다면?",
+  "series": "일상 속의 만약에",
+  "title": "엘리베이터에 갇힌다면?",
+  "description": "문 억지로 열지 말고 비상 버튼부터. 승강기 번호 7자리도 꼭 알려 주세요.\n\n#엘리베이터 #생활안전 #만약에",
+  "hashtags": [
+   "엘리베이터",
+   "생활안전",
+   "만약에"
+  ],
+  "tags": [
+   "엘리베이터",
+   "엘리베이터 갇힘",
+   "비상 버튼",
+   "승강기 번호",
+   "생활 안전",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 45.67,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "엘리베이터가 덜컹, 층 사이에서 멈춰 버렸다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "제일 먼저 드는 생각은, 문을 억지로 열고 나가는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그런데 문을 억지로 열면 고장이 더 커져요. 직접 탈출하는 것도 위험하고요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "먼저 비상 버튼을 눌러서 갇혔다고 알리세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "연결이 안 되면 119에 전화해서, 안에 적힌 승강기 번호 일곱 자리를 불러 주세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "숨 막힐 걱정은 안 해도 돼요. 엘리베이터는 갇혀도 질식하지 않아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "자세를 낮추고, 손잡이를 잡고, 침착하게 기다리면 돼요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "단, 기다리는 동안 화장실이 급해진다면… 그건 아무도 도와줄 수 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0909",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "로또 1등 되면 진짜 얼마 받을까?",
+  "series": "일상 속의 만약에",
+  "title": "로또 1등 되면 진짜 얼마 받을까?",
+  "description": "20억 당첨이면 세금만 6억 넘게. 손에 쥐는 건 약 13억 7천이에요.\n\n#로또 #세금 #만약에",
+  "hashtags": [
+   "로또",
+   "세금",
+   "만약에"
+  ],
+  "tags": [
+   "로또",
+   "로또 1등",
+   "실수령액",
+   "복권 세금",
+   "당첨금",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 38.57,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "로또 1등에 당첨됐다면, 통장에는 진짜 얼마가 찍힐까?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "1등이 될 확률은 약 8백만 분의 1이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "1등 당첨금은 보통 20억 원 정도예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그런데 세금을 떼요. 3억까지는 22퍼센트,",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "3억이 넘는 부분은 33퍼센트예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그래서 20억에 당첨되면, 손에 쥐는 돈은 약 13억 7천만 원.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "세금으로만 6억이 넘게 나가는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그래도 13억이면 충분하다고요? 맞아요. 일단 사야 받을 수 있다는 게 문제죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0910",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "바다에서 갑자기 먼바다로 밀려간다면?",
+  "series": "일상 속의 만약에",
+  "title": "바다에서 갑자기 먼바다로 밀려간다면?",
+  "description": "이안류에서는 해변 쪽이 아니라 옆으로 헤엄치세요. 힘들면 둥둥 떠서 손을 흔들고요.\n\n#이안류 #해수욕 #만약에",
+  "hashtags": [
+   "이안류",
+   "해수욕",
+   "만약에"
+  ],
+  "tags": [
+   "이안류",
+   "해수욕장",
+   "물놀이 안전",
+   "바다",
+   "수영",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 46.4,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "바다에서 놀다가, 갑자기 몸이 먼바다로 쭉 밀려간다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "이건 이안류예요. 해변에서 바다 쪽으로 좁게 빠져나가는 물살이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "빠를 땐 1초에 2미터가 넘어서, 수영 선수보다 빨라요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그래서 해변 쪽으로 똑바로 헤엄치면, 힘만 빠지고 그대로 떠밀려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "정답은 옆으로. 해변과 나란히 헤엄쳐서 물살 밖으로 나가세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "힘들면 힘을 빼고 둥둥 떠 있어요. 이안류는 물속으로 끌고 들어가진 않거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그리고 손을 크게 흔들어서 도와 달라고 알리세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "물론 제일 좋은 방법은, 수영 금지 깃발이 보이면 아예 안 들어가는 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0911",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "하루에 커피 10잔 마시면?",
+  "series": "일상 속의 만약에",
+  "title": "하루에 커피 10잔 마시면?",
+  "description": "하루 권장량 400mg, 커피 10잔이면 거의 4배예요.\n\n#커피 #카페인 #만약에",
+  "hashtags": [
+   "커피",
+   "카페인",
+   "만약에"
+  ],
+  "tags": [
+   "커피",
+   "카페인",
+   "카페인 권장량",
+   "아메리카노",
+   "직장인",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 40.83,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "하루에 커피를 10잔이나 마시면 어떻게 될까?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "어른의 하루 카페인 권장량은 400밀리그램 이하예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "카페 아메리카노 한 잔에는 150밀리그램쯤 들어 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그러니까 두 잔 반만 마셔도 하루치를 다 채우는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "10잔이면 1500밀리그램. 권장량의 거의 네 배예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "심장이 두근거리고, 손이 떨리고, 밤에는 잠이 안 와요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그래서 다음 날 피곤해서, 또 커피를 마시게 되고,",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그렇게 커피 10잔의 하루가 다시 시작되는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0912",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "고속도로에서 차가 멈춘다면?",
+  "series": "일상 속의 만약에",
+  "title": "고속도로에서 차가 멈춘다면?",
+  "description": "차 안에 있지 말고 \"비트밖\": 비상등, 트렁크, 밖으로 대피.\n\n#고속도로 #운전 #만약에",
+  "hashtags": [
+   "고속도로",
+   "운전",
+   "만약에"
+  ],
+  "tags": [
+   "고속도로",
+   "차 고장",
+   "2차 사고",
+   "비트밖",
+   "긴급견인",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 40.37,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "고속도로 한가운데서, 차가 갑자기 멈춰 버렸다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "차 안에 그냥 있으면 제일 위험해요. 뒤차가 그대로 들이받을 수 있거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "이런 2차 사고는 치사율이 일반 사고의 다섯 배예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그래서 순서를 외워 두세요. 비, 트, 밖.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "비상등을 켜고, 트렁크를 열어서 뒤차에 알리고,",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "밖으로 나가 가드레일 너머로 피한 다음에 신고해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "한국도로공사에 전화하면, 가까운 안전한 곳까지 무료로 끌어다 줘요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "차는 고칠 수 있지만, 사람은 못 고치니까요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0913",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "라면 국물까지 다 마시면?",
+  "series": "일상 속의 만약에",
+  "title": "라면 국물까지 다 마시면?",
+  "description": "라면 한 그릇 나트륨 약 1,930mg, 하루 권장량을 거의 다 먹는 셈이에요.\n\n#라면 #나트륨 #만약에",
+  "hashtags": [
+   "라면",
+   "나트륨",
+   "만약에"
+  ],
+  "tags": [
+   "라면",
+   "라면 국물",
+   "나트륨",
+   "붓기",
+   "야식",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 38.5,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "라면 국물까지 한 방울도 안 남기고 다 마셔 버리면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "라면 한 그릇의 나트륨은 약 1900밀리그램이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "하루 권장량이 2000밀리그램이니까, 한 그릇에 하루치를 거의 다 먹는 셈이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그 나트륨이 국물에 잔뜩 녹아 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그래서 국물만 남겨도 나트륨을 확 줄일 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "짜게 먹으면 몸이 물을 붙잡아서, 다음 날 아침 얼굴이 퉁퉁 붓죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그럼 국물은 남기면 되겠네요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그런데 이미 밥을 한 공기 말아 버렸다면… 그건 어쩔 수 없죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0914",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "하루 꼬박 안 자면?",
+  "series": "일상 속의 만약에",
+  "title": "하루 꼬박 안 자면?",
+  "description": "24시간 깨어 있으면 혈중알코올농도 0.1%와 비슷해요. 면허 취소 수준이에요.\n\n#수면 #밤샘 #만약에",
+  "hashtags": [
+   "수면",
+   "밤샘",
+   "만약에"
+  ],
+  "tags": [
+   "밤샘",
+   "수면 부족",
+   "미세수면",
+   "졸음운전",
+   "잠",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 41.17,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "밤새 게임하다 보니 벌써 아침. 하루를 꼬박 안 잤다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "17시간만 깨어 있어도, 술을 마신 것과 비슷해져요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "혈중알코올농도 0.05퍼센트, 면허 정지 수준이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "24시간이 되면 0.1퍼센트. 면허 취소 수준이죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "눈을 뜨고 있어도, 뇌는 몇 초씩 깜빡 잠들어요. 이걸 미세수면이라고 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그래서 밤샌 날 운전은, 음주운전이랑 다를 게 없어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "커피를 마셔도, 찬물로 세수해도 잠깐뿐이에요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "결국 답은 하나, 자는 거예요. 지금 이 영상도 그만 보고요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0915",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "비행기에서 문을 열면?",
+  "series": "일상 속의 만약에",
+  "title": "비행기에서 문을 열면?",
+  "description": "비행 중에는 기압 때문에 문이 안 열려요. 시도만 해도 징역 10년 이하예요.\n\n#비행기 #항공상식 #만약에",
+  "hashtags": [
+   "비행기",
+   "항공상식",
+   "만약에"
+  ],
+  "tags": [
+   "비행기",
+   "비상문",
+   "기내 압력",
+   "항공보안법",
+   "여행",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 38.83,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "비행기가 하늘을 나는데, 누가 비상문 손잡이를 당긴다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "다행히 문은 안 열려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "높은 하늘에선 기내 공기가 바깥보다 꽉 차 있어서, 문을 밖으로 세게 밀고 있거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "그 힘이 약 10톤. 승용차 일곱 대를 들어 올리는 무게예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "게다가 비행기 문은 안쪽으로 먼저 당겨야 열리는 구조예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그래서 하늘에서는 아무리 힘센 사람도 못 열어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그런데 열려고 시도만 해도, 10년 이하 징역형을 받을 수 있어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "비행기 문은 못 열고, 감옥 문만 열리는 거죠.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0916",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "벼락 칠 때 나무 밑에 숨으면?",
+  "series": "일상 속의 만약에",
+  "title": "벼락 칠 때 나무 밑에 숨으면?",
+  "description": "나무 밑은 오히려 위험해요. 건물 안으로 들어가고, 천둥이 그친 뒤 30분은 기다리세요.\n\n#벼락 #등산 #만약에",
+  "hashtags": [
+   "벼락",
+   "등산",
+   "만약에"
+  ],
+  "tags": [
+   "벼락",
+   "낙뢰",
+   "등산 안전",
+   "천둥번개",
+   "나무 밑",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 39.77,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "산에서 갑자기 천둥이 친다면, 큰 나무 밑으로 피하면 될까?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "절대 안 돼요. 벼락은 높이 솟은 곳에 잘 떨어지거든요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "나무에 떨어진 벼락은, 옆에 있는 사람한테 튀기도 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "실제로 낙뢰 사고는 등산하다가 가장 많이 났어요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그럼 어디로? 낮은 곳으로 내려가거나 건물 안으로 들어가세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "물이 고인 곳이나 튀어나온 바위도 피해야 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "천둥이 그치고 나서도, 30분은 기다렸다가 나오세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "그리고 우산을 높이 들고 서 있는 건… 하늘에 내 주소를 알려 주는 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
+ },
+ {
+  "id": "short-20261216-0917",
+  "date": "2026-12-16T18:00+09:00",
+  "topic": "엄마 문자 링크를 눌렀는데 엄마가 아니라면?",
+  "series": "일상 속의 만약에",
+  "title": "엄마 문자 링크를 눌렀는데 엄마가 아니라면?",
+  "description": "설치된 앱 지우고 114에 소액결제 차단, 182에 신고하세요.\n\n#스미싱 #보이스피싱 #만약에",
+  "hashtags": [
+   "스미싱",
+   "보이스피싱",
+   "만약에"
+  ],
+  "tags": [
+   "스미싱",
+   "문자 사기",
+   "보이스피싱",
+   "소액결제",
+   "182",
+   "만약에",
+   "일상 속의 만약에"
+  ],
+  "duration": 38.31,
+  "status": "hold",
+  "publish_at": "",
+  "youtube_id": "",
+  "error": "",
+  "scenes": [
+   {
+    "narration": "엄마한테 온 문자 속 링크를 눌렀는데, 엄마가 아니었다면?",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene1.jpg"
+   },
+   {
+    "narration": "이걸 스미싱이라고 해요. 링크를 누르면 나쁜 앱이 몰래 깔려요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene2.jpg"
+   },
+   {
+    "narration": "그 앱은 내 폰으로 몰래 결제를 하거나, 정보를 빼 가요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene3.jpg"
+   },
+   {
+    "narration": "먼저 다운로드 폴더에서 처음 보는 파일을 지우세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene4.jpg"
+   },
+   {
+    "narration": "그리고 통신사 114에 전화해서, 소액결제를 막아요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene5.jpg"
+   },
+   {
+    "narration": "그다음 경찰청 182에 신고하세요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene6.jpg"
+   },
+   {
+    "narration": "그 폰으로 은행 앱을 썼다면, 인증서도 다시 받아야 해요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene7.jpg"
+   },
+   {
+    "narration": "마지막으로 진짜 엄마한테 전화해 보세요. 엄마는 폰을 바꾼 적이 없을 거예요.",
+    "on_screen_text": "",
+    "image_prompt": "3D 장면(코드로 렌더링)",
+    "image": "scene8.jpg"
+   }
+  ]
  }
 ]
