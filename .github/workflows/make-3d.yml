@@ -102,6 +102,8 @@ jobs:
             gh release create "$TAG" $FILES --title "$TITLE" --notes "고양이 3D 영상" --latest=false
           fi
       - name: 영상 길이 기록
+        # main에서만 기록 (브랜치에서 수동 실행하면 main과 섞여 실패하므로 건너뜀)
+        if: github.ref == 'refs/heads/main'
         env:
           TAG: ${{ matrix.item.id }}
         run: |

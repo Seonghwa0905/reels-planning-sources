@@ -46,6 +46,22 @@ def add_outro(mp4: Path, lines: list, total: float) -> float:
     return round(total + OUTRO_SEC, 2)
 
 
+def find_pauses(w):
+    """음성 속 짧은 쉼(말 끊기는 곳)의 [시작, 끝] 목록. 자막을 실제 말에 맞춰 넘기는 데 쓴다 (2026-12-16)."""
+    r = subprocess.run(["ffmpeg", "-i", str(w), "-af", "silencedetect=n=-38dB:d=0.12", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    st, out = None, []
+    for line in r.stderr.splitlines():
+        if "silence_start:" in line:
+            st = float(line.split("silence_start:")[1].split()[0])
+        elif "silence_end:" in line and st is not None:
+            en = float(line.split("silence_end:")[1].split()[0])
+            if st > 0.05:
+                out.append([round(st, 3), round(en, 3)])
+            st = None
+    return out
+
+
 def main(ep: str, vid: str):
     out = HERE / f"out_{vid}"
     out.mkdir(exist_ok=True)
@@ -55,13 +71,21 @@ def main(ep: str, vid: str):
     # 1) 음성
     wavs = [out / f"voice{i+1}.wav" for i in range(len(nars))]
     gemini.speak_all(nars, wavs)
+    # 음성 속 긴 쉼(0.35초 넘는 것)을 0.2초로 줄인다. TTS가 가끔 문장 중간에 2초씩 쉬어서 영상이 늘어지는 것 방지 (2026-12-16)
+    for w in wavs:
+        tmp = w.with_name(w.stem + "_t.wav")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(w), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.35:stop_threshold=-42dB:stop_silence=0.2",
+                        str(tmp)], check=True)
+        tmp.replace(w)
     durs = [wav_len(w) for w in wavs]
+    pauses = [find_pauses(w) for w in wavs]
 
     # 2) 장면 길이 = 말 길이 + 쉼
     t, scenes = 0.0, []
     for (n, k, l), vd in zip(d["scenes"], durs):
         du = round(max(2.2, LEAD + vd + GAP), 2)
-        scenes.append(dict(narration=n, keyword=k, label=l, start=round(t, 2), dur=du, voice=vd))
+        scenes.append(dict(narration=n, keyword=k, label=l, start=round(t, 2), dur=du, voice=vd, pauses=pauses[len(scenes)]))
         t += du
     total = round(t, 2)
     timed = dict(d, scenes=scenes, total=total)
@@ -72,7 +96,10 @@ def main(ep: str, vid: str):
     srv = subprocess.Popen([sys.executable, "-m", "http.server", "8765"], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.5)
     try:
-        subprocess.run(["node", "render.js", ep, "full", f"out_{ep}_full"], cwd=HERE, check=True)
+        # "engine": "v2" 이면 9:16 전체 화면 + 새 배경(engine2.html, eps/_places.js)으로 렌더링
+        v2 = d.get("engine") == "v2"
+        env = dict(__import__("os").environ, ENGINE="engine2.html") if v2 else None
+        subprocess.run(["node", "render2.js" if v2 else "render.js", ep, "full", f"out_{ep}_full"], cwd=HERE, check=True, env=env)
     finally:
         srv.terminate()
     frames = HERE / f"out_{ep}_full"
@@ -100,7 +127,7 @@ def main(ep: str, vid: str):
     # 5) 장면 사진, 썸네일
     for i, s in enumerate(scenes):
         f = round((s["start"] + s["dur"] * 0.55) * 30)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{f:05d}.jpg"), "-vf", "crop=1080:1080:0:495",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{f:05d}.jpg"), "-vf", "crop=1080:1080:0:" + ("300" if d.get("engine") == "v2" else "495"),
                         "-q:v", "4", str(out / f"scene{i+1}.jpg")], check=True)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(frames / f"{45:05d}.jpg"), "-q:v", "3", str(out / "thumbnail.jpg")], check=True)
     (out / "duration.txt").write_text(str(total))
