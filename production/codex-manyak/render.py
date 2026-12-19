@@ -283,7 +283,6 @@ def main(script_json, out_mp4, voice_wav=None, timing_json=None):
         nf = int(dsec * FPS)
         for i in range(nf):
             img = frame(meta, sc, i / nf, i / FPS, gi / gtot)
-            if gi in (5, gtot // 2):
             ff.stdin.write(img.tobytes()); gi += 1
     ff.stdin.close(); ff.wait()
     print("done", round(total, 1), "s")
