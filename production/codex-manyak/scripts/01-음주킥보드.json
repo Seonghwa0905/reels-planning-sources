@@ -1,0 +1,143 @@
+{
+ "title": "만약 술 마시고 전동킥보드를 타면?",
+ "title_line1": "술 마시고",
+ "title_line2": "킥보드 타면?",
+ "hashtags": [
+  "#만약에",
+  "#전동킥보드",
+  "#음주운전"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "술자리 끝, 눈앞에 딱 킥보드.",
+   "keyword": "킥보드",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "🛴",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  },
+  {
+   "narration": "집까지 걸어가긴 좀 먼데.",
+   "keyword": "집까지",
+   "on_screen_text": "애매한 거리",
+   "draw": "pair",
+   "emoji": "📍",
+   "emoji2": "🏠",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "자전거 같은 건데 뭐, 괜찮겠죠?",
+   "keyword": "자전거",
+   "on_screen_text": "잠깐인데 뭐",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 이거, 음주운전으로 걸립니다.",
+   "keyword": "음주운전",
+   "on_screen_text": "음주운전 단속",
+   "draw": "warning",
+   "emoji": "🚨",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "혈중알코올농도 0.03%부터요.",
+   "keyword": "농도",
+   "on_screen_text": "단속 기준",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "0.03%",
+   "sub": "혈중알코올농도 이상 기준"
+  },
+  {
+   "narration": "걸리면 범칙금이 10만 원.",
+   "keyword": "범칙금",
+   "on_screen_text": "음주운전",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "10만 원",
+   "sub": "전동킥보드 음주운전 범칙금"
+  },
+  {
+   "narration": "음주측정을 거부하면 13만 원.",
+   "keyword": "거부",
+   "on_screen_text": "범칙금 비교",
+   "draw": "bars",
+   "emoji": "",
+   "emoji2": "",
+   "value": "10|13",
+   "sub": "음주 10만 원|거부 13만 원"
+  },
+  {
+   "narration": "근데 진짜 무서운 건 따로 있어요.",
+   "keyword": "무서운",
+   "on_screen_text": "이게 끝이 아님",
+   "draw": "cat",
+   "emoji": "😨",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "멀쩡히 집에 세워둔 내 자동차.",
+   "keyword": "자동차",
+   "on_screen_text": "차는 집에 있는데",
+   "draw": "emoji",
+   "emoji": "🚗",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "그 자동차 면허까지 정지되거나",
+   "keyword": "정지",
+   "on_screen_text": "자동차 면허 정지",
+   "draw": "pair",
+   "emoji": "🛴",
+   "emoji2": "🚗",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "아예 취소될 수도 있거든요.",
+   "keyword": "취소",
+   "on_screen_text": "면허 취소까지",
+   "draw": "warning",
+   "emoji": "🪪",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "사람까지 다치게 하면 형사처벌도 가능해요.",
+   "keyword": "형사처벌",
+   "on_screen_text": "인명 사고 발생",
+   "draw": "warning",
+   "emoji": "🚑",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "술 마시면 킥보드 앱 대신 택시 앱 켜세요.",
+   "keyword": "택시",
+   "on_screen_text": "귀가는 안전하게",
+   "draw": "cat",
+   "emoji": "🚕",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  }
+ ]
+}

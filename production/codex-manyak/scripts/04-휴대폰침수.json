@@ -1,0 +1,143 @@
+{
+ "title": "만약 휴대폰을 물에 빠뜨리면?",
+ "title_line1": "만약 휴대폰을",
+ "title_line2": "물에 빠뜨리면?",
+ "hashtags": [
+  "#만약에",
+  "#휴대폰침수",
+  "#생활꿀팁"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "세면대에 퐁당, 내 휴대폰.",
+   "keyword": "퐁당",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "📱",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "일단 쌀통에 넣어야겠다 싶죠?",
+   "keyword": "쌀통",
+   "on_screen_text": "쌀이 물을 흡수?",
+   "draw": "pair",
+   "emoji": "📱",
+   "emoji2": "🌾",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "근데 애플은 오히려 말립니다.",
+   "keyword": "애플",
+   "on_screen_text": "쌀통 금지",
+   "draw": "warning",
+   "emoji": "🌾",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "작은 쌀 입자가 폰을 망가뜨릴 수 있대요.",
+   "keyword": "쌀 입자",
+   "on_screen_text": "이물질 주의",
+   "draw": "emoji",
+   "emoji": "🔬",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "잠깐, 내 폰 방수 되는데요?",
+   "keyword": "방수",
+   "on_screen_text": "방수폰도?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "같은 IP68도 시험 수심이 달라요.",
+   "keyword": "IP68",
+   "on_screen_text": "기종마다 달라요",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "IP68",
+   "sub": "방진·방수 등급"
+  },
+  {
+   "narration": "바닷물이나 콜라는 또 얘기가 다르죠.",
+   "keyword": "바닷물",
+   "on_screen_text": "민물과 달라요",
+   "draw": "pair",
+   "emoji": "💧",
+   "emoji2": "🥤",
+   "value": "VS",
+   "sub": ""
+  },
+  {
+   "narration": "아이폰은 침수 수리도 기본 보증 밖이에요.",
+   "keyword": "침수",
+   "on_screen_text": "기본 보증 제외",
+   "draw": "warning",
+   "emoji": "💸",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "그럼 건지자마자 전원부터 끄세요.",
+   "keyword": "전원",
+   "on_screen_text": "다시 켜지 마세요",
+   "draw": "cat",
+   "emoji": "📱",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "충전 단자를 아래로, 손바닥에 톡톡.",
+   "keyword": "톡톡",
+   "on_screen_text": "가볍게 톡톡",
+   "draw": "emoji",
+   "emoji": "👇",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "드라이어는 금지. 바람 잘 통하는 곳에.",
+   "keyword": "드라이어",
+   "on_screen_text": "뜨거운 바람 금지",
+   "draw": "warning",
+   "emoji": "🔥",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "아이폰은 유선 충전까지 최소 5시간.",
+   "keyword": "5시간",
+   "on_screen_text": "아이폰 기준",
+   "draw": "timer",
+   "emoji": "",
+   "emoji2": "",
+   "value": "5시간",
+   "sub": ""
+  },
+  {
+   "narration": "시간이 지나도 덜 말랐다면 꽂지 마세요.",
+   "keyword": "꽂지",
+   "on_screen_text": "완전히 마른 뒤에",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "전원 끄기|자연 건조|충전 보류"
+  }
+ ]
+}

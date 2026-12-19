@@ -1,0 +1,143 @@
+{
+ "title": "만약 신호위반 카메라에 찍히면?",
+ "title_line1": "신호위반",
+ "title_line2": "카메라에 찍히면?",
+ "hashtags": [
+  "#만약에",
+  "#신호위반",
+  "#과태료"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "교차로를 지났는데, 번쩍!",
+   "keyword": "번쩍",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "🚦",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "아, 나 지금 찍힌 건가?",
+   "keyword": "찍힌",
+   "on_screen_text": "설마 나야?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "며칠 뒤, 집에 고지서가 날아옵니다.",
+   "keyword": "고지서",
+   "on_screen_text": "신호위반",
+   "draw": "emoji",
+   "emoji": "✉️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 금액이 두 개나 적혀 있어요.",
+   "keyword": "두 개",
+   "on_screen_text": "왜 두 개지?",
+   "draw": "pair",
+   "emoji": "💵",
+   "emoji2": "💵",
+   "value": "VS",
+   "sub": ""
+  },
+  {
+   "narration": "일반 도로에서 승용차라면,",
+   "keyword": "승용차",
+   "on_screen_text": "일반 도로 기준",
+   "draw": "emoji",
+   "emoji": "🚗",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "차주한테 나오는 과태료는 7만 원.",
+   "keyword": "과태료",
+   "on_screen_text": "차주에게 부과",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "7만 원",
+   "sub": "과태료"
+  },
+  {
+   "narration": "운전자가 확인되면 범칙금은 6만 원.",
+   "keyword": "범칙금",
+   "on_screen_text": "운전자에게 부과",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "6만 원",
+   "sub": "범칙금"
+  },
+  {
+   "narration": "그럼 당연히 싼 걸로 내야겠죠?",
+   "keyword": "싼 걸로",
+   "on_screen_text": "1만 원 아꼈다!",
+   "draw": "cat",
+   "emoji": "💰",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  },
+  {
+   "narration": "근데 범칙금엔 벌점이 따라옵니다.",
+   "keyword": "벌점",
+   "on_screen_text": "잠깐!",
+   "draw": "warning",
+   "emoji": "⚠️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "과태료는 벌점이 없는데, 범칙금은 15점!",
+   "keyword": "15점",
+   "on_screen_text": "신호위반 벌점",
+   "draw": "bars",
+   "emoji": "",
+   "emoji2": "",
+   "value": "0|15",
+   "sub": "과태료|범칙금"
+  },
+  {
+   "narration": "위반이 쌓이면 보험료도 오를 수 있어요.",
+   "keyword": "보험료",
+   "on_screen_text": "반복 위반 주의",
+   "draw": "pair",
+   "emoji": "📋",
+   "emoji2": "📈",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "게다가 범칙금으로 바꾸면 못 되돌려요.",
+   "keyword": "못 되돌려",
+   "on_screen_text": "전환 취소 불가",
+   "draw": "cat",
+   "emoji": "📱",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "고지서 받으면 금액 옆 벌점부터 보세요.",
+   "keyword": "벌점부터",
+   "on_screen_text": "납부 전 확인!",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "실제 운전자|납부 금액|벌점 확인"
+  }
+ ]
+}

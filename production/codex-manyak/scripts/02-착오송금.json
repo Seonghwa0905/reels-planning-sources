@@ -1,0 +1,143 @@
+{
+ "title": "만약 계좌번호를 잘못 눌러 송금하면?",
+ "title_line1": "계좌번호를",
+ "title_line2": "잘못 눌렀다면?",
+ "hashtags": [
+  "#만약에",
+  "#착오송금",
+  "#생활상식"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "송금 완료. 어? 누구지?",
+   "keyword": "누구지",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "📱",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "계좌번호를 한 자리 잘못 눌렀어요.",
+   "keyword": "한 자리",
+   "on_screen_text": "모르는 사람한테",
+   "draw": "pair",
+   "emoji": "💸",
+   "emoji2": "👤",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "은행에 전화하면 취소되겠죠?",
+   "keyword": "취소",
+   "on_screen_text": "송금 취소?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 은행도 마음대로 못 돌려줘요.",
+   "keyword": "마음대로",
+   "on_screen_text": "임의 취소 불가",
+   "draw": "warning",
+   "emoji": "🏦",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "받은 사람의 동의가 필요하거든요.",
+   "keyword": "동의",
+   "on_screen_text": "수취인 동의",
+   "draw": "emoji",
+   "emoji": "🤝",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "그럼 그 사람이 그냥 써버리면요?",
+   "keyword": "써버리면",
+   "on_screen_text": "내 돈인데?",
+   "draw": "cat",
+   "emoji": "💸",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "잘못 온 줄 알고 쓰면 횡령죄일 수 있죠.",
+   "keyword": "횡령죄",
+   "on_screen_text": "횡령죄 가능",
+   "draw": "warning",
+   "emoji": "⚖️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "일단 은행을 통해 반환을 요청하세요.",
+   "keyword": "반환",
+   "on_screen_text": "은행에 먼저!",
+   "draw": "pair",
+   "emoji": "📞",
+   "emoji2": "🏦",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "그래도 못 받았다면 예금보험공사!",
+   "keyword": "보험공사",
+   "on_screen_text": "착오송금 반환지원",
+   "draw": "emoji",
+   "emoji": "🛟",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "건당 5만 원부터 1억 원까지,",
+   "keyword": "1억 원",
+   "on_screen_text": "지원 대상 금액",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "5만~1억 원",
+   "sub": "착오송금 한 건 기준"
+  },
+  {
+   "narration": "송금한 날부터 1년 안에 신청하세요.",
+   "keyword": "1년",
+   "on_screen_text": "신청 기한",
+   "draw": "timer",
+   "emoji": "",
+   "emoji2": "",
+   "value": "1년",
+   "sub": "송금일 기준"
+  },
+  {
+   "narration": "다만 찾은 돈에서 회수 비용은 빠져요.",
+   "keyword": "회수 비용",
+   "on_screen_text": "비용 공제",
+   "draw": "emoji",
+   "emoji": "🧾",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "송금 전, 받는 분 이름 꼭 확인하세요.",
+   "keyword": "이름",
+   "on_screen_text": "누르기 전 확인!",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "받는 분 이름|계좌번호|보낼 금액"
+  }
+ ]
+}

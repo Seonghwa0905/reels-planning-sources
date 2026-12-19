@@ -1,0 +1,143 @@
+{
+ "title": "만약 식당 음식에서 이물질이 나오면?",
+ "title_line1": "식당 음식에서",
+ "title_line2": "이물질이 나오면?",
+ "hashtags": [
+  "#만약에",
+  "#이물질",
+  "#생활상식"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "국밥 한 숟갈, 근데 웬 철사?",
+   "keyword": "철사",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "🍲",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "그냥 새로 해달라면 끝이죠?",
+   "keyword": "새로",
+   "on_screen_text": "다시 해주세요?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 그릇부터 돌려주면요.",
+   "keyword": "그릇",
+   "on_screen_text": "잠깐!",
+   "draw": "warning",
+   "emoji": "🍲",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "정작 증거가 사라질 수 있어요.",
+   "keyword": "증거",
+   "on_screen_text": "증거가 사라진다",
+   "draw": "pair",
+   "emoji": "🍲",
+   "emoji2": "💨",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "먹던 그대로 사진부터 찍으세요.",
+   "keyword": "사진",
+   "on_screen_text": "치우기 전에!",
+   "draw": "emoji",
+   "emoji": "📸",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "이물질이랑 영수증도 챙기고요.",
+   "keyword": "영수증",
+   "on_screen_text": "버리지 마세요",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "음식 사진|이물질 실물|영수증"
+  },
+  {
+   "narration": "신고는 국번 없이 1399.",
+   "keyword": "1399",
+   "on_screen_text": "식약처 신고전화",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "1399",
+   "sub": "부정·불량식품 신고"
+  },
+  {
+   "narration": "구청 위생과에 알려도 돼요.",
+   "keyword": "위생과",
+   "on_screen_text": "관할 지자체",
+   "draw": "emoji",
+   "emoji": "🏢",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "그럼 식당은 무조건 영업정지?",
+   "keyword": "영업정지",
+   "on_screen_text": "무조건 정지?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "이물질에 따라 시정명령도 있어요.",
+   "keyword": "시정명령",
+   "on_screen_text": "종류마다 달라요",
+   "draw": "pair",
+   "emoji": "📋",
+   "emoji2": "🚫",
+   "value": "VS",
+   "sub": ""
+  },
+  {
+   "narration": "식당엔 교환이나 환불을 요청하고,",
+   "keyword": "환불",
+   "on_screen_text": "교환 또는 환불",
+   "draw": "pair",
+   "emoji": "🍲",
+   "emoji2": "💵",
+   "value": "VS",
+   "sub": ""
+  },
+  {
+   "narration": "다쳤다면 치료비도 청구할 수 있죠.",
+   "keyword": "치료비",
+   "on_screen_text": "진료 기록 보관",
+   "draw": "emoji",
+   "emoji": "🏥",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "기억하세요. 그릇 빼기 전에 찰칵!",
+   "keyword": "찰칵",
+   "on_screen_text": "사진부터 찰칵!",
+   "draw": "cat",
+   "emoji": "📷",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  }
+ ]
+}

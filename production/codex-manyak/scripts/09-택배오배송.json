@@ -1,0 +1,143 @@
+{
+ "title": "만약 내 택배를 옆집에서 뜯었다면?",
+ "title_line1": "내 택배를",
+ "title_line2": "옆집이 뜯었다?",
+ "hashtags": [
+  "#만약에",
+  "#택배오배송",
+  "#생활법률"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "띵동, 택배 배송 완료!",
+   "keyword": "배송 완료",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "📱",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  },
+  {
+   "narration": "근데 우리 집 앞엔 아무것도 없어요.",
+   "keyword": "아무것도",
+   "on_screen_text": "어디 갔지?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "알고 보니 옆집으로 갔는데,",
+   "keyword": "옆집",
+   "on_screen_text": "엉뚱한 집으로",
+   "draw": "pair",
+   "emoji": "📦",
+   "emoji2": "🏠",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "이미 뜯어 버렸대요.",
+   "keyword": "뜯어",
+   "on_screen_text": "이미 개봉!",
+   "draw": "cat",
+   "emoji": "📦",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "남의 택배 뜯었으니 무조건 처벌?",
+   "keyword": "무조건",
+   "on_screen_text": "범죄일까?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 자기 건 줄 알고 뜯었다면,",
+   "keyword": "자기 건",
+   "on_screen_text": "실수였다면?",
+   "draw": "emoji",
+   "emoji": "😅",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "고의가 없어 처벌받지 않을 수 있어요.",
+   "keyword": "고의",
+   "on_screen_text": "고의가 핵심",
+   "draw": "pair",
+   "emoji": "📦",
+   "emoji2": "⚖️",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "그럼 남의 건 줄 알면서 뜯으면요?",
+   "keyword": "알면서",
+   "on_screen_text": "고의로 개봉?",
+   "draw": "warning",
+   "emoji": "📦",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "안에 밀봉된 편지까지 뜯었다면,",
+   "keyword": "편지",
+   "on_screen_text": "비밀침해죄 가능",
+   "draw": "emoji",
+   "emoji": "✉️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "비밀침해죄로 벌금 최대 500만 원.",
+   "keyword": "벌금",
+   "on_screen_text": "형법 제316조",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "500만 원",
+   "sub": "비밀침해죄 벌금 상한"
+  },
+  {
+   "narration": "물건까지 슬쩍 챙기면 절도나",
+   "keyword": "절도",
+   "on_screen_text": "내 집 앞이라도!",
+   "draw": "warning",
+   "emoji": "🛍️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "점유이탈물횡령이 될 수도 있죠.",
+   "keyword": "횡령",
+   "on_screen_text": "점유이탈물횡령",
+   "draw": "emoji",
+   "emoji": "⚖️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "오배송 땐 기사님과 판매처에 바로 알려요.",
+   "keyword": "오배송",
+   "on_screen_text": "배송 사진부터!",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "배송사진 확인|기사·택배사연락|판매처에 접수"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": "만약 주차된 차를 긁고 그냥 가면?",
+ "title_line1": "주차된 차 긁고",
+ "title_line2": "그냥 가면?",
+ "hashtags": [
+  "#만약에",
+  "#물피도주",
+  "#주차사고"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "끼이익, 옆 차를 긁었어요.",
+   "keyword": "끼이익",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "🚗",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "내려 보니 흠집이 요만해요.",
+   "keyword": "흠집",
+   "on_screen_text": "딱 요만큼",
+   "draw": "emoji",
+   "emoji": "🤏",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "주변에 사람도 하나 없고요.",
+   "keyword": "사람",
+   "on_screen_text": "주차장에 나뿐",
+   "draw": "cat",
+   "emoji": "👀",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "아무도 못 봤겠지 싶죠?",
+   "keyword": "아무도",
+   "on_screen_text": "그냥 갈까?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 옆옆 차 블랙박스는요?",
+   "keyword": "블랙박스",
+   "on_screen_text": "옆옆 차까지?",
+   "draw": "pair",
+   "emoji": "🚙",
+   "emoji2": "📹",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "천장엔 CCTV도 있거든요.",
+   "keyword": "CCTV",
+   "on_screen_text": "위에서도 찰칵",
+   "draw": "emoji",
+   "emoji": "🎥",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "주차된 차만 살짝 긁었어도",
+   "keyword": "살짝",
+   "on_screen_text": "작은 흠집도",
+   "draw": "warning",
+   "emoji": "🚘",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "인적 사항을 안 남기고 가면",
+   "keyword": "인적 사항",
+   "on_screen_text": "그냥 떠나면",
+   "draw": "pair",
+   "emoji": "🚗",
+   "emoji2": "🚨",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "승용차는 범칙금이 12만 원.",
+   "keyword": "12만 원",
+   "on_screen_text": "수리비는 별도",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "12만 원",
+   "sub": "승용차 기준 범칙금"
+  },
+  {
+   "narration": "아파트 지하주차장도 예외 없어요.",
+   "keyword": "주차장",
+   "on_screen_text": "도로 밖도 적용",
+   "draw": "emoji",
+   "emoji": "🏢",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "그럼 쪽지 한 장 꽂으면 끝?",
+   "keyword": "쪽지",
+   "on_screen_text": "메모만 남기면?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "바람에 날아가면 어쩌시려고요.",
+   "keyword": "바람",
+   "on_screen_text": "쪽지가 휙!",
+   "draw": "pair",
+   "emoji": "📝",
+   "emoji2": "💨",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "사진 찍고 차주에게 연락하세요.",
+   "keyword": "연락",
+   "on_screen_text": "연락 안 되면?",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "현장 촬영|인적사항 전달|불통 시 경찰에"
+  }
+ ]
+}

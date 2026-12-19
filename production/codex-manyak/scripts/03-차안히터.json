@@ -1,0 +1,143 @@
+{
+ "title": "만약 한겨울 차 안에서 히터 켜고 잠들면?",
+ "title_line1": "한겨울 차 안에서",
+ "title_line2": "히터 켜고 자면?",
+ "hashtags": [
+  "#만약에",
+  "#일산화탄소",
+  "#겨울철안전"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "눈은 펑펑, 차 안은 따끈따끈.",
+   "keyword": "따끈따끈",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "❄️",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  },
+  {
+   "narration": "시동 켜고 잠깐 눈 좀 붙일까요?",
+   "keyword": "잠깐",
+   "on_screen_text": "잠깐만 잘까?",
+   "draw": "cat",
+   "emoji": "💤",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "히터만 켜두면 안심이죠?",
+   "keyword": "안심",
+   "on_screen_text": "따뜻하면 안전?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "근데 진짜 문제는 배기가스예요.",
+   "keyword": "배기가스",
+   "on_screen_text": "뜻밖의 범인",
+   "draw": "pair",
+   "emoji": "🚗",
+   "emoji2": "💨",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "밤새 쌓인 눈이 배기구를 막으면,",
+   "keyword": "배기구",
+   "on_screen_text": "눈에 막힌 배기구",
+   "draw": "warning",
+   "emoji": "❄️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "차 바닥 틈으로 가스가 스며들 수 있죠.",
+   "keyword": "바닥 틈",
+   "on_screen_text": "차 안으로 유입",
+   "draw": "pair",
+   "emoji": "💨",
+   "emoji2": "🚗",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "환기가 안 되는 지하주차장도 위험해요.",
+   "keyword": "지하주차장",
+   "on_screen_text": "밀폐 공간 주의",
+   "draw": "warning",
+   "emoji": "🅿️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "특히 일산화탄소는 냄새조차 없거든요.",
+   "keyword": "일산화탄소",
+   "on_screen_text": "무색·무취",
+   "draw": "emoji",
+   "emoji": "👃",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "공기 중 농도가 400ppm이면,",
+   "keyword": "농도",
+   "on_screen_text": "일산화탄소 농도",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "400ppm",
+   "sub": "공기 중 일산화탄소"
+  },
+  {
+   "narration": "한두 시간 안에 두통이 올 수 있어요.",
+   "keyword": "두통",
+   "on_screen_text": "두통 발생 가능",
+   "draw": "timer",
+   "emoji": "",
+   "emoji2": "",
+   "value": "1~2시간",
+   "sub": ""
+  },
+  {
+   "narration": "자고 있으면 증상도 못 느낄 수 있죠.",
+   "keyword": "증상",
+   "on_screen_text": "잠든 사이 중독",
+   "draw": "cat",
+   "emoji": "⚠️",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "외기 모드나 창문 틈만 믿어도 될까요?",
+   "keyword": "외기 모드",
+   "on_screen_text": "안전 보장 불가",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "졸리면 시동 끄고 따뜻한 실내로 가세요.",
+   "keyword": "시동 끄고",
+   "on_screen_text": "눈 온 날 기억!",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "배기구 확인|시동 끄기|실내로 이동"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "title": "만약 한파에 수도가 얼어 터지면?",
+ "title_line1": "만약 한파에",
+ "title_line2": "수도가 터지면?",
+ "hashtags": [
+  "#만약에",
+  "#수도동파",
+  "#한파"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "아침에 수도를 틀었는데,",
+   "keyword": "수도",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "🚰",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "물이 한 방울도 안 나와요.",
+   "keyword": "한 방울",
+   "on_screen_text": "물이 안 나온다",
+   "draw": "pair",
+   "emoji": "🚰",
+   "emoji2": "❄️",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "설마, 수도가 얼어 터진 걸까요?",
+   "keyword": "얼어",
+   "on_screen_text": "설마 동파?",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "일단 계량기 유리부터 보세요.",
+   "keyword": "계량기",
+   "on_screen_text": "유리 확인",
+   "draw": "emoji",
+   "emoji": "🔍",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "깨졌거나 볼록하게 부풀었다면,",
+   "keyword": "부풀",
+   "on_screen_text": "동파 의심",
+   "draw": "warning",
+   "emoji": "💥",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "서울이라면 120에 신고하세요.",
+   "keyword": "120",
+   "on_screen_text": "동파 신고",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "120",
+   "sub": "서울 다산콜센터"
+  },
+  {
+   "narration": "한파 탓이면 서울시가 교체비를 내요.",
+   "keyword": "교체비",
+   "on_screen_text": "서울시 부담",
+   "draw": "pair",
+   "emoji": "🏢",
+   "emoji2": "💰",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "근데 보온을 안 해서 터졌다면?",
+   "keyword": "보온",
+   "on_screen_text": "관리 소홀이라면",
+   "draw": "cat",
+   "emoji": "🧊",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "내가 4만 원쯤 낼 수도 있어요.",
+   "keyword": "4만 원",
+   "on_screen_text": "사용자 부담",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "약 4만 원",
+   "sub": "서울 가정용 15mm 기준 예시"
+  },
+  {
+   "narration": "배관이 얼기만 했다면 끓는 물은 금물!",
+   "keyword": "끓는 물",
+   "on_screen_text": "뜨거운 물 금지",
+   "draw": "warning",
+   "emoji": "♨️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "미지근한 물로 천천히 녹이세요.",
+   "keyword": "미지근",
+   "on_screen_text": "서서히 녹이기",
+   "draw": "emoji",
+   "emoji": "🫗",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "물 아끼려고 수도꼭지 꼭 잠그시죠?",
+   "keyword": "꼭 잠그",
+   "on_screen_text": "물 아껴야지?",
+   "draw": "cat",
+   "emoji": "🚰",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "근데 한파엔 오히려 졸졸 틀어 두세요.",
+   "keyword": "졸졸",
+   "on_screen_text": "동파 예방법",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "계량기 보온|수도 살짝 열기|졸졸 흘리기"
+  }
+ ]
+}

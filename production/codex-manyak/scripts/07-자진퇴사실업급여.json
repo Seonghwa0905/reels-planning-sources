@@ -1,0 +1,143 @@
+{
+ "title": "만약 자진 퇴사해도 실업급여를 받을 수 있을까?",
+ "title_line1": "자진 퇴사해도",
+ "title_line2": "실업급여 가능?",
+ "hashtags": [
+  "#만약에",
+  "#자진퇴사",
+  "#실업급여"
+ ],
+ "source": "codex-cli 0.177.1",
+ "scenes": [
+  {
+   "narration": "사직서에 딱, 내 이름.",
+   "keyword": "사직서",
+   "on_screen_text": "",
+   "draw": "cat",
+   "emoji": "📄",
+   "emoji2": "",
+   "value": "normal",
+   "sub": ""
+  },
+  {
+   "narration": "근데 잠깐, 내 실업급여는?",
+   "keyword": "실업급여",
+   "on_screen_text": "잠깐만!",
+   "draw": "question",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "내 발로 나가면 무조건 못 받겠죠?",
+   "keyword": "무조건",
+   "on_screen_text": "자진 퇴사니까?",
+   "draw": "pair",
+   "emoji": "📄",
+   "emoji2": "❌",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "원칙은 그래요. 근데 예외가 있어요.",
+   "keyword": "예외",
+   "on_screen_text": "예외가 있다!",
+   "draw": "cat",
+   "emoji": "💡",
+   "emoji2": "",
+   "value": "shock",
+   "sub": ""
+  },
+  {
+   "narration": "회사가 갑자기 이사를 갔어요.",
+   "keyword": "이사",
+   "on_screen_text": "회사 이전",
+   "draw": "pair",
+   "emoji": "🏢",
+   "emoji2": "🚚",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "평소 타는 버스랑 지하철로",
+   "keyword": "지하철",
+   "on_screen_text": "출퇴근길",
+   "draw": "pair",
+   "emoji": "🚌",
+   "emoji2": "🚇",
+   "value": "→",
+   "sub": ""
+  },
+  {
+   "narration": "출퇴근이 왕복 3시간 이상이라면?",
+   "keyword": "3시간",
+   "on_screen_text": "편도 아니고!",
+   "draw": "timer",
+   "emoji": "",
+   "emoji2": "",
+   "value": "3시간",
+   "sub": "왕복 기준"
+  },
+  {
+   "narration": "그래서 그만뒀다면 받을 수도 있어요.",
+   "keyword": "받을",
+   "on_screen_text": "수급 가능성!",
+   "draw": "cat",
+   "emoji": "💰",
+   "emoji2": "",
+   "value": "happy",
+   "sub": ""
+  },
+  {
+   "narration": "밀린 월급이나 직장 내 괴롭힘도",
+   "keyword": "괴롭힘",
+   "on_screen_text": "이런 경우도?",
+   "draw": "warning",
+   "emoji": "💸",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "조건에 따라 정당한 사유가 돼요.",
+   "keyword": "사유",
+   "on_screen_text": "퇴사 이유가 핵심",
+   "draw": "emoji",
+   "emoji": "⚖️",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "물론 고용보험 요건도 채워야죠.",
+   "keyword": "고용보험",
+   "on_screen_text": "퇴사 전 18개월",
+   "draw": "number",
+   "emoji": "",
+   "emoji2": "",
+   "value": "180일 이상",
+   "sub": "피보험단위기간 합계"
+  },
+  {
+   "narration": "여기서 중요한 건 증거예요.",
+   "keyword": "증거",
+   "on_screen_text": "증빙이 핵심!",
+   "draw": "emoji",
+   "emoji": "🔍",
+   "emoji2": "",
+   "value": "",
+   "sub": ""
+  },
+  {
+   "narration": "사직서 내기 전에 미리 캡처해 두세요.",
+   "keyword": "캡처",
+   "on_screen_text": "퇴사 전 저장!",
+   "draw": "checklist",
+   "emoji": "",
+   "emoji2": "",
+   "value": "",
+   "sub": "회사 이전 공지|출퇴근 경로|예상 소요 시간"
+  }
+ ]
+}
